@@ -1,0 +1,4212 @@
+[
+  {
+    "name": "BEMETARA",
+    "state": "Chhattisgarh",
+    "address": "GROUND FLOOR, SUNDARNAGAR, MAIN RAIPUR ROAD,BEMETARA,CHHATTISGARH - 491335",
+    "pincode": "491335",
+    "phone": "",
+    "email": "",
+    "latitude": 21.711463,
+    "longitude": 81.537494
+  },
+  {
+    "name": "BHILAI",
+    "state": "Chhattisgarh",
+    "address": "1st Floor, Office No. A9/A10, Veer Savarkar Market, GE Road, Bhilai , CG-490023",
+    "pincode": "490023",
+    "phone": "",
+    "email": "",
+    "latitude": 21.2526803,
+    "longitude": 81.321415
+  },
+  {
+    "name": "BILASPUR",
+    "state": "Chhattisgarh",
+    "address": "B-206, 2nd Floor, Shri Narayan Plaza, Link Road, Near Motilal Khurana Petrol Pump, Bilaspur, Chhattisgarh -495001",
+    "pincode": "495001",
+    "phone": "",
+    "email": "",
+    "latitude": 22.075537,
+    "longitude": 82.154714
+  },
+  {
+    "name": "DHAMTARI",
+    "state": "Chhattisgarh",
+    "address": "2nd Floor, PHN 33, Old Jodhpur Ward, New Ambedkar Ward, Sonkar Plaza, Rudri Road, DHAMTARI-493773.",
+    "pincode": "493773",
+    "phone": "",
+    "email": "",
+    "latitude": 20.6958753,
+    "longitude": 81.5435117
+  },
+  {
+    "name": "DURG",
+    "state": "Chhattisgarh",
+    "address": "Upper Floor, Suraj Compound ,Opp To Ujjalla Bhavan, Near Shree Shivam Mall, Station Road, Durg -491001 (Chhattisgarh)",
+    "pincode": "491001",
+    "phone": "",
+    "email": "",
+    "latitude": 21.194659,
+    "longitude": 81.283435
+  },
+  {
+    "name": "JANJGIR CHAMPA",
+    "state": "Chhattisgarh",
+    "address": "1st Floor, Mahakali Empire, Link Road Jangir, Distt, Jangir Champa-495668 (Chattisgarh)",
+    "pincode": "495668",
+    "phone": "",
+    "email": "",
+    "latitude": 22.01164,
+    "longitude": 82.578658
+  },
+  {
+    "name": "MAHASAMUND",
+    "state": "Chhattisgarh",
+    "address": "1st Floor, P.H. No. 142/42, Dewangan Complex, Raipur Road, Above PNB Bank, Mahasamund, Chhattisgarh 493445",
+    "pincode": "493445",
+    "phone": "",
+    "email": "",
+    "latitude": 21.1166985,
+    "longitude": 82.0876197
+  },
+  {
+    "name": "RAIPUR",
+    "state": "Chhattisgarh",
+    "address": "B-1 Second Floor, Nagdev Plaza, Kutchery Chowk, Opposite Punjab Palace Hotel, Raipur (C.G) - 492001",
+    "pincode": "492001",
+    "phone": "",
+    "email": "",
+    "latitude": 21.247622,
+    "longitude": 81.641973
+  },
+  {
+    "name": "Raipur BILASPUR ROAD",
+    "state": "Chhattisgarh",
+    "address": "Shop No. 89, 104, 105,106, 107, 108, & 109, 1st Floor,D.M. Tower,Ravabhata, Bilaspur Road, Raipur-492331 (CG)",
+    "pincode": "492331",
+    "phone": "",
+    "email": "",
+    "latitude": 21.310868,
+    "longitude": 81.637159
+  },
+  {
+    "name": "DELHI",
+    "state": "Delhi",
+    "address": "1st Floor, Plot No.65, Village - Nawada, Sewak Park, Dwarka Mod, New Delhi -110059.",
+    "pincode": "110059",
+    "phone": "",
+    "email": "",
+    "latitude": 28.618771,
+    "longitude": 77.033201
+  },
+  {
+    "name": "DELHI NETAJI SUBHASH PLACE",
+    "state": "Delhi",
+    "address": "1ST FLOOR, SHOP NO 103, ITL TWIN TOWER, NETAJI SUBHASH PLACE , PITAMPURA-DELHI 110034",
+    "pincode": "110034",
+    "phone": "",
+    "email": "",
+    "latitude": 28.691162,
+    "longitude": 77.152648
+  },
+  {
+    "name": "DELHI NIRMAN VIHAR",
+    "state": "Delhi",
+    "address": "1st Floor-Plot No-E- 355., Nirman Vihar. New Delhi-110092",
+    "pincode": "110092",
+    "phone": "",
+    "email": "",
+    "latitude": 28.6361315,
+    "longitude": 77.2865595
+  },
+  {
+    "name": "DELHI RAJENDRA PLACE",
+    "state": "Delhi",
+    "address": "Flat No.  701, Vikram Tower Building, Rajendra Place,  New Delhi  110 008",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 28.64281,
+    "longitude": 77.1766
+  },
+  {
+    "name": "OKHLA",
+    "state": "Delhi",
+    "address": "2nd Floor, E-49/12, E-Block, Okhla Industrial Area, Phase II- New Delhi -110020",
+    "pincode": "110020",
+    "phone": "",
+    "email": "",
+    "latitude": 28.53691,
+    "longitude": 77.267614
+  },
+  {
+    "name": "AHMEDABAD",
+    "state": "Gujarat",
+    "address": "3rd Floor, Amola Complex, Opp. Girish Cold Drink,  C. G. Road, Ahmedabad 380009 Gujrat",
+    "pincode": "380009",
+    "phone": "",
+    "email": "",
+    "latitude": 23.032278,
+    "longitude": 72.559529
+  },
+  {
+    "name": "AHMEDABAD ASHOKA COMPLEX",
+    "state": "Gujarat",
+    "address": "ASHOKA COMPLEX, SHOP NO. 102, IST FLOOR, SARDAR PATEL STADIUM RD, NEAR SAVIOUR HOSPITAL, CHAITANYA NAGAR, NAVRANGPURE, AHMEDABAD,GUJRAT - 380014 ",
+    "pincode": "380014",
+    "phone": "",
+    "email": "",
+    "latitude": 23.0469354,
+    "longitude": 72.5767699
+  },
+  {
+    "name": "AHMEDABAD CHANDKHEDA",
+    "state": "Gujarat",
+    "address": "Office No 207 & 208, Second Floor, Sangath Mall 1, Visat- Gandhinagar Hiway, Chandkheda , Ahmedabad 382424",
+    "pincode": "382424",
+    "phone": "",
+    "email": "",
+    "latitude": 23.104702,
+    "longitude": 72.597374
+  },
+  {
+    "name": "AMRELI",
+    "state": "Gujarat",
+    "address": "Shop No. 202-203-204, City Point, opp. R.D. Petrol Pump, Bus Stand Road, Amreli-365601 Gujarat",
+    "pincode": "365601",
+    "phone": "",
+    "email": "",
+    "latitude": 21.603224,
+    "longitude": 71.22256
+  },
+  {
+    "name": "ANAND",
+    "state": "Gujarat",
+    "address": "3 Rd Floor 305 Office no Maruti sharnam Complex Anand Vidyalaya nagar Road Opp Nand Bhumi, Anand : 388120",
+    "pincode": "388120",
+    "phone": "",
+    "email": "",
+    "latitude": 22.549587,
+    "longitude": 72.953566
+  },
+  {
+    "name": "BARDOLI",
+    "state": "Gujarat",
+    "address": "Office No. 101, 1st floor, Rajaram complex,M.N park, Acharya tulsi marg, Bardoli,Dist - Surat,Gujrat - 394601",
+    "pincode": "394601",
+    "phone": "",
+    "email": "",
+    "latitude": 21.125921,
+    "longitude": 73.116867
+  },
+  {
+    "name": "BAYAD",
+    "state": "Gujarat",
+    "address": "Shop No : 158, Shree ji Dada complax,Nr.Market Yard, Bayad- Kapdvanj Road,Bayad- 383325",
+    "pincode": "383325",
+    "phone": "",
+    "email": "",
+    "latitude": 23.225138,
+    "longitude": 73.215529
+  },
+  {
+    "name": "BHARUCH",
+    "state": "Gujarat",
+    "address": "Shop no .32, Aditya comlex, Kasak circle, Bharuch -392012",
+    "pincode": "392012",
+    "phone": "",
+    "email": "",
+    "latitude": 21.704294,
+    "longitude": 73.002238
+  },
+  {
+    "name": "BHAVNAGAR",
+    "state": "Gujarat",
+    "address": "Office No. 202, 2nd Floor, Siddhivinayak Complex, Opp.Domino's Pizza, Waghawadi Road, Bhavnagar. - 364002 ",
+    "pincode": "364002",
+    "phone": "",
+    "email": "",
+    "latitude": 21.7494214,
+    "longitude": 72.105866
+  },
+  {
+    "name": "BHUJ",
+    "state": "Gujarat",
+    "address": "1ST FLOOR, OFFICE NO. 104- 105, PLOT NO. 4, PLANET-9 SPACE, COMMERCE COLLEGE ROAD, BHUJ, DISTRICT KUTCH, GUJARAT -370001",
+    "pincode": "370001",
+    "phone": "",
+    "email": "",
+    "latitude": 23.24489831,
+    "longitude": 69.66617253
+  },
+  {
+    "name": "BODELI",
+    "state": "Gujarat",
+    "address": "SHOP NO :- 21 & 22,GROUND FLOOR, JINDAL COMPLEX, ALIPURA, BODELI 391135 GUJARAT",
+    "pincode": "391135",
+    "phone": "",
+    "email": "",
+    "latitude": 22.274157,
+    "longitude": 73.719651
+  },
+  {
+    "name": "BOTAD",
+    "state": "Gujarat",
+    "address": "Shop No 1, Mastarma Complax,Mastaram Mandir Road,Botad",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 22.172765,
+    "longitude": 71.665011
+  },
+  {
+    "name": "CHOTILA",
+    "state": "Gujarat",
+    "address": "Shop No: F1, Shri Hari Madhav Complex, 1st Floor , First Floor, Taluka:, Chotila, Gujarat 363520",
+    "pincode": "363520",
+    "phone": "",
+    "email": "",
+    "latitude": 22.4263482,
+    "longitude": 71.199232
+  },
+  {
+    "name": "DAHOD",
+    "state": "Gujarat",
+    "address": "Shop No. F-21, F-22 & F-32, 1st Floor, GLK Tower, Station Rd, Near Bus Depot, Dahod 389151 - Gujarat",
+    "pincode": "389151",
+    "phone": "",
+    "email": "",
+    "latitude": 22.84214,
+    "longitude": 74.25085
+  },
+  {
+    "name": "DEESA",
+    "state": "Gujarat",
+    "address": "Office No.26, 2nd Floor, Rama Business Hub, Near Anand Hotel, Opposite Dativada Colony, Neminath Nagar, Deesa, Gujarat _385535",
+    "pincode": "385535",
+    "phone": "",
+    "email": "",
+    "latitude": 24.256817,
+    "longitude": 72.192354
+  },
+  {
+    "name": "DHANDHUKA",
+    "state": "Gujarat",
+    "address": "Office No.125, 1st Floor, Corporate Plaza, College Road, Near Bakery Bazar, Dhandhuka, Ahmedabad, Gujarat – 382460",
+    "pincode": "382460",
+    "phone": "",
+    "email": "",
+    "latitude": 22.379688,
+    "longitude": 71.979979
+  },
+  {
+    "name": "DHOLKA",
+    "state": "Gujarat",
+    "address": "OFFICE NO.A-102,FIRST FLOOR, ROYAL BUSINESS PARK. A-OPP GOVERNMENT CIRCUIT HOUSE. KALIKUND, DHOLKA. 382225 GUJRAT",
+    "pincode": "382225",
+    "phone": "",
+    "email": "",
+    "latitude": 22.44227,
+    "longitude": 72.2723
+  },
+  {
+    "name": "GANDHI NAGAR",
+    "state": "Gujarat",
+    "address": "Shree Ugati Corporate Park , Shop No :- 301& 302 ,3rd Floor ,Urjanagar 1, Kudasan, Gandhinagar,Gujarat 382421",
+    "pincode": "382421",
+    "phone": "",
+    "email": "",
+    "latitude": 23.179109,
+    "longitude": 72.636838
+  },
+  {
+    "name": "GANDHIDHAM",
+    "state": "Gujarat",
+    "address": "OFFICE NO 202 , 2ND FLOOR,ABOVE YES BANK,PLOT NO -345 ,WARD NO.- 12/B,OPP. ICICI BANK, GANDHIDHAM, GUJARAT -370201",
+    "pincode": "370201",
+    "phone": "",
+    "email": "",
+    "latitude": 23.065739,
+    "longitude": 70.138338
+  },
+  {
+    "name": "GODHRA",
+    "state": "Gujarat",
+    "address": "SHOP NO-2, 1ST FLOOR, SHIV PLAZA PLOT NO_1, PANCHWATI CHOKDI, NEAR SATKEVI MANDIR, SAPA ROAD. GODHRA-389001. GUJRAT",
+    "pincode": "389001",
+    "phone": "",
+    "email": "",
+    "latitude": 26.8398094,
+    "longitude": 75.7727232
+  },
+  {
+    "name": "HALWAD",
+    "state": "Gujarat",
+    "address": "1st floor, Shop No.-101 &102 ,Jiny Complex, Bus stand road, Opp. Halvad Nagar Palika, Halvad,District - Morbi, Gujarat",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 23.014029,
+    "longitude": 71.183462
+  },
+  {
+    "name": "HIMMATNAGAR",
+    "state": "Gujarat",
+    "address": "115, 1st Floor, SUN Complex-2, Behind Navjivan Dalbati, Motipira Circle, Motipura, Himmatnagar, Gujarat ? 383001",
+    "pincode": "383001",
+    "phone": "",
+    "email": "",
+    "latitude": 23.57995,
+    "longitude": 72.959403
+  },
+  {
+    "name": "IDAR",
+    "state": "Gujarat",
+    "address": "Damodar Complex, First Floor, Unit No.112 & 113, Javanpura, Taluka-IDar, Dist -Sabarkantha, Gujarat",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 23.837789,
+    "longitude": 73.001605
+  },
+  {
+    "name": "JAMNAGAR",
+    "state": "Gujarat",
+    "address": "Shop No. 206 to 207 , 2nd floor, The prime , Pandit Nehru Marg, near Rishabh Guest House, Jamnagar, Gujarat 361008",
+    "pincode": "361008",
+    "phone": "",
+    "email": "",
+    "latitude": 22.4871321,
+    "longitude": 70.0534307
+  },
+  {
+    "name": "JASDAN",
+    "state": "Gujarat",
+    "address": "Shop No 101, 1st Floor, Trith Plaza, Near D.S.K.V High School, Altkot Road, Jasdan, Gujarat _ 360050",
+    "pincode": "360050",
+    "phone": "",
+    "email": "",
+    "latitude": 22.0354866,
+    "longitude": 69.2053802
+  },
+  {
+    "name": "JETPUR",
+    "state": "Gujarat",
+    "address": "SHOP NO -3 ,TIN BATTI CHOWK, OPP GARDEN PARK, PGVCL STREET, JETPUR 360370",
+    "pincode": "360370",
+    "phone": "",
+    "email": "",
+    "latitude": 21.754555,
+    "longitude": 70.618775
+  },
+  {
+    "name": "JUNAGADH",
+    "state": "Gujarat",
+    "address": "Office no. 305,Rayinagar Shopping Center, Motibag,Junagadh - 362001",
+    "pincode": "362001",
+    "phone": "",
+    "email": "",
+    "latitude": 21.510797,
+    "longitude": 70.451837
+  },
+  {
+    "name": "KADI",
+    "state": "Gujarat",
+    "address": "Shop No.G-42 ,Ground Floor,Neptune Arcade Shopping,Kundal, Kadi, District- Mehsana,Gujarat",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 23.294741,
+    "longitude": 72.347441
+  },
+  {
+    "name": "KESHOD",
+    "state": "Gujarat",
+    "address": "B?8, 1st Floor, Keshod Business Center, Junagadh Road, Near Bina Park, Keshod, Gujarat – 362220",
+    "pincode": "362220",
+    "phone": "",
+    "email": "",
+    "latitude": 21.3106456,
+    "longitude": 70.2468742
+  },
+  {
+    "name": "MEHSANA",
+    "state": "Gujarat",
+    "address": "Shop No-8 & 9, 2nd Floor, Orbit Business Hub, Near Dena Bank, Radhanpur Road, Mehsana-384002 (GJ)",
+    "pincode": "384002",
+    "phone": "",
+    "email": "",
+    "latitude": 23.607517,
+    "longitude": 72.377812
+  },
+  {
+    "name": "MORBI",
+    "state": "Gujarat",
+    "address": "Office no :- 37, 38, 2nd floor, Capital market, Ravapar Rd, above BJP office, Canal Chokdi, Ravapar, Morbi, Gujarat 363641",
+    "pincode": "363641",
+    "phone": "",
+    "email": "",
+    "latitude": 22.811495,
+    "longitude": 70.830533
+  },
+  {
+    "name": "NARODA",
+    "state": "Gujarat",
+    "address": "Shop No. -211,Akshar Arcade,Near Devsya International School,Opp. Shyam Villa-2,Nikol-Naroda Road,Nikol,Naroda, Ahmedabad",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 23.0613473,
+    "longitude": 68.4528361
+  },
+  {
+    "name": "NAROL",
+    "state": "Gujarat",
+    "address": "Office No -201, 2nd Floor, Shrimad Square,Narol - Aslali Highway,Nr.Bhagirath ICON,N.H.-8,Narol,Ahmedabad-382405",
+    "pincode": "382405",
+    "phone": "",
+    "email": "",
+    "latitude": 22.955759,
+    "longitude": 72.592136
+  },
+  {
+    "name": "NAVSARI",
+    "state": "Gujarat",
+    "address": "Shop No.101 , Upper level Floor, Rajratan Complex,  House No.1169/1,Ward No.9, Navsari – Gujarat",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 20.953106,
+    "longitude": 72.92603
+  },
+  {
+    "name": "PALANPUR",
+    "state": "Gujarat",
+    "address": "Shop no - 7,2nd Floor,Maruti complax, Opp.income tax Office,Abu highway,Palanpur",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 24.178779,
+    "longitude": 72.418744
+  },
+  {
+    "name": "PALITANA",
+    "state": "Gujarat",
+    "address": "Khodal Ratan.2, Shop No.11, 12, 2nd Floor, Popda Vistar, Bhavnagar Road, Palitana, Gujarat – 364270",
+    "pincode": "364270",
+    "phone": "",
+    "email": "",
+    "latitude": 21.534528,
+    "longitude": 71.823965
+  },
+  {
+    "name": "PATAN",
+    "state": "Gujarat",
+    "address": "2nd Floor, Krishnam Plaza, Opp.District Court, Patan, Gujarat - 384265",
+    "pincode": "384265",
+    "phone": "",
+    "email": "",
+    "latitude": 23.839108,
+    "longitude": 72.12754
+  },
+  {
+    "name": "RAJKOT",
+    "state": "Gujarat",
+    "address": "905, 9th Floor King's plaza, Astron chowk, Rajkot-360001(Gujarat)",
+    "pincode": "360001",
+    "phone": "",
+    "email": "",
+    "latitude": 22.291692,
+    "longitude": 70.788112
+  },
+  {
+    "name": "RAJKOT AYODHYA CHOWK",
+    "state": "Gujarat",
+    "address": "Office No. 201, 2nd Floor, Time Square 2, Ayodhya Chowk, 150 Ft Ring Road",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 24.653146,
+    "longitude": 75.937275
+  },
+  {
+    "name": "RAJKOT VIRAL HEIGHTS",
+    "state": "Gujarat",
+    "address": "3RD FLOOR, OFFICE NO. 308 & 309,310 7 311, VIRAL HEIGHT , NEAR AYODHYA CHOWK, 150 RING ROAD, RAJKOT ,GUJARAT- 360005",
+    "pincode": "360005",
+    "phone": "",
+    "email": "",
+    "latitude": 22.321255,
+    "longitude": 70.767268
+  },
+  {
+    "name": "SANAND",
+    "state": "Gujarat",
+    "address": "1st Floor, Shiv Krupa Society, Above Bank of Baroda Ahmedabad Road, Sanand, Dist - Ahmedabad, Gujrat - 382110",
+    "pincode": "382110",
+    "phone": "",
+    "email": "",
+    "latitude": 23.0112763,
+    "longitude": 72.3671799
+  },
+  {
+    "name": "SURAT",
+    "state": "Gujarat",
+    "address": "301 REGENT SQUARE, ABOVE D-MART,ADAJAN, SURAT-395009",
+    "pincode": "395009",
+    "phone": "",
+    "email": "",
+    "latitude": 21.195417,
+    "longitude": 72.79306
+  },
+  {
+    "name": "SURAT KAMREJ",
+    "state": "Gujarat",
+    "address": "F.11, First Floor, Dharam Empire, District- Surat, Taluka- Kamrej, Moje- Navagam, Gujarat",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 21.267081,
+    "longitude": 72.955487
+  },
+  {
+    "name": "SURAT SACHIN",
+    "state": "Gujarat",
+    "address": "1ST FLOOR, PLOT NO: 414/1, ROAD NUMBER-4, ABOVE KOTAK MAHINDRA BANK, GIDC INDUSTRIAL ESTATE, GIDC, SACHIN, SURAT-394230, GUJARAT-INDIA",
+    "pincode": "394230",
+    "phone": "",
+    "email": "",
+    "latitude": 21.1151633,
+    "longitude": 72.8263796
+  },
+  {
+    "name": "SURENDRANAGAR",
+    "state": "Gujarat",
+    "address": "Office no 308/309,3rd Floor, Megamall, Bus Station Main Road, Surendranagar, Gujarat ? 363001",
+    "pincode": "363001",
+    "phone": "",
+    "email": "",
+    "latitude": 22.724145,
+    "longitude": 71.639333
+  },
+  {
+    "name": "Tharad",
+    "state": "Gujarat",
+    "address": "1st Floor , Office No. 7 & 8, Rajgadh Empire, Block B, Opposite Pipliya Lake, Near HDFC Bank, Tharad, Gujarat - 385565",
+    "pincode": "385565",
+    "phone": "",
+    "email": "",
+    "latitude": 24.390703,
+    "longitude": 71.6256889
+  },
+  {
+    "name": "UDHANA SURAT",
+    "state": "Gujarat",
+    "address": "404 & 405, 4th Floor, Milestone Vibrant,Behind Reliance Mall,Udhana Darwaja,Udhana,Surat- 395001",
+    "pincode": "395001",
+    "phone": "",
+    "email": "",
+    "latitude": 21.182724,
+    "longitude": 72.830929
+  },
+  {
+    "name": "UMARGAON",
+    "state": "Gujarat",
+    "address": "1st Floor, B 105 & 106, Komal Complex, Village-Solsumba, Tehsil – Umargaon, Dist. Valsad – 396165, Gujrat, India",
+    "pincode": "396165",
+    "phone": "",
+    "email": "",
+    "latitude": 20.157247,
+    "longitude": 72.783439
+  },
+  {
+    "name": "VADODARA",
+    "state": "Gujarat",
+    "address": "115,116,1st Floor, Atlantis, Sarabhai Road, Vadodara -Gujarat",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 22.31711,
+    "longitude": 73.167785
+  },
+  {
+    "name": "VADODARA WAGHODIA ROAD",
+    "state": "Gujarat",
+    "address": "SHOP NO:- 5 & 6 ,1ST FLOOR, SUN RISE COMPLEX, WAGHODIA ROAD, NEAR VRUNDAVAN CROSSING,CHANDA NAGAR, VRUNDAVAN,WAGHODIA, VADODARA,GUJARAT 390019",
+    "pincode": "390019",
+    "phone": "",
+    "email": "",
+    "latitude": 22.30069,
+    "longitude": 73.238409
+  },
+  {
+    "name": "VAPI",
+    "state": "Gujarat",
+    "address": "Shop No-122,1th Floor,M/S Girnar Packiging, Plot no 209,  Girnar Khushboo Plaza, Village - Vapi, Taluka-  Pardi , Dist. Valsad",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 20.369553,
+    "longitude": 72.924924
+  },
+  {
+    "name": "VERAVAL",
+    "state": "Gujarat",
+    "address": "SHOP NO:- 11&12, 1ST FLOOR, VINAYAK PLAZA - 1, RAJENDRA BHUVAN ROAD, VERAVAL, GUJARAT - 362265",
+    "pincode": "362265",
+    "phone": "",
+    "email": "",
+    "latitude": 20.910147,
+    "longitude": 70.364124
+  },
+  {
+    "name": "VIRAMGAM",
+    "state": "Gujarat",
+    "address": "Shop No 113, 1 st Floor, Avadh City Apt, First Floor, Avadh Plaza, Bechraji - Viramgam Hwy, opposite ITI Road, Aligarh, Ahmedabad, Viramgam, Gujarat 382150",
+    "pincode": "382150",
+    "phone": "",
+    "email": "",
+    "latitude": 23.1373852,
+    "longitude": 72.0499581
+  },
+  {
+    "name": "AMBALA",
+    "state": "Haryana",
+    "address": "Ground Floor, Triloki Chambers ,Opp. ,Municipal Corporation,Ambala Cant, Haryana -133001,India",
+    "pincode": "133001",
+    "phone": "",
+    "email": "",
+    "latitude": 30.341777,
+    "longitude": 76.844799
+  },
+  {
+    "name": "BAHADURGARH",
+    "state": "Haryana",
+    "address": " 1st Floor, Plot No 11/12, Gali No 2, Dayanand Nagar, Najafgarh Road, Opp. Bus Stand, Bahadurgarh, Haryana -124507",
+    "pincode": "124507",
+    "phone": "",
+    "email": "",
+    "latitude": 28.689878,
+    "longitude": 76.935808
+  },
+  {
+    "name": "BHIWANI",
+    "state": "Haryana",
+    "address": "1st Floor, Halwasiya Mall, Hansi Road, Bhiwani ,Haryana-",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 28.80156,
+    "longitude": 76.134222
+  },
+  {
+    "name": "FARIDABAD",
+    "state": "Haryana",
+    "address": "SHOP No. 104 to 106 First Floor, Om Shubham Tower, Neelam Bata Road, N.I.T, Faridabad",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 28.390315,
+    "longitude": 77.306509
+  },
+  {
+    "name": "FATEHABAD",
+    "state": "Haryana",
+    "address": "Scheme No. 1, Nagar Sudhar Mandal, Devi lal Market, 1st Floor, Plot No. 23, opp. SDM Court, near HDFC Bank, Fatehabad, Haryana 125001",
+    "pincode": "125001",
+    "phone": "",
+    "email": "",
+    "latitude": 29.509674,
+    "longitude": 75.4575171
+  },
+  {
+    "name": "GURGAON",
+    "state": "Haryana",
+    "address": "1st Floor, SCO No. 36, HUDA Market, Sector 15, Part-II, Gurugram- Haryana-122001",
+    "pincode": "122001",
+    "phone": "",
+    "email": "",
+    "latitude": 28.458849,
+    "longitude": 77.043647
+  },
+  {
+    "name": "HISAR",
+    "state": "Haryana",
+    "address": "SCO, 150-151, First Floor Red Square Market, Hisar, Haryana-125001",
+    "pincode": "125001",
+    "phone": "",
+    "email": "",
+    "latitude": 29.158532,
+    "longitude": 75.720124
+  },
+  {
+    "name": "KAITHAL",
+    "state": "Haryana",
+    "address": "1ST FLOOR PLOT NO. DS 262, HUDA SEC-20, OPP. COMMUNITY CENTRE, KAITHAL, HARYANA-136027",
+    "pincode": "136027",
+    "phone": "",
+    "email": "",
+    "latitude": 29.81308261,
+    "longitude": 76.41868194
+  },
+  {
+    "name": "KARNAL",
+    "state": "Haryana",
+    "address": "1st Floor, SCO - 216 P, Sector – 12 - I, Urban Estate ,Karnal, Haryana – 132001",
+    "pincode": "132001",
+    "phone": "",
+    "email": "",
+    "latitude": 29.695128,
+    "longitude": 77.00161
+  },
+  {
+    "name": "KURUKSHETRA",
+    "state": "Haryana",
+    "address": "2nd Floor, SCO-4, Sector-17, Kurukshetra, Haryana – 136118",
+    "pincode": "136118",
+    "phone": "",
+    "email": "",
+    "latitude": 29.969617,
+    "longitude": 76.838778
+  },
+  {
+    "name": "NARNAUL",
+    "state": "Haryana",
+    "address": "1st Floor, Plot No 206/3, Opp Sp & Dc Residence, Above Bank Of Baroda, Mahendragarh Road",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 28.056796,
+    "longitude": 76.107605
+  },
+  {
+    "name": "PANIPAT",
+    "state": "Haryana",
+    "address": "1st Floor, SCO1, Sector12, Huda, Panipat, Haryana 132001",
+    "pincode": "132001",
+    "phone": "",
+    "email": "",
+    "latitude": 29.382137,
+    "longitude": 76.984878
+  },
+  {
+    "name": "PINJORE",
+    "state": "Haryana",
+    "address": "SHOW ROOM NO.2, ABOVE YES BANK, PINJORE KALKA ROAD, ABDULLAPUR- PINJORE - Haryana, 134102",
+    "pincode": "134102",
+    "phone": "",
+    "email": "",
+    "latitude": 30.807904,
+    "longitude": 76.91657
+  },
+  {
+    "name": "REWARI",
+    "state": "Haryana",
+    "address": "1st Floor,346 -L, Model Town, Bawal Road, Near Vijaya Bank, Rewari ,Haryana-123401",
+    "pincode": "123401",
+    "phone": "",
+    "email": "",
+    "latitude": 28.187232,
+    "longitude": 76.614017
+  },
+  {
+    "name": "ROHTAK",
+    "state": "Haryana",
+    "address": "1st Floor, Rajendra Kinna Tower, Delhi Road, Rohtak , Haryana -124001",
+    "pincode": "124001",
+    "phone": "",
+    "email": "",
+    "latitude": 28.892211,
+    "longitude": 76.602348
+  },
+  {
+    "name": "SIRSA",
+    "state": "Haryana",
+    "address": "1st Floor, Dabwali Road, Near Punjab National bank, Sirsa, haryana-12055",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 29.542811,
+    "longitude": 75.028985
+  },
+  {
+    "name": "SOHNA",
+    "state": "Haryana",
+    "address": "Ground Floor , Opp. Vishal Mega Mart, Delhi - Alwar Road, Sohna, Gurgaon, Haryana -122103",
+    "pincode": "122103",
+    "phone": "",
+    "email": "",
+    "latitude": 28.2442993,
+    "longitude": 77.0715773
+  },
+  {
+    "name": "SONIPAT",
+    "state": "Haryana",
+    "address": "1st Floor,23L,Near ICICI bank, Model town,  Sonipat ,Haryana-131001",
+    "pincode": "131001",
+    "phone": "",
+    "email": "",
+    "latitude": 28.98669,
+    "longitude": 77.021208
+  },
+  {
+    "name": "TOHANA",
+    "state": "Haryana",
+    "address": "Office No. 68A/1/3, 1st FLOOR, ABOVE AXIS BANK, CHANDIGARH ROAD, TOHANA, HARYANA, PIN- 125120",
+    "pincode": "125120",
+    "phone": "",
+    "email": "",
+    "latitude": 29.708717,
+    "longitude": 75.907283
+  },
+  {
+    "name": "YAMUNANAGAR",
+    "state": "Haryana",
+    "address": "1st Floor, SCO-142, Sector - 17 , Huda, Jagadhri , Haryana,135003",
+    "pincode": "135003",
+    "phone": "",
+    "email": "",
+    "latitude": 30.154608,
+    "longitude": 77.292774
+  },
+  {
+    "name": "MANDI",
+    "state": "Himachal Pradesh",
+    "address": "1st Floor, 118/9, Sahib Complex, Mandi-175001, Himachal Pradesh",
+    "pincode": "175001",
+    "phone": "",
+    "email": "",
+    "latitude": 31.707849,
+    "longitude": 76.932575
+  },
+  {
+    "name": "SHIMLA",
+    "state": "Himachal Pradesh",
+    "address": "Rain Basara Building, 1st Floor, Adj. Reliance, Main Road, Opp HDFC Life, Khalini, Shimla-171002",
+    "pincode": "171002",
+    "phone": "",
+    "email": "",
+    "latitude": 31.089808,
+    "longitude": 77.171095
+  },
+  {
+    "name": "SOLAN",
+    "state": "Himachal Pradesh",
+    "address": "Mehta Complex, 1st Floor, Adjoining Tehsil Gate, Rajgarh Road, Solan -173212",
+    "pincode": "173212",
+    "phone": "",
+    "email": "",
+    "latitude": 30.9042704,
+    "longitude": 77.105049
+  },
+  {
+    "name": "UNA",
+    "state": "Himachal Pradesh",
+    "address": "1st Floor, Basant Tower, Ward No. 3, Una-Hamirpur Road – UNA-174303 (HP)",
+    "pincode": "174303",
+    "phone": "",
+    "email": "",
+    "latitude": 31.5193479,
+    "longitude": 76.2631241
+  },
+  {
+    "name": "ANEKAL",
+    "state": "Karnataka",
+    "address": "Aavas Financiers - Home Loan Anekal, 1st Floor, Plot No. 8, 147, Shamrao Layout, Shivaji Circle, Anekal, Karnataka 562106",
+    "pincode": "562106",
+    "phone": "",
+    "email": "",
+    "latitude": 12.716772,
+    "longitude": 77.700323
+  },
+  {
+    "name": "ATHANI",
+    "state": "Karnataka",
+    "address": "RS No. 1225/B No.10, 1st floor, Halliyannu gokak road, Near tipu sultan circle, above Goudara medical store, Athani, Karnataka 591304",
+    "pincode": "591304",
+    "phone": "",
+    "email": "",
+    "latitude": 16.7162237,
+    "longitude": 75.0582238
+  },
+  {
+    "name": "BAGALKOTE",
+    "state": "Karnataka",
+    "address": "1st Floor, Balulamath Complex-17, Cross Road, Near Bank Of India, Vidayagiri, Bagalkote, Karnataka-587102",
+    "pincode": "587102",
+    "phone": "",
+    "email": "",
+    "latitude": 16.1745008,
+    "longitude": 75.6585835
+  },
+  {
+    "name": "BAILHONGAL",
+    "state": "Karnataka",
+    "address": "1st Floor, Property No. 435, Haddi Muragonda Road, Near Sangoli Rayanna Circle, Bailhongal, Karnataka 591102",
+    "pincode": "591102",
+    "phone": "",
+    "email": "",
+    "latitude": 15.8185547,
+    "longitude": 74.8598233
+  },
+  {
+    "name": "BELGAUM",
+    "state": "Karnataka",
+    "address": "2ND FLOOR, 201/B, SHRI DATTA ARCADE, KHANAPUR ROAD, TLAKWADI, BELGAUM, KARNATAKA-590006",
+    "pincode": "590006",
+    "phone": "",
+    "email": "",
+    "latitude": 15.8375524,
+    "longitude": 74.507609
+  },
+  {
+    "name": "BELLARY",
+    "state": "Karnataka",
+    "address": "Plot No 18, Cts No.12/2a/153, Office No. 3, 2nd Floor, S.L.V. Tower, Parvati Nagar Road (Main), Bellary-583101, Karnataka",
+    "pincode": "583101",
+    "phone": "",
+    "email": "",
+    "latitude": 15.1528744,
+    "longitude": 76.9278361
+  },
+  {
+    "name": "CHAMRAJNAGAR",
+    "state": "Karnataka",
+    "address": "3RD FLOOR,K.H.NO.1173/B & 1122/B C-DIVISION BR HILLS ROAD, CHAMARAJANAGAR, KARNATAKA - 571313",
+    "pincode": "571313",
+    "phone": "",
+    "email": "",
+    "latitude": 26.743037,
+    "longitude": 75.8196482
+  },
+  {
+    "name": "CHIKKODI",
+    "state": "Karnataka",
+    "address": "1st Floor, Anant Empire, N M road, Chikkodi, Distt. Belagavi,, Chikkodi, Karnataka 591201",
+    "pincode": "591201",
+    "phone": "",
+    "email": "",
+    "latitude": 16.4250164,
+    "longitude": 74.581943
+  },
+  {
+    "name": "CHITRADURGA",
+    "state": "Karnataka",
+    "address": "1st Floor, Jalgaluru Mahalingappa Tower, 4th Block, Davangere Road, Near K S R T C Bus Stand, Chitradurga, Chitradurga, Karnataka 577501",
+    "pincode": "577501",
+    "phone": "",
+    "email": "",
+    "latitude": 14.2279855,
+    "longitude": 76.3930791
+  },
+  {
+    "name": "DAVANGERE",
+    "state": "Karnataka",
+    "address": "Plot No 829/1a, 1st Floor, Front Office, P.P. Square, P. B. Road, Opp. Arun Theater, Davangere, Karnataka - 577002",
+    "pincode": "577002",
+    "phone": "",
+    "email": "",
+    "latitude": 14.4674654,
+    "longitude": 75.9126374
+  },
+  {
+    "name": "DODDABALLAPUR",
+    "state": "Karnataka",
+    "address": "FIRST Floor, Tank Rd, adjacent to NIVEDITHA ENGLISH SCHOOL, Doddaballapura, Karnataka 561203",
+    "pincode": "561203",
+    "phone": "",
+    "email": "",
+    "latitude": 13.2855415,
+    "longitude": 77.5437786
+  },
+  {
+    "name": "GADAG",
+    "state": "Karnataka",
+    "address": "FIRST FLOOR, SATYA COMPLEX, 3812/1/4, OPP. MGM HOSPITAL, NEW BUS STAND ROAD, GADAG, KARNATAKA-582101.",
+    "pincode": "582101",
+    "phone": "",
+    "email": "",
+    "latitude": 15.4220533,
+    "longitude": 75.6360438
+  },
+  {
+    "name": "GANGAVATHI",
+    "state": "Karnataka",
+    "address": "1st Floor, Plot No. 3-4-103/3-4-62, Pinjor ONI, Ganesh Circle, Beside BOI Bank, Gangavathi, Karnataka 583227",
+    "pincode": "583227",
+    "phone": "",
+    "email": "",
+    "latitude": 15.4320724,
+    "longitude": 76.5296622
+  },
+  {
+    "name": "HASSAN",
+    "state": "Karnataka",
+    "address": "1st Floor, 579, Goda Krishna Mansion LLP, Municipal Khatha No. 579, A.R. No.556/579, Situated at North Layout, Hassan, Karnataka 573201",
+    "pincode": "573201",
+    "phone": "",
+    "email": "",
+    "latitude": 13.012704,
+    "longitude": 76.099298
+  },
+  {
+    "name": "HAVERI",
+    "state": "Karnataka",
+    "address": "2nd Floor, H.N. 3334/11B, Hanagalla Road, Haveri Town, Next to Indian Oil Petrol Bunk, Haveri, Karnataka 581128",
+    "pincode": "581128",
+    "phone": "",
+    "email": "",
+    "latitude": 14.7870193,
+    "longitude": 75.3966178
+  },
+  {
+    "name": "HOSKOTE",
+    "state": "Karnataka",
+    "address": "1st Floor, HCS Square, Kr Extention, Kr Road, No. 2218/1841/1616/1210, Next To Chemmanur Jewelers, Hoskote, Karnataka- 562114",
+    "pincode": "562114",
+    "phone": "",
+    "email": "",
+    "latitude": 13.1901044,
+    "longitude": 77.4497466
+  },
+  {
+    "name": "HOSPET",
+    "state": "Karnataka",
+    "address": "3rd Floor, 383 to 388, Virat Plaza, Shanbhag Circle, College Road, Hospet, Distt. Bellary, Karnataka 583201",
+    "pincode": "583201",
+    "phone": "",
+    "email": "",
+    "latitude": 15.2759011,
+    "longitude": 76.3878164
+  },
+  {
+    "name": "HUBLI",
+    "state": "Karnataka",
+    "address": "Shop No. 101 To 104, Wali Nirvana Trade Winds, CTS No. 123/45, Opp. Old KSRTC Depot/ Hosur Resional Bus Terminal, Vidyanagar, Hubli-Karnataka-580029",
+    "pincode": "580029",
+    "phone": "",
+    "email": "",
+    "latitude": 15.356627,
+    "longitude": 75.1276696
+  },
+  {
+    "name": "HUNSUR",
+    "state": "Karnataka",
+    "address": "FIRST FLOOR , PARVATAMMA BASAVARAJ COMPLEX OLD BM ROAD NEAR BUS STAND HUNSUR, KARNATAKA 571105",
+    "pincode": "571105",
+    "phone": "",
+    "email": "",
+    "latitude": 12.3115896,
+    "longitude": 76.2921689
+  },
+  {
+    "name": "JAYANAGAR",
+    "state": "Karnataka",
+    "address": "2nd Floor, Sri Lakshmi Complex, No. 20, 9th Main Road, 5th Block, Jayanagar, Bengaluru, Karnataka - 560041",
+    "pincode": "560041",
+    "phone": "",
+    "email": "",
+    "latitude": 12.91997,
+    "longitude": 77.58375
+  },
+  {
+    "name": "Kanakapura",
+    "state": "Karnataka",
+    "address": "Rice Mill, Second Floor, SHIVA SQUARE, BUSSTOP BENGALURU ROAD, ARCH, kallahalli, Kanakapura, Karnataka 562117",
+    "pincode": "562117",
+    "phone": "",
+    "email": "",
+    "latitude": 12.567733,
+    "longitude": 77.427014
+  },
+  {
+    "name": "KENGERI",
+    "state": "Karnataka",
+    "address": "2ND FLOOR, #16 SHRUSHTI, 80 FT RING ROAD, RR LAYOUT, OPP. SHIVSHAKTI HOSPITAL, NAGADEVANHALLI, KENGERI, BENGALURU, KARNATAKA 560056",
+    "pincode": "560056",
+    "phone": "",
+    "email": "",
+    "latitude": 12.940437,
+    "longitude": 77.4935015
+  },
+  {
+    "name": "KOLAR",
+    "state": "Karnataka",
+    "address": "1ST FLOOR. BANGARPET ROAD, TGB COMPLEX, BLOCK 02, WARD NO. 05, KANAKANA PALYA, BEHIND SNR HOSPITAL, KOLAR , KARNATAKA - 563101",
+    "pincode": "563101",
+    "phone": "",
+    "email": "",
+    "latitude": 12.99284424,
+    "longitude": 78.17650934
+  },
+  {
+    "name": "KUNIGAL",
+    "state": "Karnataka",
+    "address": "1st Floor, Opposite Suzuki Bike Showroom, Beside Ravinder Toyota, KRS Agrahara, BM Road, Kunigal, Distt. Tumkur, Karnataka 572130",
+    "pincode": "572130",
+    "phone": "",
+    "email": "",
+    "latitude": 13.0219836,
+    "longitude": 77.0171348
+  },
+  {
+    "name": "MADDUR",
+    "state": "Karnataka",
+    "address": "2nd Floor, Plot No. 15, 1-3-107, Bazar Street, Near Mahaveer Talkies, Maddur, Karnataka 571428",
+    "pincode": "571428",
+    "phone": "",
+    "email": "",
+    "latitude": 12.5922865,
+    "longitude": 77.0518051
+  },
+  {
+    "name": "MYSORE",
+    "state": "Karnataka",
+    "address": "2924, Basava Arcade, 1st Floor, 1st Main & 5th Cross Road, Saraswathipuram, Mysore-570009, Karnataka",
+    "pincode": "570009",
+    "phone": "",
+    "email": "",
+    "latitude": 12.30108,
+    "longitude": 76.63413
+  },
+  {
+    "name": "NELAMANGALA",
+    "state": "Karnataka",
+    "address": "First Floor, Plot NO. 2663/1906, Muttaiah Layout Nelamangala Taluk, Nelamangala Town, Bengaluru, Nelamangala Town, Karnataka 562123",
+    "pincode": "562123",
+    "phone": "",
+    "email": "",
+    "latitude": 13.097827,
+    "longitude": 77.3996412
+  },
+  {
+    "name": "RAICHUR",
+    "state": "Karnataka",
+    "address": "Ground Floor, BT COMPLEX, OFFICE NO.2, ASHAPURA ROAD, BEHIND APPOLLO PHARMACY, RAICHUR, KARNATAKA-584101",
+    "pincode": "584101",
+    "phone": "",
+    "email": "",
+    "latitude": 16.1850477,
+    "longitude": 77.3407192
+  },
+  {
+    "name": "RAMANAGARA",
+    "state": "Karnataka",
+    "address": "1st Floor , SITE NO 23, SHIVASIRI RAJESHWARI LAYOUT, CHENNAMANAHALLI, RAMANAGARA, KARNATAKA- 562159",
+    "pincode": "562159",
+    "phone": "",
+    "email": "",
+    "latitude": 12.7111277,
+    "longitude": 77.2732498
+  },
+  {
+    "name": "SARJAPUR ROAD BANGALORE",
+    "state": "Karnataka",
+    "address": "2ND FLOOR, NIRANJAN ARCADE, ABOVE KIA MOTORS, SARJAPURA ROAD, BENGALURU-562125, KARNATAKA",
+    "pincode": "562125",
+    "phone": "",
+    "email": "",
+    "latitude": 12.8870198,
+    "longitude": 77.7425308
+  },
+  {
+    "name": "SHIMOGA",
+    "state": "Karnataka",
+    "address": "2nd Floor, War No. 28, Maruthi FS Arcade, Near Bus Stand, Ameer Ahmed Circle, B H Road, Shimoga, Shimoga, Karnataka 577201",
+    "pincode": "577201",
+    "phone": "",
+    "email": "",
+    "latitude": 13.9299127,
+    "longitude": 75.5691916
+  },
+  {
+    "name": "TIPTUR",
+    "state": "Karnataka",
+    "address": "2nd Floor, NO 12/1, Vinayakanagar, Near Janatha Deluxe Lodge, Tiptur Town, Distt. Tumkur, Karnataka 572201",
+    "pincode": "572201",
+    "phone": "",
+    "email": "",
+    "latitude": 13.2603726,
+    "longitude": 76.4700179
+  },
+  {
+    "name": "TUMKUR",
+    "state": "Karnataka",
+    "address": "2nd Floor, Mahalakshmi Central, B.H. Road, Ashok Nagar, Tumkur - Karnataka - 572103",
+    "pincode": "572103",
+    "phone": "",
+    "email": "",
+    "latitude": 13.33555,
+    "longitude": 77.12086
+  },
+  {
+    "name": "VIJAYPUR",
+    "state": "Karnataka",
+    "address": "FIRST FLOOR, USTAD COMPLEX, BAGALKOT ROAD, OPP. DISTRICT COURT, NAVRASPUR COLONY- BIJAPUR / VIJAYPUR, KARNATAKA",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 16.8104998,
+    "longitude": 75.7174494
+  },
+  {
+    "name": "YELAHANKA",
+    "state": "Karnataka",
+    "address": "1st Floor, BRS Complex, No.7. MIG, 4th Phase, 1st Main Road, Yalahanka, New Town, Bengaluru - Karnataka 560064",
+    "pincode": "560064",
+    "phone": "",
+    "email": "",
+    "latitude": 13.10313,
+    "longitude": 77.57695
+  },
+  {
+    "name": "AGAR MALWA",
+    "state": "Madhya Pradesh",
+    "address": "Ground Floor, Plot No-506-Rani Sati Road. Ward No-22. Beside SBI Bank, Ujjain Agar Bypass Road. Dist Agar-465441. Madhya Pradesh.",
+    "pincode": "465441",
+    "phone": "",
+    "email": "",
+    "latitude": 23.718903,
+    "longitude": 76.009974
+  },
+  {
+    "name": "ALOT",
+    "state": "Madhya Pradesh",
+    "address": "1st floor,Dhakad Trade Center, Above AU small bank, Kargil Chouraha ,Station Road ,Alot, M.P.- 457114",
+    "pincode": "457114",
+    "phone": "",
+    "email": "",
+    "latitude": 23.767391,
+    "longitude": 75.543391
+  },
+  {
+    "name": "ASHOK NAGAR",
+    "state": "Madhya Pradesh",
+    "address": "Plot No. 963, 1st Floor, Ward No. 07, Near HDFC Bank Chouraha, Vidisha Road, Ashok Nagar, Madhya Pradesh - 473331",
+    "pincode": "473331",
+    "phone": "",
+    "email": "",
+    "latitude": 24.5694893,
+    "longitude": 77.7351318
+  },
+  {
+    "name": "ASHTA",
+    "state": "Madhya Pradesh",
+    "address": "IN FRONT OF HP PETRIOL PUMP, PARVATI THANA ROAD ASHTA DISTT SEHORE 466116",
+    "pincode": "466116",
+    "phone": "",
+    "email": "",
+    "latitude": 23.0305137,
+    "longitude": 76.7045451
+  },
+  {
+    "name": "BADNAGAR",
+    "state": "Madhya Pradesh",
+    "address": "157/10 Shikshak Colony, Near BOI ATM, Badnagar 456771, Madhya Pradesh, India",
+    "pincode": "456771",
+    "phone": "",
+    "email": "",
+    "latitude": 23.041328,
+    "longitude": 75.370184
+  },
+  {
+    "name": "BALAGHAT",
+    "state": "Madhya Pradesh",
+    "address": "1ST FLOOR, WARD NO.22,CIRCUIT HOUSE ROAD,BALAGHAT, MADHYA PRADESH - 481001",
+    "pincode": "481001",
+    "phone": "",
+    "email": "",
+    "latitude": 21.812456,
+    "longitude": 80.188461
+  },
+  {
+    "name": "BARWANI",
+    "state": "Madhya Pradesh",
+    "address": "House No. 165/10, Ekta Nagar, Near Anjad Naka, Barwani, MP- 451551.",
+    "pincode": "451551",
+    "phone": "",
+    "email": "",
+    "latitude": 22.030378,
+    "longitude": 74.911602
+  },
+  {
+    "name": "BETUL",
+    "state": "Madhya Pradesh",
+    "address": "1st Floor, Plot No 1/80, JH College Road, Near PNB Bank, Civil Lines, Betul, Madhya Pradesh - 460001",
+    "pincode": "460001",
+    "phone": "",
+    "email": "",
+    "latitude": 21.90526,
+    "longitude": 77.906663
+  },
+  {
+    "name": "BHIKANGAON",
+    "state": "Madhya Pradesh",
+    "address": "1st Floor, Sony Colony, Sanawad Rd, Soni Colony, Bhikangaon, Madhya Pradesh 451331",
+    "pincode": "451331",
+    "phone": "",
+    "email": "",
+    "latitude": 21.8664947,
+    "longitude": 75.9615923
+  },
+  {
+    "name": "BHOPAL",
+    "state": "Madhya Pradesh",
+    "address": "1st Floor,18-B Press Complex, M P Nagar Zone – I, Bhopal MP 462011",
+    "pincode": "462011",
+    "phone": "",
+    "email": "",
+    "latitude": 23.237568,
+    "longitude": 77.434837
+  },
+  {
+    "name": "BHOPAL KOLAR ROAD",
+    "state": "Madhya Pradesh",
+    "address": "Shop No. 5 & 6, First Floor, Ultimate Arcada, Kolar Road, Bhopal, Madhya Pradesh 462041",
+    "pincode": "462041",
+    "phone": "",
+    "email": "",
+    "latitude": 23.1856383,
+    "longitude": 77.4172983
+  },
+  {
+    "name": "BIAORA",
+    "state": "Madhya Pradesh",
+    "address": "GUNA BYPASS TIRAHA, OLD AB ROAD, BIAORA, DIST -RAJGARH, M.P.-465674",
+    "pincode": "465674",
+    "phone": "",
+    "email": "",
+    "latitude": 23.931222,
+    "longitude": 76.914975
+  },
+  {
+    "name": "BINA",
+    "state": "Madhya Pradesh",
+    "address": "P.H. No. 17/51, 1st Floor Singh Tower, In Front of Punjab National Bank Station Road, Dist, Bina, Madhya Pradesh 470113",
+    "pincode": "470113",
+    "phone": "",
+    "email": "",
+    "latitude": 24.1807764,
+    "longitude": 78.1993317
+  },
+  {
+    "name": "BURHANPUR",
+    "state": "Madhya Pradesh",
+    "address": "OFFICE NO.7 ,3RD FLOOR, SHREE BUILDING, RAVER ROAD, A-3, INDIRA COLONY, BURHANPUR, M.P. -450331",
+    "pincode": "450331",
+    "phone": "",
+    "email": "",
+    "latitude": 21.3122969,
+    "longitude": 76.2134566
+  },
+  {
+    "name": "CHATTARPUR",
+    "state": "Madhya Pradesh",
+    "address": "1st Floor, Garg Plaza, Opposite Stadium, Panna Road, Chattarpur 471001",
+    "pincode": "471001",
+    "phone": "",
+    "email": "",
+    "latitude": 24.900288,
+    "longitude": 79.589233
+  },
+  {
+    "name": "CHHINDWARA",
+    "state": "Madhya Pradesh",
+    "address": "Dawarka Tower,Adarsh Nagar,Opp Om Aditya Dham,Parasiya Road,Chhindwara,M.P.",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 22.064279,
+    "longitude": 78.913137
+  },
+  {
+    "name": "DABRA",
+    "state": "Madhya Pradesh",
+    "address": "1st Floor, Pratap Plaza, Dr. Goundke Pass, Harshi Bhitarwa, Subhashganj, Dabra, Distt. Gwalior, Madhya Pradesh-475110",
+    "pincode": "475110",
+    "phone": "",
+    "email": "",
+    "latitude": 25.8860217,
+    "longitude": 78.3313538
+  },
+  {
+    "name": "DAMOH",
+    "state": "Madhya Pradesh",
+    "address": "1ST FLOOR, SAMRIDHI TOWER, BALAKOT ROAD, KILLAI NAKA, DAMOH, M.P -470661",
+    "pincode": "470661",
+    "phone": "",
+    "email": "",
+    "latitude": 23.826419,
+    "longitude": 79.434231
+  },
+  {
+    "name": "DEWAS",
+    "state": "Madhya Pradesh",
+    "address": "Diamond Tower,1st Floor, Tilak Nagar, A.B.Road, Dewas,M.P. -455001",
+    "pincode": "455001",
+    "phone": "",
+    "email": "",
+    "latitude": 22.95905,
+    "longitude": 76.042754
+  },
+  {
+    "name": "DHAMNOD",
+    "state": "Madhya Pradesh",
+    "address": "GROUND FLOOR,AB ROAD,OPPOSITE HP PETROL PUMP,DHAMNOD,DIST - DHAR - 454552 - MADHYA PRADESH",
+    "pincode": "454552",
+    "phone": "",
+    "email": "",
+    "latitude": 22.203846,
+    "longitude": 75.470427
+  },
+  {
+    "name": "DHAR",
+    "state": "Madhya Pradesh",
+    "address": "101, 1st Floor, Kanchan Classic, 20, Kashibag ,Indore AH Road, Dhar, M.P.",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 22.602642,
+    "longitude": 75.310624
+  },
+  {
+    "name": "GUNA",
+    "state": "Madhya Pradesh",
+    "address": "1ST FLOOR, K K TOWER, (OPPOSITE SOMYA MALL), AB ROAD, GUNA, MADHYA PRADESH - 473001",
+    "pincode": "473001",
+    "phone": "",
+    "email": "",
+    "latitude": 24.638546,
+    "longitude": 77.298238
+  },
+  {
+    "name": "GWALIOR",
+    "state": "Madhya Pradesh",
+    "address": "1st Floor, 904, Patel Nagar, City Center, Gwalior, MP 474011",
+    "pincode": "474011",
+    "phone": "",
+    "email": "",
+    "latitude": 26.20774,
+    "longitude": 78.190271
+  },
+  {
+    "name": "HARDA",
+    "state": "Madhya Pradesh",
+    "address": "Office No.- 02, 1st Floor, Shri Vishal Plaza, Above YES Bank ,Near Pratap Talkies, Harda, M.P. 461331",
+    "pincode": "461331",
+    "phone": "",
+    "email": "",
+    "latitude": 22.341537,
+    "longitude": 77.089861
+  },
+  {
+    "name": "HOSANGABAD",
+    "state": "Madhya Pradesh",
+    "address": "1st Floor, Near Fouzdar Petrol Pump,Itarsi road,NH-69,Rasuliya,Hoshangabad (M.P.)-461001",
+    "pincode": "461001",
+    "phone": "",
+    "email": "",
+    "latitude": 22.744364,
+    "longitude": 77.719089
+  },
+  {
+    "name": "INDORE",
+    "state": "Madhya Pradesh",
+    "address": "Office No. 303 3rd  Floor, The Grace, Plot No. 1 & 2, Kibe Compound, Madhumilan Sqaure, Indore, Madhya Pradesh 452001",
+    "pincode": "452001",
+    "phone": "",
+    "email": "",
+    "latitude": 22.713761,
+    "longitude": 75.874269
+  },
+  {
+    "name": "INDORE ANNAPURNA ROAD",
+    "state": "Madhya Pradesh",
+    "address": "07,Vishal Nagar, Beside Narmada Jhabua Gramin Bank, Annapurna Road, Indore, MP- 452009",
+    "pincode": "452009",
+    "phone": "",
+    "email": "",
+    "latitude": 22.677415,
+    "longitude": 75.833836
+  },
+  {
+    "name": "INDORE VIJAY NAGAR",
+    "state": "Madhya Pradesh",
+    "address": "EC-70 (NEW ROAD), SCHEME NO 94 C , 1ST FLOOR, NEAR BOMBAY HOSPITAL, RING ROAD",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 22.7246302,
+    "longitude": 75.7999609
+  },
+  {
+    "name": "ITARSI",
+    "state": "Madhya Pradesh",
+    "address": "Ward No-11, Indira Colony, GROUND FLOOR, LIG-46, Zone-1, Itarsi, Madhya Pradesh 461111",
+    "pincode": "461111",
+    "phone": "",
+    "email": "",
+    "latitude": 22.6171822,
+    "longitude": 77.7692459
+  },
+  {
+    "name": "JABALPUR",
+    "state": "Madhya Pradesh",
+    "address": "2nd Floor, Shree Tower, Infront of Govt. District Library, Wright Town, Jabalpur - 482002",
+    "pincode": "482002",
+    "phone": "",
+    "email": "",
+    "latitude": 23.167557,
+    "longitude": 77.923772
+  },
+  {
+    "name": "KATNI",
+    "state": "Madhya Pradesh",
+    "address": "1st Floor, Above Mira Stores, Opposite Shri hospital, bargawa, Katni, MP- 483501",
+    "pincode": "483501",
+    "phone": "",
+    "email": "",
+    "latitude": 23.829572,
+    "longitude": 80.387684
+  },
+  {
+    "name": "KHANDWA",
+    "state": "Madhya Pradesh",
+    "address": "Murlidhar Business Park. Block-D. 2nd Floor. Shop No. 202. City Khandwa. Tehsil & Dist-Khandwa. Upper Zudio, Mansingka Tiraha; Pandhana Road Khandwa 450001. Madhya Pradesh",
+    "pincode": "450001",
+    "phone": "",
+    "email": "",
+    "latitude": 21.823321,
+    "longitude": 76.345169
+  },
+  {
+    "name": "KHARGONE",
+    "state": "Madhya Pradesh",
+    "address": "MAYA DEVI COMPLEX, PHASE-1, 1st FLOOR, SHOP NO 04, KHARGONE- M.P 451001",
+    "pincode": "451001",
+    "phone": "",
+    "email": "",
+    "latitude": 21.8156106,
+    "longitude": 75.6171889
+  },
+  {
+    "name": "MANASA",
+    "state": "Madhya Pradesh",
+    "address": "Shop No. 10 Laxminarayan Plaza Ground Floor Infront Of  BSNL office Manasa, M.P. - 458110",
+    "pincode": "458110",
+    "phone": "",
+    "email": "",
+    "latitude": 24.473361,
+    "longitude": 75.143086
+  },
+  {
+    "name": "Manawar",
+    "state": "Madhya Pradesh",
+    "address": "Ground Floor , WARD NO 14, MAA SEVA, Singhana Rd, behind SARDAR PATEL SCHOOL, Manawar, Madhya Pradesh - 454446",
+    "pincode": "454446",
+    "phone": "",
+    "email": "",
+    "latitude": 22.231642,
+    "longitude": 75.0835468
+  },
+  {
+    "name": "MANDLA",
+    "state": "Madhya Pradesh",
+    "address": "1ST FLOOR, PLOT NO 7/35, TILAK WARD, MANDLA, MADHYA PRADESH - 481661",
+    "pincode": "481661",
+    "phone": "",
+    "email": "",
+    "latitude": 22.5986947,
+    "longitude": 80.37137089
+  },
+  {
+    "name": "MANDSAUR",
+    "state": "Madhya Pradesh",
+    "address": "Plot No. 164, 1st Floor, Opp. Herbal Garden Gandhi Market, Near National Insurance, Mhow-Neemuch Road, Mandsaur - 458002",
+    "pincode": "458002",
+    "phone": "",
+    "email": "",
+    "latitude": 24.070284,
+    "longitude": 75.072139
+  },
+  {
+    "name": "NAGDA",
+    "state": "Madhya Pradesh",
+    "address": "Agrawal Building 116/A, 1st Floor, Kota Fatak, Near ICIC Bank , Ujjain Road, Nagda MP - 456335",
+    "pincode": "456335",
+    "phone": "",
+    "email": "",
+    "latitude": 23.45469,
+    "longitude": 75.428886
+  },
+  {
+    "name": "NEEMUCH",
+    "state": "Madhya Pradesh",
+    "address": "Plot No.51  First floor 14/3 Vikash Nagar lic road, Near Suzuki showroom Neemuch-458441",
+    "pincode": "458441",
+    "phone": "",
+    "email": "",
+    "latitude": 24.467272,
+    "longitude": 74.868696
+  },
+  {
+    "name": "PANDHURNA",
+    "state": "Madhya Pradesh",
+    "address": "First Floor, Plot No. 237, In Front of Shah H.P. Petrol Pump, PND Nagpur Road, Rani Durgawati Ward No. 24, Pandhurna, Distt. Chhindwara, Pandhurna, Madhya Pradesh 480334",
+    "pincode": "480334",
+    "phone": "",
+    "email": "",
+    "latitude": 21.5903886,
+    "longitude": 78.5358322
+  },
+  {
+    "name": "PIPARIYA",
+    "state": "Madhya Pradesh",
+    "address": "GROUND FLOOR, INDRA PALIWAL HOUSE, MAHARANA PRATAP WARD,INFRONT OF PATHAK CHAWL, SANDIYA ROAD, SBI ATM, PIPARIYA-M.P. 461775",
+    "pincode": "461775",
+    "phone": "",
+    "email": "",
+    "latitude": 22.7615113,
+    "longitude": 78.3531822
+  },
+  {
+    "name": "PITHAMPUR",
+    "state": "Madhya Pradesh",
+    "address": "Office No.- 5, 1st Floor, Indrasan Tower, Sector. No.- 1, Mhow-Neemuch Road, Pithampur, District ? Dhar, MP- 454774",
+    "pincode": "454774",
+    "phone": "",
+    "email": "",
+    "latitude": 22.606731,
+    "longitude": 75.685939
+  },
+  {
+    "name": "RAJGARH",
+    "state": "Madhya Pradesh",
+    "address": "WARD NO-15, 1st Floor , H.NO-7/820, PLOT NO-23/24, BY PASS ROAD, ZONE -1, Rajgarh, Madhya Pradesh 465661",
+    "pincode": "465661",
+    "phone": "",
+    "email": "",
+    "latitude": 24.0025899,
+    "longitude": 74.7218818
+  },
+  {
+    "name": "RATLAM",
+    "state": "Madhya Pradesh",
+    "address": "1st Floor,Plot No.18, Near Dat Ki Puliya, Opp. DRM Office, DO Batti, Ratlam,MP-457001.",
+    "pincode": "457001",
+    "phone": "",
+    "email": "",
+    "latitude": 23.334801,
+    "longitude": 75.045636
+  },
+  {
+    "name": "REWA",
+    "state": "Madhya Pradesh",
+    "address": "1st Floor, P-9, Above Union Bank of India , Satna Road, NH-7, Dhekaha, Rewa, Madhya Pradesh 486001",
+    "pincode": "486001",
+    "phone": "",
+    "email": "",
+    "latitude": 24.5433123,
+    "longitude": 81.2732423
+  },
+  {
+    "name": "SAGAR",
+    "state": "Madhya Pradesh",
+    "address": "1st Floor, Beside HDFC Bank, Jabalpur Road, Sadbhavana Nagar, Makronia Sagar (M.P) - 470004",
+    "pincode": "470004",
+    "phone": "",
+    "email": "",
+    "latitude": 23.854443,
+    "longitude": 78.794181
+  },
+  {
+    "name": "SANAWAD",
+    "state": "Madhya Pradesh",
+    "address": "Ground Floor, Near Police station, Nagar Palika Seema Old Indore Khandwa Road. Sanawad, Distt-Khargone-M.P 451111",
+    "pincode": "451111",
+    "phone": "",
+    "email": "",
+    "latitude": 22.1753232,
+    "longitude": 75.0727191
+  },
+  {
+    "name": "SATNA",
+    "state": "Madhya Pradesh",
+    "address": "2nd Floor, N K Chambers, Opposite Agarwal Tractors, Panna Naka, Satna-485001 M.P.",
+    "pincode": "485001",
+    "phone": "",
+    "email": "",
+    "latitude": 24.575827,
+    "longitude": 80.814772
+  },
+  {
+    "name": "SEHORE",
+    "state": "Madhya Pradesh",
+    "address": "Ground Floor, Saikharakhedi Road, Samrat Complex, Sehore Main Road, Jayanti Colony Badiyakheri, Sehore Madhya Pradesh-466001",
+    "pincode": "466001",
+    "phone": "",
+    "email": "",
+    "latitude": 23.1987168,
+    "longitude": 77.0882975
+  },
+  {
+    "name": "SEONI",
+    "state": "Madhya Pradesh",
+    "address": "1st Floor,Plot No. 64/2, Beside LIC Office, Above Kalyani Coffee House, Jabalpur Road, Seoni, MP- 480661",
+    "pincode": "480661",
+    "phone": "",
+    "email": "",
+    "latitude": 22.098088,
+    "longitude": 79.548767
+  },
+  {
+    "name": "SHAHDOL",
+    "state": "Madhya Pradesh",
+    "address": "1st Floor, 136, Ward No.18, Rama Bai Chowk, Shahdol",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 23.296266,
+    "longitude": 81.376042
+  },
+  {
+    "name": "SINGRAULI",
+    "state": "Madhya Pradesh",
+    "address": "487 , Ground Floor, Main road, Below Mahendra Finance , Waidhan, District- Singrauli, Madhya Pradesh - 486886",
+    "pincode": "486886",
+    "phone": "",
+    "email": "",
+    "latitude": 24.072812,
+    "longitude": 82.618484
+  },
+  {
+    "name": "TIKAMGARH",
+    "state": "Madhya Pradesh",
+    "address": "PLOT NO. 39,GROUND FLOOR, WARD NO 18, OLD SHAHAR JHANSI ROAD, TIKAMGARH, MADHYA PRADESH - 472001",
+    "pincode": "472001",
+    "phone": "",
+    "email": "",
+    "latitude": 24.7636871,
+    "longitude": 78.6936518
+  },
+  {
+    "name": "UJJAIN",
+    "state": "Madhya Pradesh",
+    "address": "1st Floor, Khanna Opticals, Opp. Narang Complex, Freeganj, Ujjian-456010(MP)",
+    "pincode": "456010",
+    "phone": "",
+    "email": "",
+    "latitude": 23.17841,
+    "longitude": 75.791591
+  },
+  {
+    "name": "VIDISHA",
+    "state": "Madhya Pradesh",
+    "address": "Gourav Business Square, Above MRF Show Room, 2nd Floor, Sanchi Road, Near Manohar Talkies, Vidhisha-464001 MP",
+    "pincode": "464001",
+    "phone": "",
+    "email": "",
+    "latitude": 23.519701,
+    "longitude": 77.799401
+  },
+  {
+    "name": "AHMEDNAGAR",
+    "state": "Maharashtra",
+    "address": "Office No-8 ,1st Floor,AMARDEEP COMPLEX,Above Laptop Bazaar,Sarjepura, Ahmednagar-414001",
+    "pincode": "414001",
+    "phone": "",
+    "email": "",
+    "latitude": 19.1037578,
+    "longitude": 74.7369461
+  },
+  {
+    "name": "AKOLA",
+    "state": "Maharashtra",
+    "address": "1st Floor, Unit No 34 & 36, Yamuna Tarang Complex, Amravati Road, Akola Maharas, Maharashtra 444001",
+    "pincode": "444001",
+    "phone": "",
+    "email": "",
+    "latitude": 20.698884032028,
+    "longitude": 77.012811941397
+  },
+  {
+    "name": "AMARAVATI",
+    "state": "Maharashtra",
+    "address": "Vimaco Tower, 2nd Floor, Near Usmania Masjid,Bus stand Road, Amravati-444601",
+    "pincode": "444601",
+    "phone": "",
+    "email": "",
+    "latitude": 20.9297926,
+    "longitude": 77.7589845
+  },
+  {
+    "name": "AURANGABAD",
+    "state": "Maharashtra",
+    "address": "Office No.3,1st Floor,Decent Enclave ,Opp.More Mall,Dargha Road,Aurangabad, Maharashtra -431005",
+    "pincode": "431005",
+    "phone": "",
+    "email": "",
+    "latitude": 19.8615596,
+    "longitude": 75.3354977
+  },
+  {
+    "name": "AURANGABAD AJINKYA PLAZA",
+    "state": "Maharashtra",
+    "address": "AJINKYA PLAZA, Ist FLOOR, GUT NO 107 &108 PLOT NO. 18(P),19,20,21,SATARA PARISAR, ABOVE HDFC BANK,BEED BYPASS ROAD, AURANGABAD - 431105 ",
+    "pincode": "431105",
+    "phone": "",
+    "email": "",
+    "latitude": 23.3240754,
+    "longitude": 73.8613341
+  },
+  {
+    "name": "BADLAPUR",
+    "state": "Maharashtra",
+    "address": "RAGHUNANDAN APARTMENT,103,FIRST FLOOR,KATRAP CHOWK,AMBERNAT-BADLAPUR MIDC HIGHWAY,BADLAPUR (EAST)421503.",
+    "pincode": "421503",
+    "phone": "",
+    "email": "",
+    "latitude": 19.168248,
+    "longitude": 73.230092
+  },
+  {
+    "name": "BANER",
+    "state": "Maharashtra",
+    "address": "Second Floor , ARIA TOWER, 2ND FLOOR, OFFICE NO.201, ABOVE PANJAB NATIONAL BANK, BANER- MAHALUNGE ROAD, BANER,PUNE. MAHARASHTRA-411045",
+    "pincode": "411045",
+    "phone": "",
+    "email": "",
+    "latitude": 18.5645584,
+    "longitude": 73.774862
+  },
+  {
+    "name": "BARAMATI",
+    "state": "Maharashtra",
+    "address": "Abhinkur Building, Mezzanine Floor, Plot No 12, Sr. No 40/3/A/1, Nira Road, Kasba , Baramati, Dist-Pune , Maharastra – 413102",
+    "pincode": "413102",
+    "phone": "",
+    "email": "",
+    "latitude": 18.1440935,
+    "longitude": 74.5313178
+  },
+  {
+    "name": "BELAPUR",
+    "state": "Maharashtra",
+    "address": "Casablanca , Office No. 305, 3rd Floor, Sector II, C.B.D. Navi Mumbai, Belapur-400614, Maharastra",
+    "pincode": "400614",
+    "phone": "",
+    "email": "",
+    "latitude": 19.015858,
+    "longitude": 73.0393795
+  },
+  {
+    "name": "BHANDARA",
+    "state": "Maharashtra",
+    "address": "Shop/office No.301, Katakwar Building, 3rd floor, Main Road, Station Road, near Jalaram Mange Karyalaya, Bhandara, Maharashtra 441904",
+    "pincode": "441904",
+    "phone": "",
+    "email": "",
+    "latitude": 21.173877,
+    "longitude": 79.6562597
+  },
+  {
+    "name": "BOISAR",
+    "state": "Maharashtra",
+    "address": "SHOP NO. 236B,259B & B237,B258, 2ND FLOOR, OSTWAL EMPIRE, ARIHANT E-TYPE, TAL-DIST- PALGHAR-BOISAR, MAHARASHTRA-401501",
+    "pincode": "401501",
+    "phone": "",
+    "email": "",
+    "latitude": 19.799761,
+    "longitude": 72.758794
+  },
+  {
+    "name": "BORIVALI",
+    "state": "Maharashtra",
+    "address": "No. III, BEARING C, OFFICE NO-2, 2ND FLOOR, FORTUNE AVIRAHI, A-WING, JAMBHLI GULLY, BORIVALI WEST, 104A OF, TPS Rd, near JAIN TEMPLE, Borivali, Maharashtra 400092",
+    "pincode": "400092",
+    "phone": "",
+    "email": "",
+    "latitude": 19.226494204296,
+    "longitude": 72.853361553451
+  },
+  {
+    "name": "CHAKAN",
+    "state": "Maharashtra",
+    "address": "3rd Floor, A-Wing, Office no - 301,Ghanwat Plaza, Talegaon-Chakan Rd, Chakan, Maharashtra 410501",
+    "pincode": "410501",
+    "phone": "",
+    "email": "",
+    "latitude": 18.756898,
+    "longitude": 73.85911
+  },
+  {
+    "name": "CHANDRAPUR",
+    "state": "Maharashtra",
+    "address": "1st Floor, Yergude Complex, Above Yergude Bichayat Kendra, Opposite Anjikar Automobiles, Bapat Nagar, Chandrapur.  442402",
+    "pincode": "442402",
+    "phone": "",
+    "email": "",
+    "latitude": 19.975445,
+    "longitude": 79.284111
+  },
+  {
+    "name": "CHIPLUN",
+    "state": "Maharashtra",
+    "address": "Ramkrishna,1st Floor, Office No.001, Chiplun Karad Road, Markandi, Chiplun-415605, Maharashtra",
+    "pincode": "415605",
+    "phone": "",
+    "email": "",
+    "latitude": 17.526083,
+    "longitude": 73.525728
+  },
+  {
+    "name": "DHULE",
+    "state": "Maharashtra",
+    "address": "Office No.111, First Floor, Kai. Abasaheb R. R. Patil, Vyapari Sankul, Parola Road, Dhule 424001 (Maharashtra)",
+    "pincode": "424001",
+    "phone": "",
+    "email": "",
+    "latitude": 20.90257,
+    "longitude": 74.779353
+  },
+  {
+    "name": "HADAPSAR",
+    "state": "Maharashtra",
+    "address": "Mate Hights, 2nd floor, Office no. 201-202, sr. no.- 15/12/3, Above Canara Bank, Magarpatta Road, Hadapsar- Pune- 411028",
+    "pincode": "411028",
+    "phone": "",
+    "email": "",
+    "latitude": 18.504496,
+    "longitude": 73.92647
+  },
+  {
+    "name": "HINJAWADI",
+    "state": "Maharashtra",
+    "address": "Office No. 104, 1st Floor, Sanskriti Arcade, Near PCMC School, Kaspate Vasti, Wakad, Hinjawadi, Pune -411057, Maharastra, India",
+    "pincode": "411057",
+    "phone": "",
+    "email": "",
+    "latitude": 18.5950293,
+    "longitude": 73.7741757
+  },
+  {
+    "name": "JALGAON",
+    "state": "Maharashtra",
+    "address": "SHOBHA SMRUTI, 1ST FLOOR, 100 FEET MAIN ADHARSH NAGAR ROAD, ABOVE ICICI BANK, JALGAON-425002, MAHARASTRA",
+    "pincode": "425002",
+    "phone": "",
+    "email": "",
+    "latitude": 21.01148,
+    "longitude": 75.567942
+  },
+  {
+    "name": "KALYAN",
+    "state": "Maharashtra",
+    "address": "Shop No 3, Ground floor, Aricia Altis, Agra Rd, near patri pool, near Sanai banquets, Bhanunagar Kalyan(West), Bail Bazar, Bhoiwada",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 19.2354728,
+    "longitude": 73.1163174
+  },
+  {
+    "name": "KALYAN VALLIPEER ROAD",
+    "state": "Maharashtra",
+    "address": "C J, JOSHI COMPLEX HS LTD, OFFICE NO. 202, 2ND FLOOR, VALLIPEER ROAD, OPP, KALAYAN RAIWALY STATION, ABOVE FEDRAL BANK, KALYAN, MAHARASTRA 421301",
+    "pincode": "421301",
+    "phone": "",
+    "email": "",
+    "latitude": 19.2357427,
+    "longitude": 73.1295224
+  },
+  {
+    "name": "KARAD",
+    "state": "Maharashtra",
+    "address": "Office No F-5,Laxmi Madhav Trade Center, First Floor, Opp Bus Stand Next To Alankar Hotel, Shanwar Peth, Karad, Maharashtra, India 415110",
+    "pincode": "415110",
+    "phone": "",
+    "email": "",
+    "latitude": 17.2834058,
+    "longitude": 74.1815516
+  },
+  {
+    "name": "KARJAT",
+    "state": "Maharashtra",
+    "address": "Office No. 102, Shivkrupa CHS, Opposite Sunil Chikki,old court road, Karjat (West)",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 18.910602,
+    "longitude": 73.322873
+  },
+  {
+    "name": "KHARADI",
+    "state": "Maharashtra",
+    "address": "1st Floor, Office No.101 & 102, Above IDBI Bank, Sr. No.5/2/2/1/, Kharadi Mudhwa Bypass,Gold Crest, Pune-411014",
+    "pincode": "411014",
+    "phone": "",
+    "email": "",
+    "latitude": 18.549511,
+    "longitude": 73.942847
+  },
+  {
+    "name": "KOLHAPUR",
+    "state": "Maharashtra",
+    "address": "Shop No. 109,1st Floor, REVOLUTION, E- Ward, Kolhapur Station Rd, New Shahupuri, Kolhapur, Maharashtra 416001",
+    "pincode": "416001",
+    "phone": "",
+    "email": "",
+    "latitude": 16.70499,
+    "longitude": 74.242793
+  },
+  {
+    "name": "LATUR",
+    "state": "Maharashtra",
+    "address": "Office No. 202, 2nd Floor, Sonavna Tower, Main Road, Mini Market Chowk, Above Bank Of Maharashtra, Latur-413512",
+    "pincode": "413512",
+    "phone": "",
+    "email": "",
+    "latitude": 18.39882,
+    "longitude": 76.575684
+  },
+  {
+    "name": "MAHAD",
+    "state": "Maharashtra",
+    "address": "MADHYAMA TRI CITY,A WING,1ST FLOOR,OFFICE NO.16,NEAR CHAVDARTALE,DONGRI POOL,MAHAD,DIST - RAIGAD MAHARASHTRA - 402301",
+    "pincode": "402301",
+    "phone": "",
+    "email": "",
+    "latitude": 18.080215,
+    "longitude": 73.419552
+  },
+  {
+    "name": "MUMBAI",
+    "state": "Maharashtra",
+    "address": "D-313, 3rd Floor, Kanakia Zillion, Junction of CST and LBS Road, Kurla West, Mumbai - 400070",
+    "pincode": "400070",
+    "phone": "",
+    "email": "",
+    "latitude": 19.075416,
+    "longitude": 72.87662
+  },
+  {
+    "name": "NAGPUR",
+    "state": "Maharashtra",
+    "address": "2nd Floor,Swami Sadan,Jhanda Chowk,Dharmpeth,Near Joshi Uphar Gruh,Nagpur,Maharashtra",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 21.141662,
+    "longitude": 79.064652
+  },
+  {
+    "name": "NAGPUR BESA ROAD",
+    "state": "Maharashtra",
+    "address": "Shop No.204, 2nd Floor, Shanti Heights, Shanti Park,Above SBI Bank,Manish Nagar, Besa Road,Nagpur-440037, Maharashtra",
+    "pincode": "440037",
+    "phone": "",
+    "email": "",
+    "latitude": 21.088263,
+    "longitude": 79.081108
+  },
+  {
+    "name": "NANDED",
+    "state": "Maharashtra",
+    "address": "MILLENNIUM TOWER, OFFICE NO. 302, 3RD FLOOR, NANDED MALEGAON ROAD, NANDED , MAHARASTRA -431605",
+    "pincode": "431605",
+    "phone": "",
+    "email": "",
+    "latitude": 19.1871676,
+    "longitude": 76.3002658
+  },
+  {
+    "name": "NASIK",
+    "state": "Maharashtra",
+    "address": "Midas Tower, 1st Floor, At Survey Number 717/1B/2B, Final Plot No. 459, College Road, TP Scheme No. II, Village, Nashik -425002, Maharashtra",
+    "pincode": "425002",
+    "phone": "",
+    "email": "",
+    "latitude": 19.984491,
+    "longitude": 73.782902
+  },
+  {
+    "name": "PANVEL",
+    "state": "Maharashtra",
+    "address": "Neelkant Landmark,5th Floor,Office No.502,Behind Orion Mall,Near ST Stand,Old Panvel -410206",
+    "pincode": "410206",
+    "phone": "",
+    "email": "",
+    "latitude": 18.994548,
+    "longitude": 73.116124
+  },
+  {
+    "name": "PEN",
+    "state": "Maharashtra",
+    "address": "Mhatre Bhuvan,2nd Floor, Office No.4, Chinchpada Road, Near Urdu School, oppt. Trimurti Adhar Hospital, Near Alishan Super Market, At post Taluka-PEN-Dist- Raigad-402107- Maharashtra",
+    "pincode": "402107",
+    "phone": "",
+    "email": "",
+    "latitude": 18.733453,
+    "longitude": 73.092681
+  },
+  {
+    "name": "PIMPRI",
+    "state": "Maharashtra",
+    "address": "RAMA EQUATOR. Office No,303,304,305 3RD Floor, Next To City International School. Morwadi, Pimpri, Pune. 411018",
+    "pincode": "411018",
+    "phone": "",
+    "email": "",
+    "latitude": 18.6334784,
+    "longitude": 73.8040463
+  },
+  {
+    "name": "PUNE",
+    "state": "Maharashtra",
+    "address": "Office No.201, Atharva Plaza, 2nd Floor, Pune Satara Road, Dhankawadi, Pune-411043",
+    "pincode": "411043",
+    "phone": "",
+    "email": "",
+    "latitude": 18.47019386,
+    "longitude": 73.85716248
+  },
+  {
+    "name": "RATNAGIRI",
+    "state": "Maharashtra",
+    "address": "106, 1st Floor, Arihant Space Center, Maruti Mandir Circle, Near Lotlikar Hospital, Ratnagiri -415612",
+    "pincode": "415612",
+    "phone": "",
+    "email": "",
+    "latitude": 16.991099,
+    "longitude": 73.3147349
+  },
+  {
+    "name": "SANGLI",
+    "state": "Maharashtra",
+    "address": "Khot Empire, 3rd Floor, Appo. Market Yard, Sangli Miraj Road, Sangli, Maharashtra – 416410",
+    "pincode": "416410",
+    "phone": "",
+    "email": "",
+    "latitude": 16.852458,
+    "longitude": 72.5838961
+  },
+  {
+    "name": "SATARA",
+    "state": "Maharashtra",
+    "address": "OFFICE NO.7,2ND FLOOR,ADARSH CORNER,SR.NO.287/1 TO 7/6, PLOT NO. 3 OF FINAL PLOT NO.12,RADHIKA ROAD,OPP. HOTEL RAJTARA,KARANJE SATARA-415001",
+    "pincode": "415001",
+    "phone": "",
+    "email": "",
+    "latitude": 17.690942,
+    "longitude": 73.998989
+  },
+  {
+    "name": "SHIRUR",
+    "state": "Maharashtra",
+    "address": "First Floor. Shirur Central, Shop No-B-214-15-16 & B-232-33-34, Beside L&T Finance. Above ICICI Bank, Next to Shirur Bus Stand. Shirur. 412210. Maharashtra",
+    "pincode": "412210",
+    "phone": "",
+    "email": "",
+    "latitude": 18.8270403,
+    "longitude": 73.3711627
+  },
+  {
+    "name": "SHIVAJI NAGAR PUNE",
+    "state": "Maharashtra",
+    "address": "Office No. 702, 7th floor, Kohinoor B zone, metro station, opposite to Shivaji nagar, Narveer Tanaji Wadi, Shivajinagar, Pune, Maharashtra 411005",
+    "pincode": "411005",
+    "phone": "",
+    "email": "",
+    "latitude": 18.533672,
+    "longitude": 73.852739
+  },
+  {
+    "name": "SHRIRAMPUR",
+    "state": "Maharashtra",
+    "address": "AARIHANT TOWER, 1ST FLOOR, OFFICE NO 1, BELAPUR ROAD, SHRIRAMPUR, MAHARASTRA-413709",
+    "pincode": "413709",
+    "phone": "",
+    "email": "",
+    "latitude": 19.615303,
+    "longitude": 74.657397
+  },
+  {
+    "name": "SOLAPUR",
+    "state": "Maharashtra",
+    "address": "2nd Floor, ‘Saraswati Height’,Plot No. 5, Narsinh Nagar, Opp. D-Mart, Jule Solapur, Solapur-413008",
+    "pincode": "413008",
+    "phone": "",
+    "email": "",
+    "latitude": 17.634569,
+    "longitude": 75.913694
+  },
+  {
+    "name": "THANE",
+    "state": "Maharashtra",
+    "address": "1st Floor, A.D.J. Residency, Royal House, Behind Wood Mall, LBS Marg, Thane (W) Maharashtra 400601",
+    "pincode": "400601",
+    "phone": "",
+    "email": "",
+    "latitude": 19.185265,
+    "longitude": 72.958743
+  },
+  {
+    "name": "TITWALA",
+    "state": "Maharashtra",
+    "address": "Shop/office No. 101,UMA DEEP,Ganesh Mandir Road, Titwala -421605, Maharashtra",
+    "pincode": "421605",
+    "phone": "",
+    "email": "",
+    "latitude": 19.299396,
+    "longitude": 73.219165
+  },
+  {
+    "name": "VASAI",
+    "state": "Maharashtra",
+    "address": "B-204 to 207,Royal Shopping Center, Ambadi Road, Vasai West, Thane ,Maharashtra - 401202",
+    "pincode": "401202",
+    "phone": "",
+    "email": "",
+    "latitude": 19.385967,
+    "longitude": 72.826812
+  },
+  {
+    "name": "VASAI AMBADI ROAD",
+    "state": "Maharashtra",
+    "address": "Flat No. A2, Second Floor, Sai Tower CHS Ltd., Ambadi Road, Vasai, Maharashtra 401202",
+    "pincode": "401202",
+    "phone": "",
+    "email": "",
+    "latitude": 19.3854303,
+    "longitude": 72.826764
+  },
+  {
+    "name": "VIRAR",
+    "state": "Maharashtra",
+    "address": "Office No.3 &4,3rd Floor,Viva-Gokul Arcade,Virar,Mumbai, Maharashtra 401305 ",
+    "pincode": "401305",
+    "phone": "",
+    "email": "",
+    "latitude": 19.447542,
+    "longitude": 72.800949
+  },
+  {
+    "name": "WAGHOLI",
+    "state": "Maharashtra",
+    "address": "Office No. A-214, 2nd Floor, Oxy Primo, A Wing, G.NO. 559/1, BAKORI PHATA , WAGHOLI, Maharashtra -412207",
+    "pincode": "412207",
+    "phone": "",
+    "email": "",
+    "latitude": 18.590303,
+    "longitude": 73.997459
+  },
+  {
+    "name": "WARDHA",
+    "state": "Maharashtra",
+    "address": " 1ST FLOOR, MANGALAM BUILDING, INFRONT OF SHIVA VAIBHAV MANGAL KARYALAY, GANDHI NAGAR, BACHLOR RODA, WARDHA-442001, MAHARASHTRA",
+    "pincode": "442001",
+    "phone": "",
+    "email": "",
+    "latitude": 20.7517211,
+    "longitude": 78.5999401
+  },
+  {
+    "name": "WASHIM",
+    "state": "Maharashtra",
+    "address": "Shop No-30, Patni Commercial Complex, Risod Naka Road, Washim, Maharashtra 444505",
+    "pincode": "444505",
+    "phone": "",
+    "email": "",
+    "latitude": 20.109965,
+    "longitude": 77.127161
+  },
+  {
+    "name": "YAVATMAL",
+    "state": "Maharashtra",
+    "address": "Pride Plaza, Shop No. 3 & 4, 1st floor, Main Road Civil Lane, Poonam Chowk, Yavatmal-445001",
+    "pincode": "445001",
+    "phone": "",
+    "email": "",
+    "latitude": 20.3935795,
+    "longitude": 78.1291832
+  },
+  {
+    "name": "BARGARH",
+    "state": "Odisha",
+    "address": "1st Floor, Khata No 2414/5432, NH-06, Bhatli Rd, Near Kishore Nursing home, above Mannapuram Gold Loan, Bargarh, Odisha 768028",
+    "pincode": "768028",
+    "phone": "",
+    "email": "",
+    "latitude": 21.3430841,
+    "longitude": 83.6098516
+  },
+  {
+    "name": "BERHAMPUR",
+    "state": "Odisha",
+    "address": "First Floor, Khodasingi Main Road, Near Indian Oil Petrol Pump, Berhampur, Odisha - 760010",
+    "pincode": "760010",
+    "phone": "",
+    "email": "",
+    "latitude": 19.31118,
+    "longitude": 84.83432
+  },
+  {
+    "name": "BHUBANESHWAR",
+    "state": "Odisha",
+    "address": "N5/123, First Floor, Jaydev Vihar, Near Biju Pattnaik College, Bhubaneshwar, Odisha 751015",
+    "pincode": "751015",
+    "phone": "",
+    "email": "",
+    "latitude": 751015,
+    "longitude": 85.81664
+  },
+  {
+    "name": "CUTTACK",
+    "state": "Odisha",
+    "address": "Plot No. 1035/1159, First Floor, Near Axis Bank, Jagatpur,",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 20.4948937,
+    "longitude": 85.9335854
+  },
+  {
+    "name": "JAJPUR",
+    "state": "Odisha",
+    "address": "1st Floor, Office No. 01, Plot No. 636, Biswal Building NH-215, Near Dev Plaza, Jajpur, Odisha 755019",
+    "pincode": "755019",
+    "phone": "",
+    "email": "",
+    "latitude": 20.9395311,
+    "longitude": 86.1533103
+  },
+  {
+    "name": "PURI",
+    "state": "Odisha",
+    "address": "2nd Floor, Samanta Chandrashekhar Nagar, VIP Road, Near PKDA",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 19.806316,
+    "longitude": 85.832855
+  },
+  {
+    "name": "ABOHAR",
+    "state": "Punjab",
+    "address": "1st Floor, SCO-2, Abha City Square, Near Bus Stand, In Front of BSNL Office, Abohar, Distt. Fazilka, Abohar, Punjab 152116",
+    "pincode": "152116",
+    "phone": "",
+    "email": "",
+    "latitude": 30.1445365,
+    "longitude": 74.2015345
+  },
+  {
+    "name": "KHARAR",
+    "state": "Punjab",
+    "address": "1ST FLOOR SCO-BO 023/397, SEC-125 CHANDIGARH-KHARAR ROAD, ,KHARAR, DISTRICT MOHALI, PUNJAB -140301",
+    "pincode": "140301",
+    "phone": "",
+    "email": "",
+    "latitude": 30.7484534,
+    "longitude": 76.64255098
+  },
+  {
+    "name": "RUPNAGAR",
+    "state": "Punjab",
+    "address": "1st Floor, SCO No. 39, BSA Nagar, Bella Road, Rupnagar – 140001 – Punjab",
+    "pincode": "140001",
+    "phone": "",
+    "email": "",
+    "latitude": 30.962359,
+    "longitude": 76.51981
+  },
+  {
+    "name": "ZIRAKPUR",
+    "state": "Punjab",
+    "address": "SHOP/OFFICE NO.24, 3RD FLOOR, MOHALI CITY SQUARE, PATIALA ROAD, ZIRAKPUR, DISTRICT. MOHALI, PUNJAB- 140603",
+    "pincode": "140603",
+    "phone": "",
+    "email": "",
+    "latitude": 30.63989241,
+    "longitude": 76.80379627
+  },
+  {
+    "name": "ABU ROAD",
+    "state": "Rajasthan",
+    "address": "2nd Floor, Nakoda Tower, Opp. Shanti Kunj Park, Choudhary Colony, Abu Road, Rajasthan -307026",
+    "pincode": "307026",
+    "phone": "",
+    "email": "",
+    "latitude": 24.4921851,
+    "longitude": 63.8281862
+  },
+  {
+    "name": "AJEETGARH",
+    "state": "Rajasthan",
+    "address": "1st Floor, Shri Sai Naryan Complex, Shahpura Rd, opp. Triveni Marraige Garden, Ajeetgarh, Rajasthan 332701",
+    "pincode": "332701",
+    "phone": "",
+    "email": "",
+    "latitude": 27.411531,
+    "longitude": 75.789957
+  },
+  {
+    "name": "AJMER",
+    "state": "Rajasthan",
+    "address": "Hariom Complex, Plot No. 1, 1st Floor, Makarwali Rd, above Canara Bank, Ajmer, Rajasthan 305001",
+    "pincode": "305001",
+    "phone": "",
+    "email": "",
+    "latitude": 26.4989644,
+    "longitude": 74.628186
+  },
+  {
+    "name": "ALWAR",
+    "state": "Rajasthan",
+    "address": "1ST FLOOR, ABOVE BANK OF BARODA, PLOT NO.6, LAJPAT NAGAR, SCHEME NO.2, ALWAR-301001, RAJASTHAN INDIA",
+    "pincode": "301001",
+    "phone": "",
+    "email": "",
+    "latitude": 27.569267,
+    "longitude": 76.614199
+  },
+  {
+    "name": "ANOOPGARH",
+    "state": "Rajasthan",
+    "address": "Plot No.67, 1st Floor, Near SBI Bank, Railway Station Road, Anupgarh - Rajasthan -335701",
+    "pincode": "335701",
+    "phone": "",
+    "email": "",
+    "latitude": 29.1955343,
+    "longitude": 73.2062239
+  },
+  {
+    "name": "ASIND",
+    "state": "Rajasthan",
+    "address": "Shop No.1, Albhashar Complex, Bhim Road, Chungi Naka, Asind, Dist-Bhilwara-311301 Rajasthan",
+    "pincode": "311301",
+    "phone": "",
+    "email": "",
+    "latitude": 25.7418435,
+    "longitude": 74.3271066
+  },
+  {
+    "name": "BAGRU",
+    "state": "Rajasthan",
+    "address": "1st Floor, Balaji Plaza, Baba Market, Bagru, Dist.- Jaipur-303007 Rajasthan",
+    "pincode": "303007",
+    "phone": "",
+    "email": "",
+    "latitude": 26.821159,
+    "longitude": 75.54296
+  },
+  {
+    "name": "BALOTRA",
+    "state": "Rajasthan",
+    "address": "1st floor, Shiv complex, khed road, Balotra - 344022, Rajasthan",
+    "pincode": "344022",
+    "phone": "",
+    "email": "",
+    "latitude": 25.834183,
+    "longitude": 72.230585
+  },
+  {
+    "name": "BANSWARA",
+    "state": "Rajasthan",
+    "address": "1st Floor, R S Square, Shop No 115, Opp. Mahi Colony, Near Housing Board Circle,Udaipur Road, Banswara- 327001 (Rajasthan)",
+    "pincode": "327001",
+    "phone": "",
+    "email": "",
+    "latitude": 23.556816,
+    "longitude": 74.436929
+  },
+  {
+    "name": "BANSWARA DUNGARPUR ROAD",
+    "state": "Rajasthan",
+    "address": "Prince Galaxy Tower, Plot No. 15A & 15B, 1st Floor, Dungarpur Road, Banswara, Rajasthan - 327001",
+    "pincode": "327001",
+    "phone": "",
+    "email": "",
+    "latitude": 23.5460188,
+    "longitude": 74.4383279
+  },
+  {
+    "name": "BARAN",
+    "state": "Rajasthan",
+    "address": "2nd Floor, Satya Place Building, Kota Road, Baran 325205, Rajasthan",
+    "pincode": "325205",
+    "phone": "",
+    "email": "",
+    "latitude": 25.098772,
+    "longitude": 76.504705
+  },
+  {
+    "name": "BARMER",
+    "state": "Rajasthan",
+    "address": "1ST FLOOR, VANKAL TOWER, RAI COLONY ROAD, BARMER, RAJASTHAN-344001",
+    "pincode": "344001",
+    "phone": "",
+    "email": "",
+    "latitude": 25.751434,
+    "longitude": 71.393935
+  },
+  {
+    "name": "BASSI",
+    "state": "Rajasthan",
+    "address": "1st Floor. Prabhu Colony, Potlya Market, Bassi , Jaipur - 303301",
+    "pincode": "303301",
+    "phone": "",
+    "email": "",
+    "latitude": 26.838316,
+    "longitude": 76.052314
+  },
+  {
+    "name": "BEAWAR",
+    "state": "Rajasthan",
+    "address": "2nd Floor, Shree Siddhi Vinayak Market ,Opp. City cinema Station Road Beawar 305901",
+    "pincode": "305901",
+    "phone": "",
+    "email": "",
+    "latitude": 26.10426,
+    "longitude": 74.313434
+  },
+  {
+    "name": "BEGUN",
+    "state": "Rajasthan",
+    "address": "Ward No.1, Chittor Road, Near HDB Financial , Begun,  Chittorgarh-Rajasthan 312023.",
+    "pincode": "312023",
+    "phone": "",
+    "email": "",
+    "latitude": 24.99533,
+    "longitude": 75.013575
+  },
+  {
+    "name": "BHADRA",
+    "state": "Rajasthan",
+    "address": "1st floor dariya singh plaza,opp BJP office Sahwa Rd, Bhadra, Rajasthan 335501",
+    "pincode": "335501",
+    "phone": "",
+    "email": "",
+    "latitude": 29.101939,
+    "longitude": 75.164387
+  },
+  {
+    "name": "BHARATPUR",
+    "state": "Rajasthan",
+    "address": "1st Floor, Exhibition Road, Kumher Gate Circle, Above Bharat Bajaj, near Bank Of Baroda",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 27.218053,
+    "longitude": 77.481837
+  },
+  {
+    "name": "BHILWARA",
+    "state": "Rajasthan",
+    "address": "Ground Floor, Commercial Plot No. 2751/1 & 2751/2, K K Tower, Revenue Village Bhilwara, Sancheti Colony, Near Mirchi Mandi, Bhilwara - 311001, Rajasthan.",
+    "pincode": "311001",
+    "phone": "",
+    "email": "",
+    "latitude": 25.345687,
+    "longitude": 74.621092
+  },
+  {
+    "name": "BHIM",
+    "state": "Rajasthan",
+    "address": "IST FLOOR, DHANLAXMI TOWER, NEAR TRUCK CHAURAHA, BHIM, DISTRICT, RAJSAMAND, RAJASTHAN - 305921",
+    "pincode": "305921",
+    "phone": "",
+    "email": "",
+    "latitude": 25.737028,
+    "longitude": 74.07753
+  },
+  {
+    "name": "BHINMAL",
+    "state": "Rajasthan",
+    "address": "Shop No- 31, Shree Sai Complex, Above Axis Bank, Station Road, Bhinmal, Bhinmal Dist- Jalore (Raj), Bhinmal, Rajasthan 343029",
+    "pincode": "343029",
+    "phone": "",
+    "email": "",
+    "latitude": 25.00385,
+    "longitude": 72.278195
+  },
+  {
+    "name": "BHIWADI",
+    "state": "Rajasthan",
+    "address": "D-203,1st Floor,Bhagat Singh Colony,Above Axis Bank,Alwar bhiwadi bypass,Bhiwadi,Dist-Alwar",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 28.205307,
+    "longitude": 76.808629
+  },
+  {
+    "name": "BIJAYNAGAR",
+    "state": "Rajasthan",
+    "address": "1st Floor Block No-5, Jyoti Arcade, Near Pragya School. Beawar Road , Bijaynagar. Distt-Beawar. Rajasthan-305624",
+    "pincode": "305624",
+    "phone": "",
+    "email": "",
+    "latitude": 25.93008,
+    "longitude": 74.635777
+  },
+  {
+    "name": "BIKANER",
+    "state": "Rajasthan",
+    "address": "2nd Floor,Plot No.8, Gopali Sadan, Nr. Railway overbrigge, Rani Sati, Bazaar, Bikaner-334001",
+    "pincode": "334001",
+    "phone": "",
+    "email": "",
+    "latitude": 28.007302,
+    "longitude": 73.322921
+  },
+  {
+    "name": "BIKANER SRIGANGANAGAR ROAD",
+    "state": "Rajasthan",
+    "address": "1ST FLOOR, CR TOWER,OPP.RCP COLONY, SRIGANGANAGAR ROAD,BIKANER- 334001",
+    "pincode": "334001",
+    "phone": "",
+    "email": "",
+    "latitude": 28.047083,
+    "longitude": 73.328072
+  },
+  {
+    "name": "BILARA",
+    "state": "Rajasthan",
+    "address": "1ST FLOOR, PLOT NO.1, YADUVEER SINGH COMPLEX, POLIYAWAS, AJMER ROAD, NEAR HDFC BANK, BILARA, DISTRICT JODHPUR, RAJASTHAN -342602.",
+    "pincode": "342602",
+    "phone": "",
+    "email": "",
+    "latitude": 26.1782452,
+    "longitude": 73.70746774
+  },
+  {
+    "name": "BUNDI",
+    "state": "Rajasthan",
+    "address": "1st Floor, Ambedkar Circle, Lanka Gate Road, Income Tax Office, Bundi, Rajasthan 323001",
+    "pincode": "323001",
+    "phone": "",
+    "email": "",
+    "latitude": 25.4343882,
+    "longitude": 75.637387
+  },
+  {
+    "name": "CHHABRA",
+    "state": "Rajasthan",
+    "address": "Ground Floor Opp. ADJ Court, Kumbraj Road, Chhabra, Rajasthan-303702",
+    "pincode": "303702",
+    "phone": "",
+    "email": "",
+    "latitude": 24.669715,
+    "longitude": 76.83703
+  },
+  {
+    "name": "CHHITORGARH",
+    "state": "Rajasthan",
+    "address": "PLOT NO -3, KAILASH NAGAR, CHAMTI KHERA CHOWK, CHAMTI KHERA ROAD, CHITTORGARH-312001,RAJASTHAN",
+    "pincode": "312001",
+    "phone": "",
+    "email": "",
+    "latitude": 24.8820747,
+    "longitude": 74.6309021
+  },
+  {
+    "name": "CHIRAWA",
+    "state": "Rajasthan",
+    "address": "1st Floor, Above Axis Bank, Pilani Road, Chirawa,Jhunjhunu-Rajasthan,333026",
+    "pincode": "333026",
+    "phone": "",
+    "email": "",
+    "latitude": 28.247783,
+    "longitude": 75.650212
+  },
+  {
+    "name": "CHOMU",
+    "state": "Rajasthan",
+    "address": "First Floor Opp. Indian patrol pump, Jaipur Road, Chomu, Jaipur, Rajasthan-303702",
+    "pincode": "303702",
+    "phone": "",
+    "email": "",
+    "latitude": 27.165053,
+    "longitude": 75.71881
+  },
+  {
+    "name": "CHURU",
+    "state": "Rajasthan",
+    "address": "First Floor, Above SBI Bank, Opp. Rishi School, Purani Sadak, Churu, Dist.- Churu, Rajasthan-331001",
+    "pincode": "331001",
+    "phone": "",
+    "email": "",
+    "latitude": 28.292483,
+    "longitude": 74.955816
+  },
+  {
+    "name": "DAUSA",
+    "state": "Rajasthan",
+    "address": "PLOT NO.R-1156/3, SAINTHAL MODH, NEAR OSWAL PETROL PUMP, DIST-DAUSA.PIN-303303. RAJASTHAN",
+    "pincode": "303303",
+    "phone": "",
+    "email": "",
+    "latitude": 26.8983791,
+    "longitude": 73.3220606
+  },
+  {
+    "name": "DEEDWANA",
+    "state": "Rajasthan",
+    "address": "Shop No.29 & 30, Ground Floor, Hospital Circle, Didwana, Nagaur, Rajasthan- 341303.",
+    "pincode": "341303",
+    "phone": "",
+    "email": "",
+    "latitude": 27.402163,
+    "longitude": 74.564814
+  },
+  {
+    "name": "DEGANA",
+    "state": "Rajasthan",
+    "address": "1ST FLOOR. KILAK PLAZA, BEHIND PANDIYA BHAWAN. NEAR MIDDLE GIRL’S SCHOOL, DEGANA, DISTRICT NAGAUR, RAJASTHAN-341503",
+    "pincode": "341503",
+    "phone": "",
+    "email": "",
+    "latitude": 26.89589826,
+    "longitude": 74.32185613
+  },
+  {
+    "name": "DEOLI",
+    "state": "Rajasthan",
+    "address": "Suwalka Complex, 1st Floor, Opp. Govt.College, Jaipur Road, Deoli-Rajasthan -Pin code - 304804",
+    "pincode": "304804",
+    "phone": "",
+    "email": "",
+    "latitude": 25.7599035,
+    "longitude": 74.8250299
+  },
+  {
+    "name": "DUDU",
+    "state": "Rajasthan",
+    "address": "Ground Floor,Near Power House, N.H. 8, Dudu, Dist. Jaipur, Rajasthan-303008",
+    "pincode": "303008",
+    "phone": "",
+    "email": "",
+    "latitude": 26.682768,
+    "longitude": 75.23742
+  },
+  {
+    "name": "DUNGARGARH",
+    "state": "Rajasthan",
+    "address": "1ST FLOOR, STATION ROAD, PANI KI TANKI KE PASS, DUNGARGARH,- 331803",
+    "pincode": "331803",
+    "phone": "",
+    "email": "",
+    "latitude": 28.088893,
+    "longitude": 74.008275
+  },
+  {
+    "name": "DUNGARPUR",
+    "state": "Rajasthan",
+    "address": "1st Floor, Near Muthoot Finance, Main Sagvada Road, Shastri Marg Collage Road",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 23.8467,
+    "longitude": 73.721094
+  },
+  {
+    "name": "FATEHNAGAR",
+    "state": "Rajasthan",
+    "address": "Ground Floor, Plot No-L, Udaipur Road, Fatehnagar, Udaipur, Rajasthan-313205",
+    "pincode": "313205",
+    "phone": "",
+    "email": "",
+    "latitude": 24.8115125,
+    "longitude": 74.087116
+  },
+  {
+    "name": "GANGAPUR",
+    "state": "Rajasthan",
+    "address": "Plot No.3&4, Ground Floor, Ward No.6, Near Geeta Complex, Saharda Chouraha Road, Gangapur,311801 Rajasthan",
+    "pincode": "311801",
+    "phone": "",
+    "email": "",
+    "latitude": 25.207217,
+    "longitude": 74.250229
+  },
+  {
+    "name": "HANUMANGARH",
+    "state": "Rajasthan",
+    "address": "1st Floor,Baba shyam singh complex  , Opp narang hotel , Hanumangarh Junction,Hanumangarh ,Rajasthan - 335512",
+    "pincode": "335512",
+    "phone": "",
+    "email": "",
+    "latitude": 29.605935,
+    "longitude": 74.291764
+  },
+  {
+    "name": "ITAWA",
+    "state": "Rajasthan",
+    "address": "Ground Floor, Near Jain Oil Mill Opp Jodaliya Balaji Temple, Khatoli Road, Distt, Itawa, Rajasthan 325004",
+    "pincode": "325004",
+    "phone": "",
+    "email": "",
+    "latitude": 25.5475333,
+    "longitude": 76.3196116
+  },
+  {
+    "name": "JAIPUR",
+    "state": "Rajasthan",
+    "address": "101-105, 1st Floor, Southend Square, Mansarovar Industrial Area, Jaipur-302020",
+    "pincode": "302020",
+    "phone": "",
+    "email": "",
+    "latitude": 26.830414,
+    "longitude": 75.775432
+  },
+  {
+    "name": "JAIPUR AJMER ROAD",
+    "state": "Rajasthan",
+    "address": "Diamond Tower, 1st Floor, Ajmer DCM Road, Jaipur, Rajasthan",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 26.898923,
+    "longitude": 75.756767
+  },
+  {
+    "name": "JAIPUR DHER KE BALAJI",
+    "state": "Rajasthan",
+    "address": "1st Floor, Plot No.53, Parsharam Nagar, Sikar Rd, Dher ka Balaji, Jaipur, Rajasthan 302039",
+    "pincode": "302039",
+    "phone": "",
+    "email": "",
+    "latitude": 26.95405,
+    "longitude": 75.771229
+  },
+  {
+    "name": "JAIPUR JAGATPURA",
+    "state": "Rajasthan",
+    "address": "Plot No.1, Meenakshi Tower, Vishnupuri, Jagatpura Road, Jaipur-302017, Rajasthan",
+    "pincode": "302017",
+    "phone": "",
+    "email": "",
+    "latitude": 26.847808,
+    "longitude": 75.8269513
+  },
+  {
+    "name": "JAIPUR KALWAR ROAD",
+    "state": "Rajasthan",
+    "address": "1st floor, P No. 73, 74, 75 Patel Nagar, Govindpura Kalwar road, jaipur 302012 Near Govindpura main stand",
+    "pincode": "302012",
+    "phone": "",
+    "email": "",
+    "latitude": 26.9514349,
+    "longitude": 75.7036369
+  },
+  {
+    "name": "JAIPUR LOHA MANDI ROAD",
+    "state": "Rajasthan",
+    "address": "Plot No-7 & 8, 1st Floor, Usha Colony, Machda, New Loha Mandi Road, Jaipur, Rajasthan - 302013",
+    "pincode": "302013",
+    "phone": "",
+    "email": "",
+    "latitude": 26.995404093577,
+    "longitude": 75.761323199904
+  },
+  {
+    "name": "JAIPUR MAHAPURA",
+    "state": "Rajasthan",
+    "address": "Ground Floor, Balaji Market, Bus Stand, Mahapura- Jaipur. PIN-302026",
+    "pincode": "302026",
+    "phone": "",
+    "email": "",
+    "latitude": 26.8481986,
+    "longitude": 75.6709025
+  },
+  {
+    "name": "JAIPUR RAJAPARK",
+    "state": "Rajasthan",
+    "address": "2nd Floor, Delight Tower, B-23, Govind Marg, Opp- Parnami Mandir, Rajapark, Jaipur -302004,",
+    "pincode": "302004",
+    "phone": "",
+    "email": "",
+    "latitude": 26.897831,
+    "longitude": 75.823451
+  },
+  {
+    "name": "JAIPUR SANGAM TOWER",
+    "state": "Rajasthan",
+    "address": "113 &,210 1st Floor & 2nd Floor, Sangam Tower, Church Road,Jaipur, Rajasthan 302001",
+    "pincode": "302001",
+    "phone": "",
+    "email": "",
+    "latitude": 26.916704,
+    "longitude": 75.798609
+  },
+  {
+    "name": "JAIPUR VATIKA ROAD",
+    "state": "Rajasthan",
+    "address": "1ST FLOOR,. PLOT NO. 1,SHIV NAGAR,NEAR SHIV TEMPLE, VATIKA ROAD, JAIPUR , RAJASTHAN -303905",
+    "pincode": "303905",
+    "phone": "",
+    "email": "",
+    "latitude": 26.743037,
+    "longitude": 75.8196482
+  },
+  {
+    "name": "JAITARAN",
+    "state": "Rajasthan",
+    "address": "1st Floor, Oppo. ICICI Bank, Nimaj, Road, Jaitaran, Rajasthan 306302",
+    "pincode": "306302",
+    "phone": "",
+    "email": "",
+    "latitude": 26.2016554,
+    "longitude": 73.9465926
+  },
+  {
+    "name": "JALORE",
+    "state": "Rajasthan",
+    "address": "Plot no H -03 First Floor, Shivaji Nagar, Aahore Circle, Opposite Police Line, Jalore, Rajasthan 343001",
+    "pincode": "343001",
+    "phone": "",
+    "email": "",
+    "latitude": 25.3490811,
+    "longitude": 72.6306752
+  },
+  {
+    "name": "JHALAWAR",
+    "state": "Rajasthan",
+    "address": "1ST FLOOR, ABOVE ANDHRA BANK, WARD NO.15, MANGALPURA ROAD,JHALAWAR,RAJASTHAN-326001",
+    "pincode": "326001",
+    "phone": "",
+    "email": "",
+    "latitude": 24.590651,
+    "longitude": 76.165033
+  },
+  {
+    "name": "JHUNJHUNU",
+    "state": "Rajasthan",
+    "address": "OPP. Reliance petrol Pump,Road No.3,Jhunjhunu, Rajasthan",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 28.113537,
+    "longitude": 75.396755
+  },
+  {
+    "name": "JOBNER",
+    "state": "Rajasthan",
+    "address": "Jaipur Road,Near Police Thana,Jobner,Rajasthan",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 26.974748,
+    "longitude": 75.389928
+  },
+  {
+    "name": "JODHPUR",
+    "state": "Rajasthan",
+    "address": "1st Floor ,E-131, Kalpatru Shopping Centre, Residency Road, Jodhpur -342001",
+    "pincode": "342001",
+    "phone": "",
+    "email": "",
+    "latitude": 26.4491681,
+    "longitude": 72.7389168
+  },
+  {
+    "name": "KEKRI",
+    "state": "Rajasthan",
+    "address": "Ground Floor, Khangarot Plaza, Ground Floor, Kota Road, Sarvar Road Tiraha, Kekri- Ajmer-305404 Rajasthan",
+    "pincode": "305404",
+    "phone": "",
+    "email": "",
+    "latitude": 25.964393,
+    "longitude": 75.157042
+  },
+  {
+    "name": "KHETRI",
+    "state": "Rajasthan",
+    "address": "1ST FLOOR, ABOVE JIO DIGITAL, WARD NO.14, CINEMA ROAD, KHETRI-333504",
+    "pincode": "333504",
+    "phone": "",
+    "email": "",
+    "latitude": 27.999774,
+    "longitude": 75.784567
+  },
+  {
+    "name": "KISHANGARH",
+    "state": "Rajasthan",
+    "address": "1st Floor. Near ICICI bank, Opp. Agrasen Bawan, Jaipur -Ajmer Road, Kishangarh-305801",
+    "pincode": "305801",
+    "phone": "",
+    "email": "",
+    "latitude": 26.583624,
+    "longitude": 74.848908
+  },
+  {
+    "name": "KOLAYAT",
+    "state": "Rajasthan",
+    "address": "Ground Floor, Near bus stand , Kolayat, Dist.- Bikaner-334302 Rajasthan",
+    "pincode": "334302",
+    "phone": "",
+    "email": "",
+    "latitude": 27.839929,
+    "longitude": 72.960253
+  },
+  {
+    "name": "KOTA",
+    "state": "Rajasthan",
+    "address": "1st Floor, 4-B-7, Near Talwandi Circle,Opposite Barthunia Clinic , Talwandi ,Kota, Rajasthan -324005",
+    "pincode": "324005",
+    "phone": "",
+    "email": "",
+    "latitude": 25.146628,
+    "longitude": 75.839285
+  },
+  {
+    "name": "Kota baran road",
+    "state": "Rajasthan",
+    "address": "1st Floor, D-25, Sukhdham Colony, Above Union bank 80 Feet Road , Near Police Line, Kota - 324001",
+    "pincode": "324001",
+    "phone": "",
+    "email": "",
+    "latitude": 25.183889,
+    "longitude": 75.871939
+  },
+  {
+    "name": "KOTPUTLI",
+    "state": "Rajasthan",
+    "address": "1st Floor, Alwar Road, Opp. Govt. Krishi Anaj Mandi, Kotputli, Dist- Jaipur -303108- Rajasthan",
+    "pincode": "303108",
+    "phone": "",
+    "email": "",
+    "latitude": 27.698461,
+    "longitude": 76.189645
+  },
+  {
+    "name": "KUCHAMAN",
+    "state": "Rajasthan",
+    "address": "1st Floor, Station Rd, near SBI Bank, Kuchaman City, Rajasthan 341508",
+    "pincode": "341508",
+    "phone": "",
+    "email": "",
+    "latitude": 27.149045,
+    "longitude": 74.861667
+  },
+  {
+    "name": "MALPURA",
+    "state": "Rajasthan",
+    "address": "GROUND FLOOR, KUMAWAT BHAWAN , OPP. BUS STAND, MALPURA , TONK-RAJASTHAN 304502",
+    "pincode": "304502",
+    "phone": "",
+    "email": "",
+    "latitude": 26.293516,
+    "longitude": 75.3721574
+  },
+  {
+    "name": "MERTA",
+    "state": "Rajasthan",
+    "address": "1st Floor, Above Vijay Laxmi Automobiles, Near Axis Bank, Nagaur Chouki, Main Krishi Mandi Road, Merta City -341510 (Raj)",
+    "pincode": "341510",
+    "phone": "",
+    "email": "",
+    "latitude": 26.651596,
+    "longitude": 74.02976
+  },
+  {
+    "name": "NAGAUR",
+    "state": "Rajasthan",
+    "address": "2nd Floor,Kamal Tower,In front of old Govt. Hospital,Above OBC BANK, Nagaur,Rajasthan",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 27.201906,
+    "longitude": 73.724542
+  },
+  {
+    "name": "NAWALGARH",
+    "state": "Rajasthan",
+    "address": "Ground Floor, Opp. Hotel Nawal Plaza, Near Roadways Bus Stand, Sikar-Jhunjhunu Road, Nawalgarh- Rajasthan 333042",
+    "pincode": "333042",
+    "phone": "",
+    "email": "",
+    "latitude": 27.851462,
+    "longitude": 75.252964
+  },
+  {
+    "name": "NEEM KA THANA",
+    "state": "Rajasthan",
+    "address": "1ST FLOOR, NEAR BSNL TOWER, SHAHPURA ROAD, ABOVE BAJAJ SHOWROOM, NEEM KA THANA,RAJASTHAN -332713",
+    "pincode": "332713",
+    "phone": "",
+    "email": "",
+    "latitude": 27.738928,
+    "longitude": 75.782082
+  },
+  {
+    "name": "NEEMRANA",
+    "state": "Rajasthan",
+    "address": "1st Floor, Shop No.114-115, Krishna Tower, Neemrana, Dist -Alwar-301701 (Rajasthan)",
+    "pincode": "301701",
+    "phone": "",
+    "email": "",
+    "latitude": 27.986738,
+    "longitude": 76.390975
+  },
+  {
+    "name": "NIMBAHERA",
+    "state": "Rajasthan",
+    "address": "Plot No-4, Ground Floor, Near Ahinsa Circle. Udaipur Road, Nimbahera-312601. Rajasthan",
+    "pincode": "312601",
+    "phone": "",
+    "email": "",
+    "latitude": 24.6182625,
+    "longitude": 73.6762656
+  },
+  {
+    "name": "NOHAR",
+    "state": "Rajasthan",
+    "address": "Plot No.18, 1st Floor, Railway Station Road, Opp. HDFC Bank, Nohar, Rajasthan -335523.",
+    "pincode": "335523",
+    "phone": "",
+    "email": "",
+    "latitude": 29.1853345,
+    "longitude": 74.771908
+  },
+  {
+    "name": "NOKHA",
+    "state": "Rajasthan",
+    "address": "Daga building,2nd Floor,Jain Chowk ,Nokha,Dist -Bikaner,Rajasthan",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 24.620201,
+    "longitude": 74.675675
+  },
+  {
+    "name": "OSIAN",
+    "state": "Rajasthan",
+    "address": "1ST FLOOR, OPP. STATE BANK OF INDIA & LIC OFFICE, STATION ROAD, OSIAN, JODHPUR, RAJASTHAN-342303",
+    "pincode": "342303",
+    "phone": "",
+    "email": "",
+    "latitude": 26.728621,
+    "longitude": 72.906615
+  },
+  {
+    "name": "PALI",
+    "state": "Rajasthan",
+    "address": "2ND Floor, 173-Aadi Nath Nagar, Vinayak Naju Plaza, New Bus Stand, Pali-306401 Rajasthan ",
+    "pincode": "306401",
+    "phone": "",
+    "email": "",
+    "latitude": 25.7575087,
+    "longitude": 71.2147275
+  },
+  {
+    "name": "PAOTA JODHPUR",
+    "state": "Rajasthan",
+    "address": "1st Floor, Shop Plot No. 1,Polo First, Fort Road Above Axis Bank, Khet Singh Ji Ka Bangla, Paota ",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 26.30055,
+    "longitude": 73.037735
+  },
+  {
+    "name": "PARBATSAR",
+    "state": "Rajasthan",
+    "address": "1st Floor, Above HDFC Bank, Kishangarh Road, Parbatsar, Distt. Nagaur, Parbatsar, Rajasthan 341512",
+    "pincode": "341512",
+    "phone": "",
+    "email": "",
+    "latitude": 26.8845098,
+    "longitude": 74.7671926
+  },
+  {
+    "name": "PHULERA",
+    "state": "Rajasthan",
+    "address": "Shop NO, 16 , 17 Anu Vihar colony Jobner road Phulera -Raj- 303338",
+    "pincode": "303338",
+    "phone": "",
+    "email": "",
+    "latitude": 26.8784813,
+    "longitude": 75.2391003
+  },
+  {
+    "name": "PRATAPGARH",
+    "state": "Rajasthan",
+    "address": "Plot No-A-01 to A-04, Ground Floor, Kiyan Complex, Bhairav Vihar Colony. Arnod Road, Pratapgarh. 312605. Rajasthan",
+    "pincode": "312605",
+    "phone": "",
+    "email": "",
+    "latitude": 24.0189695,
+    "longitude": 74.7853351
+  },
+  {
+    "name": "RAISINGHNAGAR",
+    "state": "Rajasthan",
+    "address": "Shop number 348-349, Old Dhan Mandi, Opposite HDFC bank, 1st floor raisinghnagar,335051 Rajasthan",
+    "pincode": "335051",
+    "phone": "",
+    "email": "",
+    "latitude": 29.534375,
+    "longitude": 73.44819
+  },
+  {
+    "name": "RAJGARH",
+    "state": "Rajasthan",
+    "address": "Ground Floor, Near Vasanti Devi Dharmshala, Ward No.14, Station Road, Rajgarh- Churu- Rajasthan 331023",
+    "pincode": "331023",
+    "phone": "",
+    "email": "",
+    "latitude": 28.634631,
+    "longitude": 75.386945
+  },
+  {
+    "name": "RAJSAMAND",
+    "state": "Rajasthan",
+    "address": "1st Floor,Moolchand Talesra Building,Vivekanand Chourha,Bhilwara Road,Kankroli,Rajasamand,Rajasthan",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 25.056445,
+    "longitude": 73.900593
+  },
+  {
+    "name": "RAMGANJ MANDI",
+    "state": "Rajasthan",
+    "address": "Plot No 10-11, 1St Floor, Infront Of Gokul Dham Society Khairabad Road",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 24.6524478,
+    "longitude": 75.9361977
+  },
+  {
+    "name": "RATANGARH",
+    "state": "Rajasthan",
+    "address": "Ward No -03, Link Road,Near Manohar dasji Samadhi, Near Forth Puliya,Ratangarh,Dist - Churu, Rajasthan",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 28.069959,
+    "longitude": 74.616923
+  },
+  {
+    "name": "RAWATSAR",
+    "state": "Rajasthan",
+    "address": "Ward No 21, Hanumangarh Road, Opp. Bank of Baroda,Rawatsar, Rajasthan-335524",
+    "pincode": "335524",
+    "phone": "",
+    "email": "",
+    "latitude": 29.267908,
+    "longitude": 74.409011
+  },
+  {
+    "name": "RENWAL",
+    "state": "Rajasthan",
+    "address": "Near Old Bajaj Motorcycle Showroom, Chomu Road, Renwal, Jaipur - 303603",
+    "pincode": "303603",
+    "phone": "",
+    "email": "",
+    "latitude": 27.150568,
+    "longitude": 75.361644
+  },
+  {
+    "name": "RINGUS",
+    "state": "Rajasthan",
+    "address": "Khasra No, 4514, Ground Floor, Mat Mandir Road, Near AU Small Bank, Ringus, Dist- Sikar, Rajasthan - 332404",
+    "pincode": "332404",
+    "phone": "",
+    "email": "",
+    "latitude": 27.367299,
+    "longitude": 75.574833
+  },
+  {
+    "name": "SAGWARA",
+    "state": "Rajasthan",
+    "address": "1ST FLOOR. NEAR SANCHAWAT VATIKA, DUNGARPUR ROAD, SAGWARA, DISTRICT DUNGARPUR, RAJASTHAN-314025",
+    "pincode": "314025",
+    "phone": "",
+    "email": "",
+    "latitude": 23.66528842,
+    "longitude": 74.02066478
+  },
+  {
+    "name": "SALUMBER",
+    "state": "Rajasthan",
+    "address": "1st Floor, Opp. Higher Sec School,Above SBI & Icici Bank, Salumber, Udaipur- 313027 (Rajasthan)",
+    "pincode": "313027",
+    "phone": "",
+    "email": "",
+    "latitude": 24.135248,
+    "longitude": 74.041887
+  },
+  {
+    "name": "SANCHORE",
+    "state": "Rajasthan",
+    "address": "1st Floor, Kesar Complex, Near Gopal Plaza, Hadecha Bus Stop, Sanchore 343041 Dist Jalore",
+    "pincode": "343041",
+    "phone": "",
+    "email": "",
+    "latitude": 24.750249,
+    "longitude": 70.773509
+  },
+  {
+    "name": "SANGARIA",
+    "state": "Rajasthan",
+    "address": "Ground Floor,Market Cameti Wali Gali, Opp. Shiv Dharamkanta, Main Gurudwara, Sangaria, Hanumangarh-335063",
+    "pincode": "335063",
+    "phone": "",
+    "email": "",
+    "latitude": 29.794369,
+    "longitude": 74.461078
+  },
+  {
+    "name": "SARDARSHAHAR",
+    "state": "Rajasthan",
+    "address": "Ground Floor, Plot No-5&6. Choudhary Market, Near Madan Hotel. Bikanaer Road. Sardarshahar. Churu. Rajasthan-331403",
+    "pincode": "331403",
+    "phone": "",
+    "email": "",
+    "latitude": 28.4335445,
+    "longitude": 74.5062012
+  },
+  {
+    "name": "SAWAI MADHOPUR",
+    "state": "Rajasthan",
+    "address": "Plot No. 1, 1st Floor, Above Pnb Bank, Maharana Pratap Colony, Beside Of Zila Udyog Kendra, Akashwani Dausa Road",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 26.025105,
+    "longitude": 76.3548
+  },
+  {
+    "name": "SHAHPURA",
+    "state": "Rajasthan",
+    "address": "1st Floor, Opp Kotak Mahindra Bank, Palsaniya Paradise, Near Mahalaxmi Cinema, NH-8, Shahpura-303103 (Raj)",
+    "pincode": "303103",
+    "phone": "",
+    "email": "",
+    "latitude": 27.385127,
+    "longitude": 75.964247
+  },
+  {
+    "name": "SHAHPURA BHILWARA",
+    "state": "Rajasthan",
+    "address": "GROUND FLOOR, SHOP NO.33, WELCOME PLAZA, OLD BUS STAND, SHAHPURA,DIST- BHILWARA,RAJASTHAN -311401",
+    "pincode": "311401",
+    "phone": "",
+    "email": "",
+    "latitude": 25.62053,
+    "longitude": 74.924778
+  },
+  {
+    "name": "SHRI GANGANAGAR",
+    "state": "Rajasthan",
+    "address": "2nd  Floor, Shop No.1 & 2,Chak -3 E, Murba No.35/37 ,Killa No.21,Shakti Marg, Near Rajasthan Patrika, Dist. -Sriganganagar, Rajasthan",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 29.9142354,
+    "longitude": 73.8753087
+  },
+  {
+    "name": "SIKAR",
+    "state": "Rajasthan",
+    "address": "2nd Floor, Parvati Tower, Hariram Bahad Marg, Polo Ground Sikar-332001",
+    "pincode": "332001",
+    "phone": "",
+    "email": "",
+    "latitude": 27.600757358995,
+    "longitude": 75.135109791968
+  },
+  {
+    "name": "SIROHI",
+    "state": "Rajasthan",
+    "address": "Second Floor, KP Complex, Plot no 126, Dr. Sampurnand Colony, By pass road, Opp Sanjvani Hospital, Sirohi-307001(Raj).",
+    "pincode": "307001",
+    "phone": "",
+    "email": "",
+    "latitude": 24.877186,
+    "longitude": 72.858479
+  },
+  {
+    "name": "SOJAT",
+    "state": "Rajasthan",
+    "address": "Plot No.1, Marudhar Keshari Road, Sirvi bhawan, Near Bank Of Baroda, Sojat 306104, Rajasthan",
+    "pincode": "306104",
+    "phone": "",
+    "email": "",
+    "latitude": 25.915152,
+    "longitude": 73.661322
+  },
+  {
+    "name": "SUJANGARH",
+    "state": "Rajasthan",
+    "address": "2nd Floor-Ward No-27. Near Canara Bank, Station Road. Sujangarh. Churu. Rajasthan-331507",
+    "pincode": "331507",
+    "phone": "",
+    "email": "",
+    "latitude": 27.7036099,
+    "longitude": 74.4674198
+  },
+  {
+    "name": "SUMERPUR",
+    "state": "Rajasthan",
+    "address": "Opposite Deputy Office, Beldeo Singh Colony, Jawai Bandh Station Road,Near Arya Samaj Circle , Sumerpur - 306902",
+    "pincode": "306902",
+    "phone": "",
+    "email": "",
+    "latitude": 25.148101,
+    "longitude": 73.085505
+  },
+  {
+    "name": "SURATGARH",
+    "state": "Rajasthan",
+    "address": "Plot No-E-1, 2nd Floor, Opp Bus Stand ,Bikaner Road, Suratgarh (Rajasthan)",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 29.31276,
+    "longitude": 73.90529
+  },
+  {
+    "name": "TARANAGAR",
+    "state": "Rajasthan",
+    "address": "Ground Floor, Ward No. 14, Opposite Court Campus, Near Water works, Main Road, Taranagar, Dist. Churu, Rajasthan -331304",
+    "pincode": "331304",
+    "phone": "",
+    "email": "",
+    "latitude": 28.668774,
+    "longitude": 75.046329
+  },
+  {
+    "name": "TONK",
+    "state": "Rajasthan",
+    "address": "Ground Floor, Plot no. 36&37, Sawai Madhopur Rd, RSEB colony, Dwarika Nagari, Tonk, Rajasthan 30400",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 26.149863,
+    "longitude": 75.7899476
+  },
+  {
+    "name": "UDAIPUR",
+    "state": "Rajasthan",
+    "address": "NEELAM COMPEX, PLOT NO,16A, 1ST FLOOR, SECTOR 5, HIRAN MANGI, UDAIPUR , RAJASTHAN - 313002",
+    "pincode": "313002",
+    "phone": "",
+    "email": "",
+    "latitude": 24.566306,
+    "longitude": 74.720481
+  },
+  {
+    "name": "UDAIPUR HIRAN MANGRI",
+    "state": "Rajasthan",
+    "address": "Plot No 440 (South Part), 1st Floor, Above Sbi Bank, Sec 12, Hiran Mangri",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 24.653146,
+    "longitude": 75.937275
+  },
+  {
+    "name": "UDAIPURWATI",
+    "state": "Rajasthan",
+    "address": "Shafi complex 1, ground floor , Jaipur road ,udaipurwati,333307 Rajasthan",
+    "pincode": "333307",
+    "phone": "",
+    "email": "",
+    "latitude": 27.726349,
+    "longitude": 75.478026
+  },
+  {
+    "name": "AMBATTUR-CHENNAI",
+    "state": "Tamil Nadu",
+    "address": "Second Floor, Golden Towers, Plot No?11, No?470, Madras Thiruvallur High Road, Ambattur, Chennai, Tamil Nadu – 600053",
+    "pincode": "600053",
+    "phone": "",
+    "email": "",
+    "latitude": 13.1210185,
+    "longitude": 79.1489018
+  },
+  {
+    "name": "COIMBATORE",
+    "state": "Tamil Nadu",
+    "address": "Second Floor-N.N Complex, No. 2225, Trichy Road. Singanallur Coimbatore- 641005, Tamil Nadu",
+    "pincode": "641005",
+    "phone": "",
+    "email": "",
+    "latitude": 11.0132706,
+    "longitude": 76.9673719
+  },
+  {
+    "name": "DHARMAPURI",
+    "state": "Tamil Nadu",
+    "address": "Second floor -71C, “MANOHAR COMPLEX”, Salem Main Road, Dharmapuri – 636701. Tamil Nadu",
+    "pincode": "636701",
+    "phone": "",
+    "email": "",
+    "latitude": 12.1313758,
+    "longitude": 78.1581269
+  },
+  {
+    "name": "DINDIGUL",
+    "state": "Tamil Nadu",
+    "address": "Ward No?1, 22 A?2, Sai Square, 1st Floor, Settinayakkanpatti Village, Thadicombu Road, Dindigul, Tamil Nadu – 624001",
+    "pincode": "624001",
+    "phone": "",
+    "email": "",
+    "latitude": 10.3706846,
+    "longitude": 77.9681004
+  },
+  {
+    "name": "ERODE",
+    "state": "Tamil Nadu",
+    "address": "Second Floor-“U R T TOWERS” No. 139/2, Perundurai Road, Erode -638001. Tamil Nadu",
+    "pincode": "638001",
+    "phone": "",
+    "email": "",
+    "latitude": 11.3360054,
+    "longitude": 76.7278702
+  },
+  {
+    "name": "HOSUR",
+    "state": "Tamil Nadu",
+    "address": "2nd Floor, Shop-No. 56/2, Shanthi Nagar, Denkanikotta Road, Krishnagiri, Hosur, Tamil Nadu - 635109",
+    "pincode": "635109",
+    "phone": "",
+    "email": "",
+    "latitude": 12.7247447,
+    "longitude": 77.8236931
+  },
+  {
+    "name": "KANCHIPURAM",
+    "state": "Tamil Nadu",
+    "address": "1st Floor, 24, Annai Indira Gandhi Salai, Nellukara st, Kanchipuram, Tamil Nadu 631502",
+    "pincode": "631502",
+    "phone": "",
+    "email": "",
+    "latitude": 12.8378338,
+    "longitude": 79.7033767
+  },
+  {
+    "name": "KARUR",
+    "state": "Tamil Nadu",
+    "address": "Ground Floor, RR COMPLEX, No. 76, New Salem By-Pass Road, Karur -639002. Tamil Nadu",
+    "pincode": "639002",
+    "phone": "",
+    "email": "",
+    "latitude": 10.9673143,
+    "longitude": 78.0588945
+  },
+  {
+    "name": "KOVILPATTI",
+    "state": "Tamil Nadu",
+    "address": "Kovilpatti Town, Inammaniyachi Panchayat, First Floor, D?No?477, Ward?6 & Aalabatti Village, Sy.No.542/2, Sy.No.236B/1C, Kovilpatti?628502, Tamil Nadu",
+    "pincode": "628502",
+    "phone": "",
+    "email": "",
+    "latitude": 9.1720624,
+    "longitude": 77.8593836
+  },
+  {
+    "name": "KRISHNAGIRI",
+    "state": "Tamil Nadu",
+    "address": "Third Floor RK TOWERS, NO. 158-A, PHASE - 2, ROYAKOTTA ROAD, KRISHNAGIRI-635002 Tamil Nadu",
+    "pincode": "635002",
+    "phone": "",
+    "email": "",
+    "latitude": 12.526998,
+    "longitude": 78.202377
+  },
+  {
+    "name": "KUMBAKONAM",
+    "state": "Tamil Nadu",
+    "address": "Ward -1 Block -17, Premier Tower, 2nd Floor, Lakshmi Vilas Agraharam, Kumbakonam Town, Kumbakonam – 612002, TN",
+    "pincode": "612002",
+    "phone": "",
+    "email": "",
+    "latitude": 10.9608281,
+    "longitude": 79.3839548
+  },
+  {
+    "name": "MADURAI",
+    "state": "Tamil Nadu",
+    "address": "Ground Floor, Ward No-05, Sy. No-968/5, D. No-49, D.D. Road, Arapalayam, Near Bus Stand, Madurai – 625016, Tamil Nadu",
+    "pincode": "625016",
+    "phone": "",
+    "email": "",
+    "latitude": 9.9354695,
+    "longitude": 75.1022622
+  },
+  {
+    "name": "METTUPALAYAM",
+    "state": "Tamil Nadu",
+    "address": "D, First Floor, New Ward No.29, S.no 233/1A, No.1, Kovai Main Road, above HDFC bank, Mettupalayam, Tamil Nadu 641301",
+    "pincode": "641301",
+    "phone": "",
+    "email": "",
+    "latitude": 11.293206,
+    "longitude": 76.9400889
+  },
+  {
+    "name": "NAMAKKAL",
+    "state": "Tamil Nadu",
+    "address": "125/56, GROUND FLOOR, SP PUDUR, PARAMATHI ROAD, NAMAKKAL-637002",
+    "pincode": "637002",
+    "phone": "",
+    "email": "",
+    "latitude": 11.2191107,
+    "longitude": 78.1589646
+  },
+  {
+    "name": "SALEM",
+    "state": "Tamil Nadu",
+    "address": "Old Door No?147, Patta No?80, PMC Mansion, 1st Floor, Above Apollo Pharmacy, Post Office Road/Street, Podinayakkanpatti Village, Suramangalam, Salem, Tamil Nadu – 636005",
+    "pincode": "636005",
+    "phone": "",
+    "email": "",
+    "latitude": 11.670096,
+    "longitude": 78.114864
+  },
+  {
+    "name": "SIVAKASI",
+    "state": "Tamil Nadu",
+    "address": "First Floor, Door No?12, 2A and 12?2B, Velayutham Road, Opposite HDFC Bank, Parasakthi Colony, Sivakasi, Tamil Nadu – 626123",
+    "pincode": "626123",
+    "phone": "",
+    "email": "",
+    "latitude": 9.4642947,
+    "longitude": 77.7993136
+  },
+  {
+    "name": "TAMBARAM-CHENNAI",
+    "state": "Tamil Nadu",
+    "address": "First Floor. Plot. No.8/33, SHREE NAVAKAR CREATIONS, Gandhi Road, West Tambaram, Tamil Nadu - 600045",
+    "pincode": "600045",
+    "phone": "",
+    "email": "",
+    "latitude": 12.9285213,
+    "longitude": 79.1116094
+  },
+  {
+    "name": "TRICHY",
+    "state": "Tamil Nadu",
+    "address": "TRR Towers, 3rd Floor, Sivaprakasham Salai, Anna Nagar, Thennur, Trichy - 620017",
+    "pincode": "620017",
+    "phone": "",
+    "email": "",
+    "latitude": 10.813934,
+    "longitude": 78.6869396
+  },
+  {
+    "name": "VELLORE",
+    "state": "Tamil Nadu",
+    "address": "Second floor- “SRI SUMATHI COMPLEX”, No.#252,12thStreet,Phase-1,TNHB, Sathuvacheri, Vellore-632009. Tamil Nadu",
+    "pincode": "632009",
+    "phone": "",
+    "email": "",
+    "latitude": 12.92392,
+    "longitude": 79.1334815
+  },
+  {
+    "name": "VILUPPURAM",
+    "state": "Tamil Nadu",
+    "address": "Block No?A, First Floor, Ward?20, Kanappa Layout Street, KK Road, Viluppuram, Tamil Nadu – 605602",
+    "pincode": "605602",
+    "phone": "",
+    "email": "",
+    "latitude": 11.9402621,
+    "longitude": 79.492803
+  },
+  {
+    "name": "AGRA",
+    "state": "Uttar Pradesh",
+    "address": "Office No 1, 2nd Floor,  Block No. 38/4A, Sumriddhi Business Suites, Sanjay Place, Agra ,U.P. -282002",
+    "pincode": "282002",
+    "phone": "",
+    "email": "",
+    "latitude": 27.201155,
+    "longitude": 78.00624
+  },
+  {
+    "name": "AGRA SIKANDRA",
+    "state": "Uttar Pradesh",
+    "address": "1st Floor,Commercial Plot No.- 9,Sector -9,Sikandra Yojana, Sikandra-Bodla Road,Near Kargil Petrol Pump, Agra ,U.P. -202007",
+    "pincode": "202007",
+    "phone": "",
+    "email": "",
+    "latitude": 27.202907,
+    "longitude": 77.953922
+  },
+  {
+    "name": "ALIGARH",
+    "state": "Uttar Pradesh",
+    "address": "2nd Floor, H.M. Complex, OPP. Axis Bank, Janakpuri, Ramghat Road, Aligarh-UP-202001",
+    "pincode": "202001",
+    "phone": "",
+    "email": "",
+    "latitude": 27.893501,
+    "longitude": 78.086471
+  },
+  {
+    "name": "Anupshahr",
+    "state": "Uttar Pradesh",
+    "address": "Ground Floor , Nayi Basti, Khushalgarh Road, Anupshahr, Distt-Bulandshahr, Uttar Pradesh-203390",
+    "pincode": "203390",
+    "phone": "",
+    "email": "",
+    "latitude": 28.352943,
+    "longitude": 76.2611576
+  },
+  {
+    "name": "AURAIYA",
+    "state": "Uttar Pradesh",
+    "address": "Ground Floor, 26/1274, Infront of Singh Ice Factory, Kanpur Road, Badanpur, Auraiya, Uttar Pradesh - 206122",
+    "pincode": "206122",
+    "phone": "",
+    "email": "",
+    "latitude": 26.4579937,
+    "longitude": 78.5145931
+  },
+  {
+    "name": "AYODHYA",
+    "state": "Uttar Pradesh",
+    "address": "1st Floor, Plot No. 449/M, Deokali Chauraha, Lucknow-Gorakhpur Bypass, Ayodhya, Uttar Pradesh 224001",
+    "pincode": "224001",
+    "phone": "",
+    "email": "",
+    "latitude": 26.7669676,
+    "longitude": 82.1721373
+  },
+  {
+    "name": "BAGHPAT",
+    "state": "Uttar Pradesh",
+    "address": "Ground Floor, CSR Plaza, Khasra No. 1001, Chamrawal Road, Baghpat, Uttar Pradesh – 250609",
+    "pincode": "250609",
+    "phone": "",
+    "email": "",
+    "latitude": 28.9431739,
+    "longitude": 75.2253922
+  },
+  {
+    "name": "BARABANKI",
+    "state": "Uttar Pradesh",
+    "address": "1st Floor, Plot Khasra No. 384/3/3MIN, Naka Satrikh, Faizabad Road, Barabanki, Uttar Pradesh - 225001",
+    "pincode": "225001",
+    "phone": "",
+    "email": "",
+    "latitude": 13.074805,
+    "longitude": 77.78653
+  },
+  {
+    "name": "BAREILLY",
+    "state": "Uttar Pradesh",
+    "address": "Plot No-12 ,Om Radha Swami Enclave , Opp- City Dharamdutt Hospital, Prem Nagar, Bareilly-UP 243001",
+    "pincode": "243001",
+    "phone": "",
+    "email": "",
+    "latitude": 28.3763879,
+    "longitude": 79.4230233
+  },
+  {
+    "name": "BIJNOR",
+    "state": "Uttar Pradesh",
+    "address": "Second Floor, A.K. Plaza, Kiratpur Road, Bijnor, Uttar Pradesh - 246701",
+    "pincode": "246701",
+    "phone": "",
+    "email": "",
+    "latitude": 29.3833563,
+    "longitude": 78.1422594
+  },
+  {
+    "name": "BUDAUN",
+    "state": "Uttar Pradesh",
+    "address": "GROUND FLOOR, OPPOSITE AMBEDKAR HOSTEL, DATAGANJ CHAURAHA, BUDAUN - 243601, UTTAR PRADESH",
+    "pincode": "243601",
+    "phone": "",
+    "email": "",
+    "latitude": 28.037602,
+    "longitude": 79.137671
+  },
+  {
+    "name": "BULANDSHAHR",
+    "state": "Uttar Pradesh",
+    "address": "4/C - 1/7, 1st Floor, Shrinath Plaza, Avanti Nagar, Aavas Vikas, Phase 1, D M Road",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 28.417547,
+    "longitude": 77.845342
+  },
+  {
+    "name": "CHANDAUSI",
+    "state": "Uttar Pradesh",
+    "address": "Ground Floor, Aazad Road, Near Gurudwara, Chandausi, Sambhal",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 28.453037,
+    "longitude": 78.78329
+  },
+  {
+    "name": "ETAWHA UP",
+    "state": "Uttar Pradesh",
+    "address": "1ST FLOOR, PLOT NO - 4, RANVEER NAGAR, ITI CHOWK, AGRA -KANPUR BYPASS, ETAWAH, UTTAR PRADESH - 206001",
+    "pincode": "206001",
+    "phone": "",
+    "email": "",
+    "latitude": 26.8029484,
+    "longitude": 79.0061228
+  },
+  {
+    "name": "GHAZIABAD",
+    "state": "Uttar Pradesh",
+    "address": "1ST FLOOR, B- 38, PARIJAAT BHAWAN, RDC RAJ NAGAR, GHAZIABAD – 201002, UTTAR PRADESH, INDIA",
+    "pincode": "201002",
+    "phone": "",
+    "email": "",
+    "latitude": 28.673504,
+    "longitude": 77.442155
+  },
+  {
+    "name": "GORAKHPUR",
+    "state": "Uttar Pradesh",
+    "address": "First Floor, 281-A, J. P. Complex, New Basharatpur, Medical College Road, Near Passport Office, Gorakhpur, Uttar Pradesh - 273004",
+    "pincode": "273004",
+    "phone": "",
+    "email": "",
+    "latitude": 26.7842089,
+    "longitude": 83.3852873
+  },
+  {
+    "name": "GREATER NOIDA",
+    "state": "Uttar Pradesh",
+    "address": "2nd Floor, Kasana Tower, A-4, Alpha - I, Commercial Belt, Greater Noida, Uttar Pradesh 201310",
+    "pincode": "201310",
+    "phone": "",
+    "email": "",
+    "latitude": 28.4703161,
+    "longitude": 77.5104754
+  },
+  {
+    "name": "HAPUR",
+    "state": "Uttar Pradesh",
+    "address": "2nd Floor SRS square,Opposite SSvV inter college delhi road Hapur Uttar Pradesh 245101",
+    "pincode": "245101",
+    "phone": "",
+    "email": "",
+    "latitude": 28.729138,
+    "longitude": 77.767216
+  },
+  {
+    "name": "HARDOI",
+    "state": "Uttar Pradesh",
+    "address": "1st Floor, Plot No. 174, New Civil Lines, Oppo, Head Post Office Rd, Hardoi, Uttar Pradesh 241001",
+    "pincode": "241001",
+    "phone": "",
+    "email": "",
+    "latitude": 26.9203618,
+    "longitude": 74.3901156
+  },
+  {
+    "name": "HATHRAS",
+    "state": "Uttar Pradesh",
+    "address": "GROUND FLOOR,SADABAD GATE, AGRA ROAD, NEAR ARYA VART BANK ,HATHRAS,U.P. -204101",
+    "pincode": "204101",
+    "phone": "",
+    "email": "",
+    "latitude": 27.586282,
+    "longitude": 78.051269
+  },
+  {
+    "name": "JAUNPUR",
+    "state": "Uttar Pradesh",
+    "address": "1st Floor , Aarazi No. 47/1 & 47/146, Wajidpur Tiraha, District - Jaunpur, Uttar Pradesh - 222002",
+    "pincode": "222002",
+    "phone": "",
+    "email": "",
+    "latitude": 26.8365326,
+    "longitude": 75.7694464
+  },
+  {
+    "name": "JHANSI",
+    "state": "Uttar Pradesh",
+    "address": "H. No. 493, 1st Floor, Stephen House Building, Gondu Compound, Gwalior Road, BKD Crossing, Jhansi -284001- UP",
+    "pincode": "284001",
+    "phone": "",
+    "email": "",
+    "latitude": 25.458925,
+    "longitude": 78.56296
+  },
+  {
+    "name": "KANPUR",
+    "state": "Uttar Pradesh",
+    "address": "3rd Floor, Sai Avenue,111, 425-A, 80 Feet Rd, above Bandhan Bank, Ashok Nagar, Kanpur, Uttar Pradesh 208012",
+    "pincode": "208012",
+    "phone": "",
+    "email": "",
+    "latitude": 26.471317,
+    "longitude": 80.320543
+  },
+  {
+    "name": "KANPUR SHIVALI ROAD",
+    "state": "Uttar Pradesh",
+    "address": "1ST FLOOR, PART OF ARAZI NO. 106,  VILLAGE - KALYANPUR KHURD, SHIVLI ROAD,  KANPUR NAGAR, KANPUR, UTTAR PRADESH - 208017",
+    "pincode": "208017",
+    "phone": "",
+    "email": "",
+    "latitude": 26.471586,
+    "longitude": 80.320296
+  },
+  {
+    "name": "LAKHIMPUR KHERI",
+    "state": "Uttar Pradesh",
+    "address": "First Floor, Pipariya, Near L.R.P. Chauraha, Lucknow _Sitapur Road, Lakhimpur, Uttar Pradesh – 262701",
+    "pincode": "262701",
+    "phone": "",
+    "email": "",
+    "latitude": 27.9305175,
+    "longitude": 80.7706485
+  },
+  {
+    "name": "LALITPUR",
+    "state": "Uttar Pradesh",
+    "address": "PLOT NO.4824, 1ST FLOOR, JHANSI SAGAR ROAD, NEAR ELITE CHOWK, LALITPUR, UTTAR PRADESH - 284403",
+    "pincode": "284403",
+    "phone": "",
+    "email": "",
+    "latitude": 24.702038,
+    "longitude": 78.421407
+  },
+  {
+    "name": "LUCKNOW",
+    "state": "Uttar Pradesh",
+    "address": "Plot No. B4/57, 1ST FLOOR, & 2ND FLOOR, VINAY KHAND 4, GOMTI NAGAR, LUCKNOW, UTTAR PRADESH-226010",
+    "pincode": "226010",
+    "phone": "",
+    "email": "",
+    "latitude": 26.851556,
+    "longitude": 80.949781
+  },
+  {
+    "name": "LUCKNOW TRANSPORT NAGAR",
+    "state": "Uttar Pradesh",
+    "address": "JB METRO HIGHTS,678/1,FIRST FLOOR, SHOP NO - 101,NEAR TRANSPORT NAGAR METRO STATION, TRANSPORT NAGAR, BEHSA KANPUR ROAD, LUCKNOW - 226012, UTTAR PRADESH - INDIA  ",
+    "pincode": "226012",
+    "phone": "",
+    "email": "",
+    "latitude": 26.78126,
+    "longitude": 80.7451452
+  },
+  {
+    "name": "MATHURA",
+    "state": "Uttar Pradesh",
+    "address": "1st Floor,City Center Mall, C-2/2,C-2/3,Radhika Vihar, Phase -2, NH -2,Mathura -281004,India",
+    "pincode": "281004",
+    "phone": "",
+    "email": "",
+    "latitude": 27.495814,
+    "longitude": 77.654382
+  },
+  {
+    "name": "MEERUT",
+    "state": "Uttar Pradesh",
+    "address": "55/1, Ground Floor, S K Constructions, Mangal Pandey Nagar, University Road, Meerut - 250004, Uttar Pradesh",
+    "pincode": "250004",
+    "phone": "",
+    "email": "",
+    "latitude": 27.8963221,
+    "longitude": 75.6460528
+  },
+  {
+    "name": "MODINAGAR",
+    "state": "Uttar Pradesh",
+    "address": "1ST FLOOR, SRS SQUARE, DELHI MEERUT ROAD, MODI NAGAR,DISTT GHAZIABAD UP 201204",
+    "pincode": "201204",
+    "phone": "",
+    "email": "",
+    "latitude": 28.845301,
+    "longitude": 77.5841591
+  },
+  {
+    "name": "MORADABAD",
+    "state": "Uttar Pradesh",
+    "address": "1st Floor, Lagan Building, Above State bank of India,Kanth Road, Ram Ganga Vihar Phase-1, MPA, Moradabad-UP-244001",
+    "pincode": "244001",
+    "phone": "",
+    "email": "",
+    "latitude": 28.869281,
+    "longitude": 78.746741
+  },
+  {
+    "name": "NOIDA",
+    "state": "Uttar Pradesh",
+    "address": "Plot No. 17, BLOCK – “ B ”, SECTOR –1 Phase-I ”, NOIDA, DISTT. GAUTAMBUDH NAGAR, U.P.",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 28.588763,
+    "longitude": 77.314237
+  },
+  {
+    "name": "PRAYAGRAJ",
+    "state": "Uttar Pradesh",
+    "address": "SF-01, 2nd Floor, Vinayak Triveni Tower, Bhukhand Sankhya, A/2/B, Civil Station, Mohalla P.D Tandon Road, Prayagraj - 211001",
+    "pincode": "211001",
+    "phone": "",
+    "email": "",
+    "latitude": 25.454753,
+    "longitude": 81.828685
+  },
+  {
+    "name": "RAEBARELI",
+    "state": "Uttar Pradesh",
+    "address": "Ground Floor, Central Bank Of India, Kanpur Rd, near RGCT, Rana Nagar, Besides, Raebareli, Uttar Pradesh 229001",
+    "pincode": "229001",
+    "phone": "",
+    "email": "",
+    "latitude": 26.2222942,
+    "longitude": 81.2303101
+  },
+  {
+    "name": "SAHARANPUR",
+    "state": "Uttar Pradesh",
+    "address": "Plot No. 2, 1st Floor,  Pathanpura, Yojna No.1, Saharanpur- 247001- UP",
+    "pincode": "247001",
+    "phone": "",
+    "email": "",
+    "latitude": 29.943972,
+    "longitude": 77.544276
+  },
+  {
+    "name": "SHAHJAHANPUR",
+    "state": "Uttar Pradesh",
+    "address": "Plot No. 15, Ground Floor, Geeta Puram Colony, Farrukhabad Road, Infront of Nayara Petrol Pump, Shahjahanpur, Uttar Pradesh - 242001",
+    "pincode": "242001",
+    "phone": "",
+    "email": "",
+    "latitude": 27.8462788,
+    "longitude": 79.8795901
+  },
+  {
+    "name": "SITAPUR",
+    "state": "Uttar Pradesh",
+    "address": "Plot No. 480, First Floor, Gajanand Complex, Near Lal Bagh Chauraha",
+    "pincode": "",
+    "phone": "",
+    "email": "",
+    "latitude": 27.568949,
+    "longitude": 80.677227
+  },
+  {
+    "name": "SULTANPUR",
+    "state": "Uttar Pradesh",
+    "address": "1st Floor , 8/10A, Abha Avenue, Near Ganpat Sahai Mahavidyalaya, Prayagraj Road, District - Sultanpur, Uttar Pradesh - 228001",
+    "pincode": "228001",
+    "phone": "",
+    "email": "",
+    "latitude": 26.2324755,
+    "longitude": 82.0621036
+  },
+  {
+    "name": "VARANASI",
+    "state": "Uttar Pradesh",
+    "address": "Ground Floor, D-58/12, A-3, Gandhi Nagar Colony, Sigra, Varanasi - 221010",
+    "pincode": "221010",
+    "phone": "",
+    "email": "",
+    "latitude": 25.311655,
+    "longitude": 82.98882
+  },
+  {
+    "name": "DEHRADUN",
+    "state": "Uttarakhand",
+    "address": "1st Floor, OPHIR Complex, Above BOB, Nehru Enclave,Near Wadia Institute,GMS Road, Dehradun -248001,Uttarakhand,",
+    "pincode": "248001",
+    "phone": "",
+    "email": "",
+    "latitude": 30.329306,
+    "longitude": 78.011796
+  },
+  {
+    "name": "DEHRADUN RAJPUR ROAD",
+    "state": "Uttarakhand",
+    "address": "1st Floor, MAK Plaza, Dilaram Chowk, Rajpur Road, Dehradun - 248001, Uttarakhand",
+    "pincode": "248001",
+    "phone": "",
+    "email": "",
+    "latitude": 30.3360108,
+    "longitude": 78.0521722
+  },
+  {
+    "name": "HALDWANI",
+    "state": "Uttarakhand",
+    "address": "1st Floor,A.K.Tower,Durga City Center,Haldwani, Uttarakhand 263139",
+    "pincode": "263139",
+    "phone": "",
+    "email": "",
+    "latitude": 29.229314,
+    "longitude": 79.530315
+  },
+  {
+    "name": "HARIDWAR",
+    "state": "Uttarakhand",
+    "address": "1st Opp. Arvind Yog Mandir, Near Van Prasth Ashram, Arya Nagar, Jawalapur, Haridwar-249407, Uttarakhand, India",
+    "pincode": "249407",
+    "phone": "",
+    "email": "",
+    "latitude": 29.92732,
+    "longitude": 78.122858
+  },
+  {
+    "name": "KASHIPUR",
+    "state": "Uttarakhand",
+    "address": "G-30, Upper Ground Floor, Spectrum Shopping Complex, Cheema Chauraha, Ram Nagar Road, Kashipur, Uttarakhand-244713",
+    "pincode": "244713",
+    "phone": "",
+    "email": "",
+    "latitude": 29.214258,
+    "longitude": 78.963951
+  },
+  {
+    "name": "RISHIKESH",
+    "state": "Uttarakhand",
+    "address": "3RD FLOOR, CITY CENTRE, DEHRADUN ROAD, RISHIKESH- HARIDWAR 249201",
+    "pincode": "249201",
+    "phone": "",
+    "email": "",
+    "latitude": 30.106954,
+    "longitude": 78.298093
+  },
+  {
+    "name": "ROORKEE",
+    "state": "Uttarakhand",
+    "address": "1st floor ,Opp telephone exchange ,Above muthoot finance Ramnagar, Roorkee,Uttrakhand 247776",
+    "pincode": "247776",
+    "phone": "",
+    "email": "",
+    "latitude": 29.8759807,
+    "longitude": 77.8764869
+  },
+  {
+    "name": "RUDRAPUR",
+    "state": "Uttarakhand",
+    "address": "1st Floor, Above SBI Bank, Plot no.42& 44, Vivekanand Nagar, Opp.  Lic Building, Ring Road, Avas Vikas Colony, NH-87, Nanital Road, Rudrapur-263153.-Uttarakhand, India",
+    "pincode": "263153",
+    "phone": "",
+    "email": "",
+    "latitude": 28.98681,
+    "longitude": 79.400684
+  },
+  {
+    "name": "VIKASNAGAR",
+    "state": "Uttarakhand",
+    "address": "Captain Tower, Rasoolpur, Vikasnagar, Uttarakhand 248198",
+    "pincode": "248198",
+    "phone": "",
+    "email": "",
+    "latitude": 30.4744,
+    "longitude": 77.781425
+  }
+]

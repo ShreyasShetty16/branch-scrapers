@@ -1,0 +1,11 @@
+# Core dependencies (required for all working scrapers)
+requests>=2.28
+beautifulsoup4>=4.12
+pandas>=2.0
+
+# Web dashboard
+flask>=3.0
+
+# Optional — only needed for WAF-blocked sites (Repco, Sammaan) and Aadhar full version
+# selenium>=4.0
+# webdriver-manager>=4.0

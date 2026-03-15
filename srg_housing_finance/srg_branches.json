@@ -1,0 +1,34 @@
+[
+  {
+    "name": "SRG Housing - Head Office",
+    "city": "Head Office",
+    "address": "321, S.M. Lodha Complex, Near Shastri Circle, Udaipur - 313001",
+    "pincode": "313001",
+    "is_head_office": true,
+    "note": "WARNING: Website uses template data. Verify independently."
+  },
+  {
+    "name": "SRG Housing - Mumbai",
+    "city": "Mumbai",
+    "address": "3rd Floor, Trade Center, Bandra Kurla Complex, Mumbai - 400051",
+    "pincode": "400051",
+    "is_head_office": false,
+    "note": "WARNING: Website uses template data. Verify independently."
+  },
+  {
+    "name": "SRG Housing - Bangalore",
+    "city": "Bangalore",
+    "address": "5th Floor, Prestige Towers, 100 Feet Road, Indira Nagar, Bangalore - 560038",
+    "pincode": "560038",
+    "is_head_office": false,
+    "note": "WARNING: Website uses template data. Verify independently."
+  },
+  {
+    "name": "SRG Housing - Hyderabad",
+    "city": "Hyderabad",
+    "address": "7th Floor, Cyber Gateway, HITEC City, Hyderabad - 500081",
+    "pincode": "500081",
+    "is_head_office": false,
+    "note": "WARNING: Website uses template data. Verify independently."
+  }
+]

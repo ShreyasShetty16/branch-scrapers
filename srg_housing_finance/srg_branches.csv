@@ -1,0 +1,5 @@
+name,city,address,pincode,is_head_office,note
+SRG Housing - Head Office,Head Office,"321, S.M. Lodha Complex, Near Shastri Circle, Udaipur - 313001",313001,True,WARNING: Website uses template data. Verify independently.
+SRG Housing - Mumbai,Mumbai,"3rd Floor, Trade Center, Bandra Kurla Complex, Mumbai - 400051",400051,False,WARNING: Website uses template data. Verify independently.
+SRG Housing - Bangalore,Bangalore,"5th Floor, Prestige Towers, 100 Feet Road, Indira Nagar, Bangalore - 560038",560038,False,WARNING: Website uses template data. Verify independently.
+SRG Housing - Hyderabad,Hyderabad,"7th Floor, Cyber Gateway, HITEC City, Hyderabad - 500081",500081,False,WARNING: Website uses template data. Verify independently.

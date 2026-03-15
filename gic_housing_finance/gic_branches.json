@@ -1,0 +1,617 @@
+[
+  {
+    "name": "GIC Housing - Nellore",
+    "city": "Nellore",
+    "state": "Andhra Pradesh",
+    "address": "Door No.26-15- 27/4,2 nd Floor,SridharTowers,Annamaiah Circle,Mini BypassRoad,Nellore-524003.",
+    "pincode": "524003"
+  },
+  {
+    "name": "GIC Housing - Vijaywada",
+    "city": "Vijaywada",
+    "state": "Andhra Pradesh",
+    "phone": "0866-6666065 9885208211",
+    "address": "D.No. 59A-13-2,Old P&T COlony,Nirmala Convent Road,Near NTR Circle,Vijayawada - 520010",
+    "pincode": "520010"
+  },
+  {
+    "name": "GIC Housing - Vizag",
+    "city": "Vizag",
+    "state": "Andhra Pradesh",
+    "phone": "0891-2541639 0891-3097717",
+    "address": "Room 306 & 307, 3rd Floor, Sali Shopping Centere, Dwarka Nagar, Vizag- 530016",
+    "pincode": "530016"
+  },
+  {
+    "name": "GIC Housing - Guwahati",
+    "city": "Guwahati",
+    "state": "Assam",
+    "address": "House No. 34, Ulubari, Dr. B. Baruah Bye Lane, Guwahati, Assam-781001",
+    "pincode": "781001"
+  },
+  {
+    "name": "GIC Housing - Patna",
+    "city": "Patna",
+    "state": "Bihar",
+    "phone": "0612-2520169",
+    "address": "E Boring Canal Rd, Sri Krishna Nagar, Kidwaipuri, Patna, Bihar 800001",
+    "pincode": "800001"
+  },
+  {
+    "name": "GIC Housing - Raipur",
+    "city": "Raipur",
+    "state": "Chhattisgarh",
+    "phone": "0771-490070",
+    "address": "Unit no.217,2nd floor, B wing,Crystal Arcade, Nr. Awanti Bai Chowk,Shankar nagar Raipur- 492007",
+    "pincode": "492007"
+  },
+  {
+    "name": "GIC Housing - Margo",
+    "city": "Margo",
+    "state": "Goa",
+    "phone": "7738422484",
+    "address": "Office No. C -115, I Floor,SGPDA market complex,Osia Commercial Arcade, Near KTC Bus Stand,Margao, Goa- 403601",
+    "pincode": "403601"
+  },
+  {
+    "name": "GIC Housing - Panaji",
+    "city": "Panaji",
+    "state": "Goa",
+    "phone": "095832-2232096095832-2432999",
+    "address": "Akash Bhavan,B-202, 2nd Floor,Opp. Mathias Plaza,18th June RoadPanaji 403001",
+    "pincode": "403001"
+  },
+  {
+    "name": "GIC Housing - Ahmedabad",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "phone": "079-26762142",
+    "address": "100 Feet Anand Nagar RdShyamal,Ahmedabad,Gujarat 380015",
+    "pincode": "380015"
+  },
+  {
+    "name": "GIC Housing - Surat",
+    "city": "Surat",
+    "state": "Gujarat",
+    "phone": "9892452572",
+    "address": "111, Sns Business Park,University Road,Vesu, Surat - 395 007"
+  },
+  {
+    "name": "GIC Housing - Vadodara",
+    "city": "Vadodara",
+    "state": "Gujarat",
+    "phone": "0265-2323590",
+    "address": "SF211- Panorama Complex2nd Floor,R.C. Dutta Road,Above Kala Niketan Store,AlkapuriVadodara -390005",
+    "pincode": "390005"
+  },
+  {
+    "name": "GIC Housing - Gurgaon",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "phone": "0124-4008280 0124-4008208 0124-4008202",
+    "address": "Unit No.301/302,3rd Floor,MGF Metropolis,M.G.Raod,Gurgaon- 122001.",
+    "pincode": "122001"
+  },
+  {
+    "name": "GIC Housing - Bangalore",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "phone": "080-42006017 080-42006018 080-42006019",
+    "address": "Leo Shopping Centre, 3rd Floor, 44/45, Residency Cross Road,Bangalore -560 025."
+  },
+  {
+    "name": "GIC Housing - Electronic City",
+    "city": "Electronic City",
+    "state": "Karnataka",
+    "phone": "9619499655",
+    "address": "2nd Floor, Gobind Towers 96/1, Hosur Main Road Singasandra, Above State Bank of India Bangalore- 560068",
+    "pincode": "560068"
+  },
+  {
+    "name": "GIC Housing - White Field",
+    "city": "White Field",
+    "state": "Karnataka",
+    "address": "No 1, 1st Floor, Thimmaiah Complex,Immadihalli road, White Field,Bangalore- 560066",
+    "pincode": "560066"
+  },
+  {
+    "name": "GIC Housing - yelahanka",
+    "city": "yelahanka",
+    "state": "Karnataka",
+    "phone": "080-28463056",
+    "address": "792, 2nd Floor, MIG II Stage, M.D.Road, Yelahanka, Bangalore– 560064",
+    "pincode": "560064"
+  },
+  {
+    "name": "GIC Housing - Hubli",
+    "city": "Hubli",
+    "state": "Karnataka",
+    "address": "Karthik S/o.Ishwargouda PatilGlobus Patil's Avenue,1st floor,Kusugal Main,Road,Opp.Traffic Police station,Keshwapur, Hubli,Karnataka- 580023",
+    "pincode": "580023"
+  },
+  {
+    "name": "GIC Housing - Mangalore",
+    "city": "Mangalore",
+    "state": "Karnataka",
+    "phone": "0824-2424199 0824-2423299",
+    "address": "Shop.No. 109, 1st Floor,Indland Ornate Building,Navabharath Circle, Kudailbel,Mangalore - 57500"
+  },
+  {
+    "name": "GIC Housing - Kengeri",
+    "city": "Kengeri",
+    "state": "Karnataka",
+    "address": "#1104, 1st Main Road, 1st floor, Kengeri Satellite Town,Bangalore - 560 060."
+  },
+  {
+    "name": "GIC Housing - Kochi",
+    "city": "Kochi",
+    "state": "Kerala",
+    "phone": "0484-2364885 0484-2374844",
+    "address": "1st Floor, Door no. XL/5396-A,Elias Chambers,Next to Sarita Theatre, Banarji Road,Kochi-682018 State- Kerala",
+    "pincode": "682018"
+  },
+  {
+    "name": "GIC Housing - Kozhikode",
+    "city": "Kozhikode",
+    "state": "Kerala",
+    "phone": "9495819394",
+    "address": "Shop No. 5/3282 J, Bldg No. V/3282-A, 4th Floor, Holiday City Center, Opp. Kurusupally, Kozhikode - 673001.",
+    "pincode": "673001"
+  },
+  {
+    "name": "GIC Housing - Thrissu",
+    "city": "Thrissu",
+    "state": "Kerala",
+    "phone": "9003085446",
+    "address": "Door no. 25/5000, 3rd floor, Maheshwari Building, MG Road, Thrissur, Kerala - 680001",
+    "pincode": "680001"
+  },
+  {
+    "name": "GIC Housing - Trivandrum",
+    "city": "Trivandrum",
+    "state": "Kerala",
+    "phone": "0471-2330272",
+    "address": "1st Floor, P.T.C. Tower S S Kovil Road,Thampanoor,Trivendrum - 695001",
+    "pincode": "695001"
+  },
+  {
+    "name": "GIC Housing - Indore",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "phone": "0731-2540281",
+    "address": "Apt. No. 309, 3rd Floor, Commerce House,7 Race Course Road,Indore, Madhya Pradesh - 452 001"
+  },
+  {
+    "name": "GIC Housing - Kolhapur",
+    "city": "Kolhapur",
+    "state": "Maharashtra",
+    "phone": "0231-2655367",
+    "address": "C/12, 1st Floor, Royal Plaza,Dabholkar Corner, Kolhapur-416001",
+    "pincode": "416001"
+  },
+  {
+    "name": "GIC Housing - Mumbai",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "phone": "022-28988280 022-28996858",
+    "address": "404, V-Star Mall, Chandavarkar Rd, Sundar Nagar,Borivali West,Mumbai, Maharashtra 400091",
+    "pincode": "400091"
+  },
+  {
+    "name": "GIC Housing - Mumbai",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "phone": "022-60229554 022-60229555 022-22618445",
+    "address": "303, Choksey Building,Shahid Bhagatsingh Road,Landmark – Opp. to Blue Dart,Fort,Mumbai-400041.",
+    "pincode": "400041"
+  },
+  {
+    "name": "GIC Housing - Nagpur",
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "phone": "0712-2440064 0712-6450825",
+    "address": "5A, 1st Floor, Office wing Pushpakunj Commercial Complex Central Bazar Road, Ramdas peth , Nagpur -440010",
+    "pincode": "440010"
+  },
+  {
+    "name": "GIC Housing - Nashik",
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "phone": "0253-2232101 0253-2232201",
+    "address": "3-B, Ground Floor, Niwas Plaza,Sharanpur Trimbak Link RoadOpp Tibetan Market,Nashik-422005",
+    "pincode": "422005"
+  },
+  {
+    "name": "GIC Housing - Navi Mumbai",
+    "city": "Navi Mumbai",
+    "state": "Maharashtra",
+    "phone": "022-27832908 022-27831359 022-27832810 022-27832832",
+    "address": "Satra Plaza, 211- Second Floor,Plot no 19 & 20, Sector No 19 D,Palm Beach Road, Vashi -Navi Mumbai"
+  },
+  {
+    "name": "GIC Housing - Palghar",
+    "city": "Palghar",
+    "state": "Maharashtra",
+    "phone": "02525-266803 02525-267010",
+    "address": "235, 2nd Floor, HARMONY PLAZA,Tarapur Road, Boisar West,Dist-Palghar -401 501"
+  },
+  {
+    "name": "GIC Housing - Panvel",
+    "city": "Panvel",
+    "state": "Maharashtra",
+    "phone": "022-27454815 022-27450853 022-32986828",
+    "address": "Shop No.2 to 6, Ground Floor , Suriya Kiran Building , Plot No.5,Sector No-5, Behind D'Mart, opp. Neel Vardhaman , New Panvel East."
+  },
+  {
+    "name": "GIC Housing - Pune",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "phone": "020-66308111 020-66308112 020-66308113 020-66308121",
+    "address": "Off. Nos. 202 & 203, Second Floor, Premier Plaza II, G - Wing, Next to Premier Ltd, Above Hastakala, Chinchwad, Pune-Mumbai Highway, Pune- 411019",
+    "pincode": "411019"
+  },
+  {
+    "name": "GIC Housing - Hadapsar, Pune",
+    "city": "Hadapsar, Pune",
+    "state": "Maharashtra",
+    "phone": "8237311112 9011529645",
+    "address": "Shop no.21, Oxygen Valley, Opp. HP Petrol Pump, Pune- Solapur Highway, Near Kaveri Hotel No.3, Manjari Bk, Hadapsar, Pune - 412 307"
+  },
+  {
+    "name": "GIC Housing - Wakad Pune",
+    "city": "Wakad Pune",
+    "state": "Maharashtra",
+    "phone": "020-69100009",
+    "address": "Office no 104, 1st floor,Pushpak Business Hub S No 130/4 4b+5,Bhumkar ChowkNext to my car showroom & Royal Enfield showroom,Pune- Mumbai highwayWakad Pune 411057",
+    "pincode": "411057"
+  },
+  {
+    "name": "GIC Housing - ,Bhamburda, Pune",
+    "city": ",Bhamburda, Pune",
+    "state": "Maharashtra",
+    "phone": "020-25671230 020-25659730",
+    "address": "Neelkanth, C.T.S. No. 1018,F.P. No. 870, Deep Banglow Chowk, Near Model Colony,Shivaji Nagar,Bhamburda, Pune - 411016",
+    "pincode": "411016"
+  },
+  {
+    "name": "GIC Housing - Raigad",
+    "city": "Raigad",
+    "state": "Maharashtra",
+    "phone": "02143-238176 02143-238177 02143-238178",
+    "address": "Mahalaxmi Nagar, Panvel, Matheran Road,Nere, Raigad District"
+  },
+  {
+    "name": "GIC Housing - Thane",
+    "city": "Thane",
+    "state": "Maharashtra",
+    "phone": "022-25401957 022-25401958 022-25401959 022-25385197 022-25390749 022-25450837 022-25382524",
+    "address": "Horizon Tower,1st Floor, Near Hariniwas Circle,Opp to Monalisa Building, Bhakti Mandir Rd,Thane (W) – 400601",
+    "pincode": "400601"
+  },
+  {
+    "name": "GIC Housing - Panvel",
+    "city": "Panvel",
+    "state": "Maharashtra",
+    "phone": "022-27454815 022- 27450853 022-32986828",
+    "address": "Shop No.2 to 6,Ground Floor,Suriya Kiran Building,Plot No.5,Sector no-5,Behind ‘D’ Mart, Opp. Neel Vardhaman,New Panvel East,Pin: 410206",
+    "pincode": "410206"
+  },
+  {
+    "name": "GIC Housing - Thane",
+    "city": "Thane",
+    "state": "Maharashtra",
+    "address": "0251-2210125 0251-2202305 0251-6536537 9821215605.",
+    "pincode": "982121"
+  },
+  {
+    "name": "GIC Housing - Vasai",
+    "city": "Vasai",
+    "state": "Maharashtra",
+    "phone": "8080022309 8080322309",
+    "address": "1st Floor, Kini Associates Bldg,Behind Stella Petrol pump,Vasai (West) - 401202",
+    "pincode": "401202"
+  },
+  {
+    "name": "GIC Housing - Virar",
+    "city": "Virar",
+    "state": "Maharashtra",
+    "phone": "0250-2506565 0250-2507005",
+    "address": "Sandeep House, 3 rd floor,Near Vijay Vallabh hospital,Tirupati Nagar Phase-1. Virar (w)-401303.",
+    "pincode": "401303"
+  },
+  {
+    "name": "GIC Housing - New Delhi",
+    "city": "New Delhi",
+    "state": "Maharashtra"
+  },
+  {
+    "name": "GIC Housing - Connaught",
+    "city": "Connaught",
+    "state": "Maharashtra",
+    "phone": "011-23731669 011-23327548 011-41522024 011-41522025",
+    "address": "UGF-10 A -E KANCHANJUNGA BLDG, 18 BARAKHAMBA ROAD, OPP. METRO STATION CONNAUGHT PLACE New Delhi - 110 001"
+  },
+  {
+    "name": "GIC Housing - Dwarka",
+    "city": "Dwarka",
+    "state": "Maharashtra",
+    "phone": "011-28050910 011-28053735",
+    "address": "F-15 & F-16, Manish Global Mall,Plot No. 2, LSC-1, Sector22, Dwarka,New Delhi - 110075",
+    "pincode": "110075"
+  },
+  {
+    "name": "GIC Housing - Pitampura",
+    "city": "Pitampura",
+    "state": "Maharashtra",
+    "phone": "011-49058093",
+    "address": "305, 3rd Flr., ILT Twin Towers,B-09, Netaji Subhash Place,Pitampura,New Delhi - 110034",
+    "pincode": "110034"
+  },
+  {
+    "name": "GIC Housing - Bhubaneshwar",
+    "city": "Bhubaneshwar",
+    "state": "Odisha",
+    "phone": "0674-2380650 0674-6444150 0674-2533050",
+    "address": "501, 2ND FLOOR,NARULA MARKET, Janpath Rd,Master Canteen Area,Kharabela Nagar, Bhubaneswar,Odisha-751001",
+    "pincode": "751001"
+  },
+  {
+    "name": "GIC Housing - Ludhiana",
+    "city": "Ludhiana",
+    "state": "Chandigarh",
+    "phone": "0161-5047550",
+    "address": "B-XXX550, Office No.12 ,1st Floor, Pearl Palace,Ghumar Mandi, Ludhiana"
+  },
+  {
+    "name": "GIC Housing - Malout",
+    "city": "Malout",
+    "state": "Chandigarh",
+    "phone": "01637-265100",
+    "address": "1st Floor, Opp. Punjab State Electrical Board office, Back side Makkar Auto Store, G.T.Road, Malout Muktsar - 152107",
+    "pincode": "152107"
+  },
+  {
+    "name": "GIC Housing - Patiala",
+    "city": "Patiala",
+    "state": "Chandigarh",
+    "phone": "0175-2205727",
+    "address": "S-42, DLF Colony,Sirhand Road,Near HDFC Bank,Patiala-147001.",
+    "pincode": "147001"
+  },
+  {
+    "name": "GIC Housing - Jaipur",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "phone": "0141-5106702 0141-2389059 9928914317",
+    "address": "403, 404 A, Fourth Floor, Ganpati Plaza, M.I. Road, Jaipur, Rajasthan Pin Code 302001",
+    "pincode": "302001"
+  },
+  {
+    "name": "GIC Housing - Jodhpur",
+    "city": "Jodhpur",
+    "state": "Rajasthan",
+    "phone": "0291-2620702 0291-2610902",
+    "address": "Ground Floor,P.No.947,10th D Road,Sardarpura, Jodhpur - 342003",
+    "pincode": "342003"
+  },
+  {
+    "name": "GIC Housing - Tambaram",
+    "city": "Tambaram",
+    "state": "Tamil Nadu",
+    "phone": "044-22390765",
+    "address": "No. 2C, Solomonstreet, Adhi Nagar,East Tambaram, Chennai - 600059",
+    "pincode": "600059"
+  },
+  {
+    "name": "GIC Housing - Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "phone": "044-42034896 044-42034897 044-42034898",
+    "address": "2nd Floor, Khivraj Complex-2, Plot No.480, Anna Salai, Opp.Nandanam Arts College,Nandanam, Chennai - 600 035."
+  },
+  {
+    "name": "GIC Housing - Coimbatore / Gandhipuram",
+    "city": "Coimbatore / Gandhipuram",
+    "state": "Tamil Nadu",
+    "phone": "0422-2490927",
+    "address": "Jaya Complex, 100 feet road, 2nd floor, shop no 383, Opp. to Ganga Yamuna Theatre,Above Jayashri Electronics, Gandhipuram, Coimbatore- 641012.",
+    "pincode": "641012"
+  },
+  {
+    "name": "GIC Housing - Madurai",
+    "city": "Madurai",
+    "state": "Tamil Nadu",
+    "phone": "0452-4350269 0452-4372781",
+    "address": "Shop no. C & D, A.R.Plaza, 16/17, Northveli Street, Madurai - 625001",
+    "pincode": "625001"
+  },
+  {
+    "name": "GIC Housing - Porur",
+    "city": "Porur",
+    "state": "Tamil Nadu",
+    "phone": "9673218700",
+    "address": "Bharat Petroleum Bunk ,Above Airtel 4G Office,Near Iyyappanthagal,Bus Depot,Iyyappanthagal Porur,"
+  },
+  {
+    "name": "GIC Housing - Trichy",
+    "city": "Trichy",
+    "state": "Tamil Nadu",
+    "phone": "0431-2763216 0431-2762752",
+    "address": "Sri Krishna Enclave, No. 75- E/3, 3rd Floor, Thillai Nagar, Trichy - 620018.",
+    "pincode": "620018"
+  },
+  {
+    "name": "GIC Housing - Chandanagar",
+    "city": "Chandanagar",
+    "state": "Telangana",
+    "phone": "040-65554093 9848623419",
+    "address": "Shop No.2, 2nd floor,H.No.4-92/6,J N Rao Complex,opp BSNL telephone exchange,Mumbai highway, chandanagar,Hyderabad 500 050."
+  },
+  {
+    "name": "GIC Housing - Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "phone": "040-23234093 040-23243310",
+    "address": "6th Floor,United India Insurance Bldg,PB No. 1020, 3-5-817 & 818 , Bashir Bagh,Hyderabad 500 029"
+  },
+  {
+    "name": "GIC Housing - Ranga Reddy",
+    "city": "Ranga Reddy",
+    "state": "Telangana",
+    "address": "H.N. 06 – 296 /2 /1 /B/64 /NR, Plot no. 64, 1st floor, Raghuvendra Nagar, Mepl & Mandal, Quthbullapur,Sub Dist – Medchal, Dist – Ranga Reddy -500055.",
+    "pincode": "500055"
+  },
+  {
+    "name": "GIC Housing - Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "phone": "040-24037685",
+    "address": "H No:3-3-124,Rajiv Gandhi Nagar, L B Nagar,Hyderabad-500060",
+    "pincode": "500060"
+  },
+  {
+    "name": "GIC Housing - Ghaziabad",
+    "city": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "phone": "0120-49955369918065222",
+    "address": "Shop No - 3, 1st Floor, Astoria Boulevard , RDC, Rajnagar , Ghaziabad - 201002",
+    "pincode": "201002"
+  },
+  {
+    "name": "GIC Housing - Greater Noida",
+    "city": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "phone": "0120-4307426 0120-4307427 /9999481464",
+    "address": "303, 3rd Floor,Tradex Tower -1,Alpha Commercial Belt,Greater Noida - 201307.",
+    "pincode": "201307"
+  },
+  {
+    "name": "GIC Housing - Lucknow",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "phone": "0522-2238448",
+    "address": "3rd floor, 3C, Centre Court Bldg,5 Park Road, Thapar House,Lucknow 266001",
+    "pincode": "266001"
+  },
+  {
+    "name": "GIC Housing - Meerut",
+    "city": "Meerut",
+    "state": "Uttar Pradesh",
+    "phone": "0121-2602730",
+    "address": "2nd Floor, Darshan Plaza,Samrat Enclave, Garh Road, Meerut Uttar Pradesh - 250004.",
+    "pincode": "250004"
+  },
+  {
+    "name": "GIC Housing - Noida",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "phone": "0120-2514145 0120-2511751",
+    "address": "B-104,Vishal Chambers, Sector - 18,Noida - UP"
+  },
+  {
+    "name": "GIC Housing - Varanasi",
+    "city": "Varanasi",
+    "state": "Uttar Pradesh",
+    "address": "Prem Complex, fourth floor, Plot no. C-33 /2, Chandua, Sigra, In-front of Bharat Mata Mandir, Varanasi - 221010",
+    "pincode": "221010"
+  },
+  {
+    "name": "GIC Housing - Dehradun",
+    "city": "Dehradun",
+    "state": "Uttarakhand",
+    "phone": "0135-2531187 0135-2530703",
+    "address": "242/202, Inderlok Plaza,Ballupur Road, Near Hotel Surabhi Palace, Dehradun - 248001",
+    "pincode": "248001"
+  },
+  {
+    "name": "GIC Housing - West Bengala",
+    "city": "West Bengala",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "GIC Housing - Barasat",
+    "city": "Barasat",
+    "state": "Uttarakhand",
+    "phone": "8334069916",
+    "address": "Second Floor,Kailash Bhavan,74/37 Jessore road,Sisir Kunja,SBI Bank,Barasat,Kolkata- 700 127."
+  },
+  {
+    "name": "GIC Housing - Durgapur",
+    "city": "Durgapur",
+    "state": "Uttarakhand",
+    "phone": "0343-2542587 0343-2542588",
+    "address": "Plot no MNAV-20,Ground floor,North Avenue, Bengal Ambuja, P.S. Durgapur-713216.",
+    "pincode": "713216"
+  },
+  {
+    "name": "GIC Housing - Garia",
+    "city": "Garia",
+    "state": "Uttarakhand",
+    "phone": "033-246202359836319500",
+    "address": "Garia Station Road Kolkata , West Bengal -700084",
+    "pincode": "700084"
+  },
+  {
+    "name": "GIC Housing - Kolkata",
+    "city": "Kolkata",
+    "state": "Uttarakhand",
+    "phone": "033-22622639",
+    "address": "H.NO.43/138/117, Word No.XI of SMC, 3 rd floor, Hill Cart Road, Siliguri,West Bengal- 734001",
+    "pincode": "734001"
+  },
+  {
+    "name": "GIC Housing - Grievance Redressal",
+    "city": "Grievance Redressal",
+    "state": "Uttarakhand",
+    "address": "If not receive any response within 7 working days you can write, mail or call to the Nodal Officers"
+  },
+  {
+    "name": "GIC Housing - Step 3",
+    "city": "Step 3",
+    "state": "Uttarakhand",
+    "address": "If your complaint still remains unresolved, you may directly approach the regulatory authority of Housing Finance Companies, at: National Housing Bank, Department of Regulation and Supervision, (Complaint Redressal Cell), 4 th Floor, Core-5A, India Habitat Centre, Lodhi Road, New Delhi-110- 003."
+  },
+  {
+    "name": "GIC Housing - Corporate office",
+    "city": "Corporate office",
+    "state": "Uttarakhand",
+    "address": "GIC Housing Finance Ltd. National Insurance Building 6th floor, 14, Jamshedji Tata Road, Churchgate, Mumbai – 400020. State : Maharashtra Ph: 022-22851765 022-22851766 022-22851767 022-22853866 Fax: 022-22884985 Email:",
+    "pincode": "228849"
+  },
+  {
+    "name": "GIC Housing - )",
+    "city": ")",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "GIC Housing - Report Incorrect Information",
+    "city": "Report Incorrect Information",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "GIC Housing - Sitemap",
+    "city": "Sitemap",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "GIC Housing - Contact",
+    "city": "Contact",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "GIC Housing - Terms of Use",
+    "city": "Terms of Use",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "GIC Housing - ©",
+    "city": "©",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "GIC Housing - customercarelink.com",
+    "city": "customercarelink.com",
+    "state": "Uttarakhand",
+    "address": "All rights reserved. Made with ❤️ in India."
+  }
+]

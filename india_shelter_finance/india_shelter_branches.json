@@ -1,0 +1,982 @@
+[
+  {
+    "name": "Easy Home Loans in Gurugram",
+    "address": "House No 2, 1st Floor, Hans Enclave, NH 8, Rajiv Chowk, Near Jain Mandir, Gurugram, Haryana, India",
+    "store_code": "10203",
+    "pincode": "122002",
+    "state": "Haryana",
+    "city": "Gurugram",
+    "latitude": "28.45307",
+    "longitude": "77.068119"
+  },
+  {
+    "name": "India Shelter Home Loans",
+    "address": "Plot No 15, 6th Floor, Institutional Area, Sector 44, Gurugram, Haryana, India",
+    "store_code": "10158",
+    "pincode": "121001",
+    "state": "Haryana",
+    "city": "Faridabad",
+    "latitude": "28.3867285",
+    "longitude": "77.3064521"
+  },
+  {
+    "name": "India Shelter Home Loans",
+    "address": "A-3/2, 2nd Floor, Neelam Bata Road,Next to PNB Bank, Nehru Ground, Faridabad, Haryana, India",
+    "store_code": "10089",
+    "pincode": "201301",
+    "state": "Uttar Pradesh",
+    "city": "Noida",
+    "latitude": "28.5811133",
+    "longitude": "77.3186615"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Noida",
+    "address": "E-44 SECTOR 3, Near Sec 16 Metro Station, Noida, Uttar Pradesh, India",
+    "store_code": "10168",
+    "pincode": "201301",
+    "state": "Uttar Pradesh",
+    "city": "Noida",
+    "latitude": "28.5721042",
+    "longitude": "77.3284105"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Noida",
+    "address": "4 to 7, Shree Ram Palace, Bhoja Market, Atta, Gautam Buddh Nagar, Sector 27, Near Vinayak Hospital, Noida, Uttar Pradesh, India",
+    "store_code": "10056",
+    "pincode": "301019",
+    "state": "Rajasthan",
+    "city": "Alwar",
+    "latitude": "28.2079774",
+    "longitude": "76.8095306"
+  },
+  {
+    "name": "Easy Home Loans in Alwar",
+    "address": "No 101 & 102, Plot No 2, Krish Square, Bhagat Singh Colony, Alwar, Alwar, Rajasthan, India",
+    "store_code": "10163",
+    "pincode": "201002",
+    "state": "Uttar Pradesh",
+    "city": "Ghaziabad",
+    "latitude": "28.6867535",
+    "longitude": "77.4521808"
+  },
+  {
+    "name": "Easy Home Loans in Ghaziabad",
+    "address": "plot number 18, block p,sanjay nagar sector 23, Ghaziabad, Uttar Pradesh, India",
+    "store_code": "10090",
+    "pincode": "203207",
+    "state": "Uttar Pradesh",
+    "city": "Gautam Buddha Nagar",
+    "latitude": "28.5477676",
+    "longitude": "77.5467453"
+  },
+  {
+    "name": "Easy Home Loans in Gautam Buddha Nagar",
+    "address": "Kasba No 585, 1st Floor, Dev Tower, Railway Road, Dadri, Near Payal Cinema, Gautam Buddha Nagar, Uttar Pradesh, India",
+    "store_code": "10239",
+    "pincode": "131001",
+    "state": "Haryana",
+    "city": "Sonipat",
+    "latitude": "28.9977842",
+    "longitude": "77.0324401"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Sonipat",
+    "address": "SCF 12, 2nd Floor, Main Market, Sector 14, Sonipat, Haryana, India",
+    "store_code": "10069",
+    "pincode": "124001",
+    "state": "Haryana",
+    "city": "Rohtak",
+    "latitude": "28.893106",
+    "longitude": "76.5986576"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Rohtak",
+    "address": "Shop No 60, 1st Floor, Ashoka Plaza, Ashoka Chowk, Rohtak, Haryana, India",
+    "store_code": "10234",
+    "pincode": "301705",
+    "state": "Rajasthan",
+    "city": "Alwar",
+    "latitude": "27.9713686",
+    "longitude": "76.3838259"
+  },
+  {
+    "name": "Easy Home Loans in Alwar",
+    "address": "72/73, 1st Flr, Tower C, Industrial Area, Plot No CC/12, Phase 1, Neemrana, Near Police Station, Alwar, Rajasthan, India",
+    "store_code": "10053",
+    "pincode": "250002",
+    "state": "Uttar Pradesh",
+    "city": "Meerut",
+    "latitude": "28.9665992",
+    "longitude": "77.7365083"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Meerut",
+    "address": "No 57/1, 2nd Floor, Mangal Pandey Nagar, Meerut, Uttar Pradesh, India",
+    "store_code": "10249",
+    "pincode": "250002",
+    "state": "Uttar Pradesh",
+    "city": "Meerut",
+    "latitude": "28.9670279",
+    "longitude": "77.7377397"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Meerut",
+    "address": "No 167/1, Ground Floor, Krishna Tower, Mangal Pandey Nagar, Meerut, Uttar Pradesh, India",
+    "store_code": "10045",
+    "pincode": "123001",
+    "state": "Haryana",
+    "city": "Narnaul",
+    "latitude": "28.071606",
+    "longitude": "76.106695"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Narnaul",
+    "address": "1st Floor, Savita Complex, Khasra No 64, Mahendragarh Road, Nasibpur, Narnaul, Haryana, India",
+    "store_code": "10273",
+    "pincode": "132103",
+    "state": "Haryana",
+    "city": "Panipat",
+    "latitude": "29.3915081",
+    "longitude": "76.9586235"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Panipat",
+    "address": "84-R 1st Floor, Opposite Lal Tankey Market, Model Town, Kamal dua, Panipat, Haryana, India",
+    "store_code": "10179",
+    "pincode": "301001",
+    "state": "Rajasthan",
+    "city": "Alwar",
+    "latitude": "27.5684176",
+    "longitude": "76.6079362"
+  },
+  {
+    "name": "Easy Home Loans in Alwar",
+    "address": "1st Floor, Aahana Tower, Road No 2, Kashiram Chaorraha, Near Jai Complex, Alwar, Rajasthan, India",
+    "store_code": "10101",
+    "pincode": "303108",
+    "state": "Rajasthan",
+    "city": "Kotputli",
+    "latitude": "27.711035",
+    "longitude": "76.199791"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Kotputli",
+    "address": "Khasra No 1234, Ground Floor, Bansur Road, Behror, Opposite New Sabji Mandi, Kotputli, Rajasthan, India",
+    "store_code": "10245",
+    "pincode": "202001",
+    "state": "Uttar Pradesh",
+    "city": "Aligarh",
+    "latitude": "27.8954556",
+    "longitude": "78.0905253"
+  },
+  {
+    "name": "Easy Home Loans in Aligarh",
+    "address": "No 2/9C, 1st Floor, Koil,Ramghat Road, Kishanpur, Aligarh, Uttar Pradesh, India",
+    "store_code": "10126",
+    "pincode": "281004",
+    "state": "Uttar Pradesh",
+    "city": "Mathura",
+    "latitude": "27.5006278",
+    "longitude": "77.663123"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Mathura",
+    "address": "1st Floor SKM Tower, Krishna Nagar, Opp. Jal Nigam office, Mathura, Uttar Pradesh, India",
+    "store_code": "10093",
+    "pincode": "321001",
+    "state": "Rajasthan",
+    "city": "Bharatpur",
+    "latitude": "27.2215798",
+    "longitude": "77.483851"
+  },
+  {
+    "name": "Easy Home Loans in Bharatpur",
+    "address": "1st Floor, PS Tower, Kumhar Gate, Circular Road, Near ICICI Bank, Bharatpur, Rajasthan, India",
+    "store_code": "10013"
+  },
+  {
+    "name": "Easy Home Loans in Idar",
+    "address": "No A203, 2nd Floor, Balaji Chambers, Sabarkantha, Near Railway Crossing, Idar, Gujarat, India",
+    "store_code": "10231",
+    "pincode": "383001",
+    "state": "Gujarat",
+    "city": "Himmatnagar",
+    "latitude": "23.5797157",
+    "longitude": "72.9585724"
+  },
+  {
+    "name": "Easy Home Loans in Himmatnagar",
+    "address": "Shantam 9, Shop No 204, 2nd Floor, Motipura Circle, Sabarkantha, Near Navjivan Hotel, Himmatnagar, Gujarat, India",
+    "store_code": "10170",
+    "pincode": "384001",
+    "state": "Gujarat",
+    "city": "Mehsana",
+    "latitude": "23.6075808",
+    "longitude": "72.3777705"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Mehsana",
+    "address": "G14, Ground Floor, Orbit Plaza, Radhanpur Chowkdi, Mehsana, Gujarat, India",
+    "store_code": "10161",
+    "pincode": "382350",
+    "state": "Gujarat",
+    "city": "Ahmedabad",
+    "latitude": "23.0465266",
+    "longitude": "72.666953"
+  },
+  {
+    "name": "Easy Home Loans in Ahmedabad",
+    "address": "TF304, Silver Square, Vrindavan Party Plot Road, Nikol, Opposite Dipak School, Ahmedabad, Gujarat, India",
+    "store_code": "10146",
+    "pincode": "380006",
+    "state": "Gujarat",
+    "city": "Ahmedabad",
+    "latitude": "23.0214947",
+    "longitude": "72.5553738"
+  },
+  {
+    "name": "Easy Home Loans in Ahmedabad",
+    "address": "No 106, 1st Floor, Kaivanna Complex, Ambawadi, Near Central Mall, Ahmedabad, Gujarat, India",
+    "store_code": "10190",
+    "pincode": "388001",
+    "state": "Gujarat",
+    "city": "Anand",
+    "latitude": "22.5606783",
+    "longitude": "72.9476364"
+  },
+  {
+    "name": "Easy Home Loans in Anand",
+    "address": "No S 8/9, 2nd Floor, Radha Arcade Cplx, Lambhvel Road, Near Indira Gandi Stature, Anand, Gujarat, India",
+    "store_code": "10116",
+    "pincode": "390023",
+    "state": "Gujarat",
+    "city": "Vadodara",
+    "latitude": "22.3171428",
+    "longitude": "73.1676411"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Vadodara",
+    "address": "SF 205 Atlantis Beside center square, Sarabhai campus wadi Vadi, Vadodara, Gujarat, India",
+    "store_code": "10099",
+    "pincode": "363002",
+    "state": "Gujarat",
+    "city": "Surendranagar",
+    "latitude": "22.7244304",
+    "longitude": "71.638641"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Surendranagar",
+    "address": "No 1/2 & 22, 1st Floor, Noble Chambers, Near Mega Mall 2, Main Road, Near Mannapuram, Surendranagar, Gujarat, India",
+    "store_code": "10071",
+    "pincode": "393001",
+    "state": "Gujarat",
+    "city": "Ankleshwar",
+    "latitude": "21.6325507",
+    "longitude": "73.0054156"
+  },
+  {
+    "name": "Easy Home Loans in Ankleshwar",
+    "address": "No B/29, 1st Floor, Signature Galleria, Bharuch Ankleswar Main Road, Near Mahavir Turning Point, Ankleshwar, Gujarat, India",
+    "store_code": "10006",
+    "pincode": "363641",
+    "state": "Gujarat",
+    "city": "Morbi",
+    "latitude": "22.8110406",
+    "longitude": "70.8267218"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Morbi",
+    "address": "1st Floor, Sanala Road, Opposite Bharat Petroleum, Morbi, Gujarat, India",
+    "store_code": "10048",
+    "pincode": "364001",
+    "state": "Gujarat",
+    "city": "Bhavnagar",
+    "latitude": "21.7620713",
+    "longitude": "72.1467562"
+  },
+  {
+    "name": "Easy Home Loans in Bhavnagar",
+    "address": "No 303/304, 3rd Floor, Shopper Plaza, Parimal Chowk, Waghawadi Road, Bhavnagar, Gujarat, India",
+    "store_code": "10104",
+    "pincode": "394650",
+    "state": "Gujarat",
+    "city": "Vyara",
+    "latitude": "21.064761",
+    "longitude": "73.096001"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Vyara",
+    "address": "Shop No 111, 1st Floor, Platinum Plaza, Survey No 2384/B, Station Road, Beside Gandhi Steel Center, Vyara, Gujarat, India",
+    "store_code": "10280",
+    "pincode": "395002",
+    "state": "Gujarat",
+    "city": "Surat",
+    "latitude": "21.1803196",
+    "longitude": "72.8331129"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Surat",
+    "address": "No U/10/11, Sar Corporate Centre, Shashtri Nagar Corner, Udhna Main Road, Surat, Gujarat, India",
+    "store_code": "10098",
+    "pincode": "370201",
+    "state": "Gujarat",
+    "city": "Gandhidham",
+    "latitude": "23.0645827",
+    "longitude": "70.1334991"
+  },
+  {
+    "name": "Easy Home Loans in Gandhidham",
+    "address": "Office No 202, Plot No 93, 2nd Floor, Sector 8, Near Rishabh Corner, Gandhidham, Gujarat, India",
+    "store_code": "10202",
+    "pincode": "360001",
+    "state": "Gujarat",
+    "city": "Rajkot",
+    "latitude": "22.2928955",
+    "longitude": "70.7905747"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Rajkot",
+    "address": "No 15/A, Parimal Prime, Sarveshwar Chowk, Dr Yagnik Road, Sardar Nagar, Rajkot, Gujarat, India",
+    "store_code": "10181",
+    "pincode": "361001",
+    "state": "Gujarat",
+    "city": "Jamnagar",
+    "latitude": "22.4705427",
+    "longitude": "70.0659923"
+  },
+  {
+    "name": "Easy Home Loans in Jamnagar",
+    "address": "No 3/B, 3rd Floor, Swastik Avenue, Lal Bungalow Road, Near State Bank Of India, Jamnagar, Gujarat, India",
+    "store_code": "10121",
+    "pincode": "360370",
+    "state": "Gujarat",
+    "city": "Jetpur",
+    "latitude": "21.7576019",
+    "longitude": "70.6202267"
+  },
+  {
+    "name": "Easy Home Loans in Jetpur",
+    "address": "Shop No 1, Ground Floor, RS Complex, Dhoraji Road, Jetpur, Opposite Dr Sojirta Hospital, Jetpur, Gujarat, India",
+    "store_code": "10139",
+    "pincode": "396191",
+    "state": "Gujarat",
+    "city": "Vapi",
+    "latitude": "20.3686968",
+    "longitude": "72.920043"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Vapi",
+    "address": "Shop No SB/13, Solitaire Business Centre, Char Rasta Road, Opposite Jalaram Complex, Vapi, Gujarat, India",
+    "store_code": "10100",
+    "pincode": "362001",
+    "state": "Gujarat",
+    "city": "Junagadh",
+    "latitude": "21.5116669",
+    "longitude": "70.4588755"
+  },
+  {
+    "name": "Easy Home Loans in Junagadh",
+    "address": "Office No 111 & 112, 1st Floor, Marry Gold 2, College Road, Opposite Bahauddin College, Junagadh, Gujarat, India",
+    "store_code": "10038"
+  },
+  {
+    "name": "Easy Home Loans in Hisar",
+    "address": "SCO, 88 E, Ground Floor, Model Town, Delhi Road, Hisar, Haryana, India",
+    "store_code": "10031",
+    "pincode": "136027",
+    "state": "Haryana",
+    "city": "Kaithal",
+    "latitude": "29.8150832",
+    "longitude": "76.4180099"
+  },
+  {
+    "name": "Easy Home Loans in Kaithal",
+    "address": "Dss 266, 1st Floor, Sector 20, Huda, Kaithal, Haryana, India",
+    "store_code": "10233",
+    "pincode": "136118",
+    "state": "Haryana",
+    "city": "Kurukshetra",
+    "latitude": "29.9722189",
+    "longitude": "76.8389179"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Kurukshetra",
+    "address": "1st Floor, Singla Ply Stores, Shraddha Nand Chowk, Red Road, Kurukshetra, Haryana, India",
+    "store_code": "10206",
+    "pincode": "135001",
+    "state": "Haryana",
+    "city": "Yamuna Nagar",
+    "latitude": "30.135611",
+    "longitude": "77.292751"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Yamuna Nagar",
+    "address": "Building No 3C, 1st Floor, Model Town, Near PNB Bank, Yamuna Nagar, Haryana, India",
+    "store_code": "10270",
+    "pincode": "125055",
+    "state": "Haryana",
+    "city": "Sirsa",
+    "latitude": "29.5370656",
+    "longitude": "75.0309749"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Sirsa",
+    "address": "2nd Floor, Wave Tower, Sagwan Chowk, Opposite SBI Bank, Sirsa, Haryana, India",
+    "store_code": "10238"
+  },
+  {
+    "name": "Easy Home Loans in Gwalior",
+    "address": "Plot No 40, Ground Floor, Ganpati Plaza, City Center, Gwalior, Madhya Pradesh, India",
+    "store_code": "10091",
+    "pincode": "473551",
+    "state": "Madhya Pradesh",
+    "city": "Shivpuri",
+    "latitude": "25.439666",
+    "longitude": "77.6616391"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Shivpuri",
+    "address": "Shop No 3, 1st Floor, Shakti Niketan, Circular Road Square, AB Road, Near Bhartiya Vidyalaya Chouraha, Shivpuri, Madhya Pradesh, India",
+    "store_code": "10096",
+    "pincode": "473001",
+    "state": "Madhya Pradesh",
+    "city": "Guna",
+    "latitude": "24.6466415",
+    "longitude": "77.3129126"
+  },
+  {
+    "name": "Easy Home Loans in Guna",
+    "address": "2nd Floor, Pawaiya Complex, Telghani Chouraha, Near Status Furniture, Guna, Madhya Pradesh, India",
+    "store_code": "10120",
+    "pincode": "471001",
+    "state": "Madhya Pradesh",
+    "city": "Chhatarpur",
+    "latitude": "24.9259181",
+    "longitude": "79.5815586"
+  },
+  {
+    "name": "Easy Home Loans in Chhatarpur",
+    "address": "1st Floor, Shree Krishna Plywood Shop, NH 75, Jhansi Road, Infront of Madhyanchal Gramin Bank, Chhatarpur, Madhya Pradesh, India",
+    "store_code": "10195",
+    "pincode": "458441",
+    "state": "Madhya Pradesh",
+    "city": "Neemuch",
+    "latitude": "24.4595408",
+    "longitude": "74.870496"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Neemuch",
+    "address": "1st Floor, Chhawni, Sindhi Colony Road, Near Shani Mandir, Neemuch, Madhya Pradesh, India",
+    "store_code": "10054",
+    "pincode": "465674",
+    "state": "Madhya Pradesh",
+    "city": "Biaora",
+    "latitude": "23.8975081",
+    "longitude": "76.8960071"
+  },
+  {
+    "name": "Easy Home Loans in Biaora",
+    "address": "Old AB Road, near Prabhat Bread Factory, By Pass, Biaora, Madhya Pradesh, India",
+    "store_code": "10131",
+    "pincode": "458001",
+    "state": "Madhya Pradesh",
+    "city": "Mandsaur",
+    "latitude": "24.0726969",
+    "longitude": "75.0747971"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Mandsaur",
+    "address": "No 30, Station Road, Parkha Colony, infront Shagun Garden, Mandsaur, Madhya Pradesh, India",
+    "store_code": "10044",
+    "pincode": "465441",
+    "state": "Madhya Pradesh",
+    "city": "Agar",
+    "latitude": "23.7137337",
+    "longitude": "76.0094637"
+  },
+  {
+    "name": "Easy Home Loans in Agar",
+    "address": "BN 175, 1st Floor, Barod Road, Chouraha, Near Bank of India, Agar, Madhya Pradesh, India",
+    "store_code": "10189",
+    "pincode": "470004",
+    "state": "Madhya Pradesh",
+    "city": "Sagar",
+    "latitude": "23.8600885",
+    "longitude": "78.798839"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Sagar",
+    "address": "1st Floor, Vardhman Bhawan, Jabalpur Road, Makronia, Jyoti Nagar, Near Paradise Hotel, Sagar, Madhya Pradesh, India",
+    "store_code": "10094",
+    "pincode": "464001",
+    "state": "Madhya Pradesh",
+    "city": "Vidisha",
+    "latitude": "23.5272345",
+    "longitude": "77.8198795"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Vidisha",
+    "address": "H No 6, Ground Floor, Ward No 4, Phase 1, Arihant Vihar Colony, Vidisha, Madhya Pradesh, India",
+    "store_code": "10077",
+    "pincode": "485001",
+    "state": "Madhya Pradesh",
+    "city": "Satna",
+    "latitude": "24.5729815",
+    "longitude": "80.8420734"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Satna",
+    "address": "3rd Floor, KM Height, Rewa Road, Near Bus Stand, Satna, Madhya Pradesh, India",
+    "store_code": "10065",
+    "pincode": "462011",
+    "state": "Madhya Pradesh",
+    "city": "Bhopal",
+    "latitude": "23.2345071",
+    "longitude": "77.4357363"
+  },
+  {
+    "name": "Easy Home Loans in Bhopal",
+    "address": "Plot No 69, 3rd Floor, Zone 1, MP Nagar, Near Hotel Atifhay, Bhopal, Madhya Pradesh, India",
+    "store_code": "10084",
+    "pincode": "456010",
+    "state": "Madhya Pradesh",
+    "city": "Ujjain",
+    "latitude": "23.1669516",
+    "longitude": "75.7890902"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Ujjain",
+    "address": "47, 2nd Floor, 2 Talab Lake View Square, Subhas Nagar, Ujjain, Madhya Pradesh, India",
+    "store_code": "10074",
+    "pincode": "457001",
+    "state": "Madhya Pradesh",
+    "city": "Ratlam",
+    "latitude": "23.3355996",
+    "longitude": "75.0484927"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Ratlam",
+    "address": "No 68/2, Freeganj Road, Ratlam, Madhya Pradesh, India",
+    "store_code": "10061",
+    "pincode": "466116",
+    "state": "Madhya Pradesh",
+    "city": "Ashta",
+    "latitude": "23.015746",
+    "longitude": "76.725305"
+  },
+  {
+    "name": "Easy Home Loans in Ashta",
+    "address": "No 16/600, 2nd Floor, Kannod Road, Ashta, Madhya Pradesh, India",
+    "store_code": "10117",
+    "pincode": "486001",
+    "state": "Madhya Pradesh",
+    "city": "Rewa",
+    "latitude": "24.5433311",
+    "longitude": "81.2983759"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Rewa",
+    "address": "2nd Floor, DP Tower, Hedgewar Nagar, Near College Chowk, Rewa, Madhya Pradesh, India",
+    "store_code": "10212",
+    "pincode": "455001",
+    "state": "Madhya Pradesh",
+    "city": "Dewas",
+    "latitude": "22.9604126",
+    "longitude": "76.0452617"
+  },
+  {
+    "name": "Easy Home Loans in Dewas",
+    "address": "Plot no A-8 Paiki, Ward no 15, First Floor, Kalani Bagh in front of Sansankar Hospital, behind Icici bank Colony, Dewas, Madhya Pradesh, India",
+    "store_code": "10088",
+    "pincode": "461001",
+    "state": "Madhya Pradesh",
+    "city": "Narmadapuram",
+    "latitude": "22.7460449",
+    "longitude": "77.729929"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Narmadapuram",
+    "address": "Ground Tower, RK Tower, ITI Road, Near Ware House, Narmadapuram, Madhya Pradesh, India",
+    "store_code": "10033",
+    "pincode": "452010",
+    "state": "Madhya Pradesh",
+    "city": "Indore",
+    "latitude": "22.7472721",
+    "longitude": "75.8956424"
+  },
+  {
+    "name": "Easy Home Loans in Indore",
+    "address": "Office No.02, Third Floor, EL Dorado 11, 128 Kanchan Vihar Colony, MR 11, Indore, Madhya Pradesh, India",
+    "store_code": "10035",
+    "pincode": "482002",
+    "state": "Madhya Pradesh",
+    "city": "Jabalpur",
+    "latitude": "23.2103329",
+    "longitude": "79.8856824"
+  },
+  {
+    "name": "Easy Home Loans in Jabalpur",
+    "address": "New No 76, 1st Floor, Subhadra Kumari Chouhan Ward, Wright Town, Near Madan Mahal Station Main Road, Jabalpur, Madhya Pradesh, India",
+    "store_code": "10232"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Patiala",
+    "address": "Shop No 68, 1st Floor, Choti Baradari, Patiala, Punjab, India",
+    "store_code": "10253",
+    "pincode": "140603",
+    "state": "Punjab",
+    "city": "Zirakpur",
+    "latitude": "30.6487956",
+    "longitude": "76.8238213"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Zirakpur",
+    "address": "SCO 15, 1st Floor, Ambala Road, Zirakpur, Punjab, India",
+    "store_code": "10079",
+    "pincode": "151001",
+    "state": "Punjab",
+    "city": "Bathinda",
+    "latitude": "30.2270677",
+    "longitude": "74.9368275"
+  },
+  {
+    "name": "Easy Home Loans in Bathinda",
+    "address": "No 123, 2nd Floor, GT Road, Rampura Phul, Opposite Harchand Theater, Bathinda, Punjab, India",
+    "store_code": "10194",
+    "pincode": "141001",
+    "state": "Punjab",
+    "city": "Ludhiana",
+    "latitude": "30.9013485",
+    "longitude": "75.8323392"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Ludhiana",
+    "address": "5th Floor, FG Market, SCO 31, Kacheri Road, Ludhiana, Punjab, India",
+    "store_code": "10246"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Sikar",
+    "address": "Ward No 7, 1st Floor, Sanwariya Niwash, Neem Ka Thana, Shahpura Road, Infront of City Powerhouse, Sikar, Rajasthan, India",
+    "store_code": "10145",
+    "pincode": "303103",
+    "state": "Rajasthan",
+    "city": "Shahpura",
+    "latitude": "27.3804844",
+    "longitude": "75.9597621"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Shahpura",
+    "address": "Ward No 8, 1st Flr, Shrinath Kanha Plaza, Shahpura, Opposite PWD, Shahpura, Rajasthan, India",
+    "store_code": "10066",
+    "pincode": "333001",
+    "state": "Rajasthan",
+    "city": "Jhunjhunu",
+    "latitude": "28.1113627",
+    "longitude": "75.3931628"
+  },
+  {
+    "name": "Easy Home Loans in Jhunjhunu",
+    "address": "Ground Floor, Gill Bhawan, Road No 3, Opposite Skyline Hospital, Jhunjhunu, Rajasthan, India",
+    "store_code": "10122",
+    "pincode": "332404",
+    "state": "Rajasthan",
+    "city": "Sikar",
+    "latitude": "27.3675419",
+    "longitude": "75.574723"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Sikar",
+    "address": "Ground Floor, Ganpati Complex, Main City Road, Ringus, Near Dhayal Hospital, Sikar, Rajasthan, India",
+    "store_code": "10152",
+    "pincode": "331304",
+    "state": "Rajasthan",
+    "city": "Churu",
+    "latitude": "28.651054",
+    "longitude": "75.069834"
+  },
+  {
+    "name": "Easy Home Loans in Churu",
+    "address": "Shop No 1, 1st Floor, Nueya Complex, Rajgarh Road, Opposite HDFC Bank, Churu, Rajasthan, India",
+    "store_code": "10218",
+    "pincode": "303702",
+    "state": "Rajasthan",
+    "city": "Jaipur",
+    "latitude": "27.1538316",
+    "longitude": "75.7247583"
+  },
+  {
+    "name": "Easy Home Loans in Jaipur",
+    "address": "No B 112/113/114, Ward No 20, AK TOWER, Jaipur Road, Jogiya Kawas, Magadh Nagar, Jaipur, Rajasthan, India",
+    "store_code": "10020",
+    "pincode": "331001",
+    "state": "Rajasthan",
+    "city": "Churu",
+    "latitude": "28.2911784",
+    "longitude": "74.9687145"
+  },
+  {
+    "name": "Easy Home Loans in Churu",
+    "address": "Ward No 23, Ground Flr, Rajotiya Complex, Station Road, Near Dharm Stoop, Churu, Rajasthan, India",
+    "store_code": "10166",
+    "pincode": "332001",
+    "state": "Rajasthan",
+    "city": "Sikar",
+    "latitude": "27.5913132",
+    "longitude": "75.1705972"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Sikar",
+    "address": "Plot no 7, First Floor, Swaroop Palace, Near Saheed Smarak,, Jaipur Road, Sikar, Rajasthan, India",
+    "store_code": "10185",
+    "pincode": "302021",
+    "state": "Rajasthan",
+    "city": "Jaipur",
+    "latitude": "26.915702",
+    "longitude": "75.8058772"
+  },
+  {
+    "name": "Easy Home Loans in Jaipur",
+    "address": "No 67/B & 68, 2nd Floor, P No 277, Ajmer Road, Tagore Nagar, Next to DCM, Jaipur, Rajasthan, India",
+    "store_code": "10173",
+    "pincode": "302012",
+    "state": "Rajasthan",
+    "city": "Jaipur",
+    "latitude": "26.9508674",
+    "longitude": "75.705407"
+  },
+  {
+    "name": "Easy Home Loans in Jaipur",
+    "address": "1st Floor, RS Tower, Kalwar Road, Govindpura, Near Paisa Buddy Finance, Jaipur, Rajasthan, India",
+    "store_code": "10109",
+    "pincode": "303603",
+    "state": "Rajasthan",
+    "city": "Jaipur",
+    "latitude": "27.1442349",
+    "longitude": "75.3647319"
+  },
+  {
+    "name": "Easy Home Loans in Jaipur",
+    "address": "Shop No 1 & 2, Ground Floor, Chomu Renwal Road, Renwal, Near MRF Showroom, Jaipur, Rajasthan, India",
+    "store_code": "10151",
+    "pincode": "302033",
+    "state": "Rajasthan",
+    "city": "Jaipur",
+    "latitude": "26.7994892",
+    "longitude": "75.8185768"
+  },
+  {
+    "name": "Easy Home Loans in Jaipur",
+    "address": "P No 101/171, 1st Floor, Sanganer, Kumbha Marg, Partap Nagar, Sector 10, Near HDFC Bank, Jaipur, Rajasthan, India",
+    "store_code": "10184",
+    "pincode": "322201",
+    "state": "Rajasthan",
+    "city": "Udai Kalan rural, Gangapur",
+    "latitude": "26.486765",
+    "longitude": "76.734067"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Gangapur",
+    "address": "2nd Floor, Khasra No 8, College Road, near YES Bank, Patel Nagar, Udai Kalan rural, Gangapur, Rajasthan, India",
+    "store_code": "10268",
+    "pincode": "303338",
+    "state": "Rajasthan",
+    "city": "Jaipur",
+    "latitude": "26.8780477",
+    "longitude": "75.2391185"
+  },
+  {
+    "name": "Easy Home Loans in Jaipur",
+    "address": "Shop No 27/28, 1st Floor, Bana Complex, Jobner Road, Phulera, Near Govt Hospital, Jaipur, Rajasthan, India",
+    "store_code": "10149",
+    "pincode": "341508",
+    "state": "Rajasthan",
+    "city": "Kuchaman",
+    "latitude": "27.1564634",
+    "longitude": "74.8512842"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Kuchaman",
+    "address": "1st Floor, Shivam Complex, Didwana Road, Kuchaman, Opposite Hari Om Tower, Kuchaman, Rajasthan, India",
+    "store_code": "10143"
+  },
+  {
+    "name": "Easy Home Loans in Agra",
+    "address": "Shop No 6, Upper Ground Floor, CR Mall, Church Road, Ram Nagar Colony, Agra, Uttar Pradesh, India",
+    "store_code": "10001",
+    "pincode": "244001",
+    "state": "Uttar Pradesh",
+    "city": "Moradabad",
+    "latitude": "28.8372232",
+    "longitude": "78.749448"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Moradabad",
+    "address": "2nd Floor, Parsvnath Plaza 2, Delhi Road, Opposite TMIMT College, Moradabad, Uttar Pradesh, India",
+    "store_code": "10047",
+    "pincode": "247001",
+    "state": "Uttar Pradesh",
+    "city": "Saharanpur",
+    "latitude": "29.9561464",
+    "longitude": "77.5452636"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Saharanpur",
+    "address": "No 2B/265, 1st Floor, Lord Krishna Tower, Mission Compound, Padhanpura Swad, Saharanpur, Uttar Pradesh, India",
+    "store_code": "10213",
+    "pincode": "243001",
+    "state": "Uttar Pradesh",
+    "city": "Bareilly",
+    "latitude": "28.344827",
+    "longitude": "79.421434"
+  },
+  {
+    "name": "Easy Home Loans in Bareilly",
+    "address": "No 143, 2nd Floor, Main Road, Civil Lines, Above ICICI Bank, Bareilly, Uttar Pradesh, India",
+    "store_code": "10082",
+    "pincode": "208027",
+    "state": "Uttar Pradesh",
+    "city": "Kanpur",
+    "latitude": "26.4317684",
+    "longitude": "80.3081799"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Kanpur",
+    "address": "No 621/38, W2, Neelam Complex, Juhi Kala, Near Sachan Guest House, Kanpur, Uttar Pradesh, India",
+    "store_code": "10124",
+    "pincode": "226005",
+    "state": "Uttar Pradesh",
+    "city": "Lucknow",
+    "latitude": "26.8111154",
+    "longitude": "80.9151064"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Lucknow",
+    "address": "No 568/552, 1st Floor, Benti, Ahamadpur, Kailashpuri, Near Eco Garden, Lucknow, Uttar Pradesh, India",
+    "store_code": "10191",
+    "pincode": "226010",
+    "state": "Uttar Pradesh",
+    "city": "Lucknow",
+    "latitude": "26.8633157",
+    "longitude": "81.001545"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Lucknow",
+    "address": "No B/3/10, Deekay Tower, Vibhuti Khand, Gomti Nagar, Lucknow, Uttar Pradesh, India",
+    "store_code": "10043",
+    "pincode": "271801",
+    "state": "Uttar Pradesh",
+    "city": "Bahraich",
+    "latitude": "27.576825",
+    "longitude": "81.606706"
+  },
+  {
+    "name": "Easy Home Loans in Bahraich",
+    "address": "Plot No 48/47, 1st Floor, Dighiha Tiraha, Mall Godam Road, Near Indian Bank, Bahraich, Uttar Pradesh, India",
+    "store_code": "10262",
+    "pincode": "229001",
+    "state": "Uttar Pradesh",
+    "city": "Raebareli",
+    "latitude": "26.2203086",
+    "longitude": "81.2339"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Raebareli",
+    "address": "Laxmi Plaza,2nd Floor, Police Line Chauraha, Above Indian Bank, Raebareli, Uttar Pradesh, India",
+    "store_code": "10210",
+    "pincode": "271001",
+    "state": "Uttar Pradesh",
+    "city": "Gonda",
+    "latitude": "27.131151",
+    "longitude": "81.943942"
+  },
+  {
+    "name": "Easy Home Loans in Gonda",
+    "address": "No 124/3, Ground Floor, Civil Lines, Ambedkar Chauraha, Pathwalia, Near HDB Financial Services, Gonda, Uttar Pradesh, India",
+    "store_code": "10240",
+    "pincode": "224001",
+    "state": "Uttar Pradesh",
+    "city": "Ayodhya",
+    "latitude": "26.7691395",
+    "longitude": "82.1712734"
+  },
+  {
+    "name": "Easy Home Loans in Ayodha",
+    "address": "2nd Floor, R.J Complex, Devokali Road, In Front Of Hanuman Temple, Ayodhya, Uttar Pradesh, India",
+    "store_code": "10135",
+    "pincode": "211004",
+    "state": "Uttar Pradesh",
+    "city": "Prayagraj",
+    "latitude": "25.4854143",
+    "longitude": "81.8697026"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Prayagraj",
+    "address": "No 125/177, 1st Floor, Jagannath Market, Shila Khaana, Teliarganj, Prayagraj, Uttar Pradesh, India",
+    "store_code": "10237"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Roorkee",
+    "address": "173, First Floor, Nehru Nagar, B.S.M. Chowk, Roorkee, Uttarakhand, India",
+    "store_code": "10183",
+    "pincode": "249407",
+    "state": "Uttarakhand",
+    "city": "Haridwar",
+    "latitude": "29.9263313",
+    "longitude": "78.1261965"
+  },
+  {
+    "name": "Easy Home Loans in Haridwar",
+    "address": "Property No 43, 2nd Floor, Kankhal Road, Arya Nagar, Jwalapur, Opposite BOB Bank, Haridwar, Uttarakhand, India",
+    "store_code": "10242",
+    "pincode": "249401",
+    "state": "Uttarakhand",
+    "city": "Haridwar",
+    "latitude": "29.9338241",
+    "longitude": "78.1325253"
+  },
+  {
+    "name": "Easy Home Loans in Haridwar",
+    "address": "4th Floor, Ashirvad Complex, Model Colony, Opposite Prem Mandir, Haridwar, Uttarakhand, India",
+    "store_code": "10230",
+    "pincode": "244713",
+    "state": "Uttarakhand",
+    "city": "Kashipur",
+    "latitude": "29.2009526",
+    "longitude": "78.9745817"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Kashipur",
+    "address": "1st Floor, Chaiti Farm, Bazpur Road, Infront of Gurudwara, Kashipur, Uttarakhand, India",
+    "store_code": "10040",
+    "pincode": "248001",
+    "state": "Uttarakhand",
+    "city": "Dehradun",
+    "latitude": "30.3159818",
+    "longitude": "78.0381904"
+  },
+  {
+    "name": "Easy Home Loans in Dehradun",
+    "address": "3rd Floor, SOI Tower, Prince chowk, Dehradun, Uttarakhand, India",
+    "store_code": "10021",
+    "pincode": "263153",
+    "state": "Uttarakhand",
+    "city": "Rudrapur",
+    "latitude": "28.9811944",
+    "longitude": "79.3981308"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Rudrapur",
+    "address": "No 59, D1/D2, 2nd Floor, Civil Line, Above Bata Showroom, Rudrapur, Uttarakhand, India",
+    "store_code": "10062",
+    "pincode": "263139",
+    "state": "Uttarakhand",
+    "city": "Nainital",
+    "latitude": "29.2289085",
+    "longitude": "79.5306854"
+  },
+  {
+    "name": "Fast & Simple Home Loans in Nainital",
+    "address": "1st Floor, Durga City Center, Block D, Haldwani, Opposite Smart Bazaar, Nainital, Uttarakhand, India",
+    "store_code": "10241"
+  }
+]

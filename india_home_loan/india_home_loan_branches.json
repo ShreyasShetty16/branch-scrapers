@@ -1,0 +1,32 @@
+[
+  {
+    "name": "India Home Loan - Mumbai",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "address": "504-504A, Nirmal Ecstasy, 5th Floor, Jatashankar Dossa Road, Mulund (West), Mumbai - 400080.",
+    "pincode": "400080",
+    "email": "customercare@indiahomeloan.co.in",
+    "is_head_office": true
+  },
+  {
+    "name": "India Home Loan - Jalgaon",
+    "city": "Jalgaon",
+    "state": "Maharashtra",
+    "address": "Bharambe Building, Opp. Barade Modicos, Gandhi Nagar, Zilla Peth - 425001.",
+    "pincode": "425001"
+  },
+  {
+    "name": "India Home Loan - Ahmedabad",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "address": "A-202, GANESH PLAZA BUILDING,, Nr, Navrangpura post office, Navrangpura, Ahmedabad, Gujarat 380009",
+    "pincode": "380009"
+  },
+  {
+    "name": "India Home Loan - Surat",
+    "city": "Surat",
+    "state": "Gujarat",
+    "address": "403, Silver Business Hub, VIP Road, Vesu, Surat, Gujarat - 395007.",
+    "pincode": "395007"
+  }
+]

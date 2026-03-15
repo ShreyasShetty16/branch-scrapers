@@ -1,0 +1,1330 @@
+[
+  {
+    "name": "Eluru",
+    "city": "Eluru",
+    "state": "Andhra Pradesh",
+    "address": "D.No: 7E-3-146, Kottagudem Center, Kaikaluru by pass Road, Eluru Muncipality, Eluru, Eluru Dist, AP",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Gudivada",
+    "city": "Gudivada",
+    "state": "Andhra Pradesh",
+    "address": "10/142, Rajendran Nagar, Beside Axis bank, Gudivada-521302",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Kakinada",
+    "city": "Kakinada",
+    "state": "Andhra Pradesh",
+    "address": "D.NO 6-5-1, Ground Floor, LNT House, Nookalamma Temple Street, Suryaraopeta, Kakinada-53301",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Kurnool",
+    "city": "Kurnool",
+    "state": "Andhra Pradesh",
+    "address": "1st Floor, Door No. 87/454-A, Rahmatullah Plaza, 1st Floor, Sri Nagar Colony, Revenue Ward No. 87, Kurnool  – 518001,  Andhra Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Rajahmundry",
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "address": "86-7-6, Sri Surya square,1st Floor, Backside of Saibaba Temple,Tilak Road, Rajahmundry-533106",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Srikakulam",
+    "city": "Srikakulam",
+    "state": "Andhra Pradesh",
+    "address": "2nd Floor, Door No. 63-24/1, M Samba Murthy Complex, SRK Theatre Road, Srikakulam,  Andhra Pradesh – 532001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Vijayawada",
+    "city": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "address": "Merged with vijayawada Branch",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Vizianagram",
+    "city": "Vizianagaram",
+    "state": "Andhra Pradesh",
+    "address": "1st Floor, Situated at shop no 3, Sai Durga complex, Railway station road, Old RDO office premises, Vizianagaram-535002, Andhra Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Kamrup- Roshni",
+    "city": "Kamrup",
+    "state": "Assam",
+    "address": "PNB Housing Finance limited, Beltola Tiniali, Basistha Road, Opposite Bandhan Bank, Near Bye Lane: Nilachal Path, Kamrup, Assam- 781028</br></br>10 A.M. to 2 P.M. from Monday to Saturday (excluding First and Second Saturday & Holidays)",
+    "latitude": "26.128077000000001",
+    "longitude": "91.795974999999999"
+  },
+  {
+    "name": "Bhilai",
+    "city": "Bhilai",
+    "state": "Chhattisgarh",
+    "address": "Shop no. 51, Sada complex, Nehru Nagar (East) Bhilai, Chhattisgarh-490020",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Raipur",
+    "city": "Raipur",
+    "state": "Chhattisgarh",
+    "address": "Office No.-117, 1st Floor, Lalganga Business Park, Pachepedi Naka, Dhamtari Road, Raipur, Chhattisgarh-492001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Kalkaji",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "address": "2nd Floor, Property No.1046/9, Ravidas Marg, Govindpuri, Kalkaji-110019, New Delhi",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Nangloi",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "address": "Plot No. 95, 1st Floor, Khasra No.-126, Ahir Mohalla, Nangloi, Main Najafgarh Road, Next to Lenskart, New Delhi-110041",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Rohini",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "address": "Upper Ground Floor, House No. 25, Pocket No.-14, Sector-24, Rohini-110085, Delhi",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Shahdara",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "address": "Office Premises on 1st Floor, situated at Property no 1/377, Part of khasra no 230, chandrawali, Shri Ram Nagar, GT Road, Shahdara, New Delhi-110032",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Shastri Nagar",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "address": "E-136, Khasra no 533, situated at village chowkri mubarkabad, Shashtri Nagar Delhi",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Uttam Nagar",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "address": "Prop No WZ-194A Plot.10 & 11 First Floor block-A main najafgarh Road Uttam Nagar New Delhi",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Ahmedabad",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "address": "FF 110, Kayakalp Avenue Near sutar karkhana, Naroda, Ahmedabad-382330",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Anand",
+    "city": "Anand",
+    "state": "Gujarat",
+    "address": "Office no T-302, 3rd Floor, CP house above Croma, AV Road, Anand Gujarat-388001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Ankleshwar",
+    "city": "Ankleshwar",
+    "state": "Gujarat",
+    "address": "Office no12/30, 2nd Floor, omkar-2 station Road, Near Valia crossing, Ankleshwar, Gujrat-393001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Bhavnagar",
+    "city": "Bhavnagar",
+    "state": "Gujarat",
+    "address": "1st Floor, Office No. 110 & 111, EVA Commercial Complex, Off-Waghawadi Road, Opp. Gulista Ground, Bhavnagar-364002, Gujarat",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Gandhi Nagar",
+    "city": "Gandhi Nagar",
+    "state": "Gujarat",
+    "address": "2nd Floor, Shop No.-208, White House, Sector- 11, Gandhi Nagar-382010, Gujarat",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Himat Nagar",
+    "city": "Himat Nagar",
+    "state": "Gujarat",
+    "address": "Shop no 209, 2nd Floor, Sun complex2, Behind Navjivan Dalbati Motipura, Himatnagar, Gujrat-383001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Jamnagar",
+    "city": "Jamnagar",
+    "state": "Gujarat",
+    "address": "1st Floor, Shop No. 101, Platinum Building, Near Jogger Park Road, Park Colony, Jamnagar-361008, Gujarat",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Kalol",
+    "city": "Kalol",
+    "state": "Gujarat",
+    "address": "1st floor, B T Mall, shop no 6,7,30 & 31, Kalol Gujrat-382721",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Keshod",
+    "city": "Keshod",
+    "state": "Gujarat",
+    "address": "2nd Floor, Shiv complex, Opp. Taluka Panchayat office, Veraval Road, Keshod, Junagadh Gujarat-362220",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Morbi",
+    "city": "Morbi",
+    "state": "Gujarat",
+    "address": "PNB Housing Finance Limited, Shop No- 102-103, First Floor, Umiya Squire, Near Umiya Circle, Sanala Road, Morbi, Gujarat - 363641",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Rajkot",
+    "city": "Rajkot",
+    "state": "Gujarat",
+    "address": "Office no 101, Business Park, 1 opp Ratnam hospital, moti tanki chowk, Rajkot, Gujarat-360001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Surat",
+    "city": "Surat",
+    "state": "Gujarat",
+    "address": "PNB Housing Finance Limited, Office No. 206-A&B, Second Floor, Trividh Chamber, Opp. Fire Station, Nr. Rushabh Petrol Pump, Ring Road, Surat -395003,Gujrat",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Surendra Nagar",
+    "city": "Surendra Nagar",
+    "state": "Gujarat",
+    "address": "Labh-1 Complex, 3rd Floor, Shop No.-304 & 305, Opposite M. P. Shah Arts & Science College, Main Road, Surendra Nagar-363002, Gujarat",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Vadodara",
+    "city": "Vadodara",
+    "state": "Gujarat",
+    "address": "2nd Floor, 209, Darshanam, Darshanam Cross Road, Soma Talav Char Rasta, Towards Soma Talav to Pratap Nagar, 36 Meter Road, Soma Talav, Vadodara- 390025, Gujarat.",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Vapi",
+    "city": "Vapi",
+    "state": "Gujarat",
+    "address": "Shop no SA-12, 2dn Floor, Solitaire Business Center, Vapi silvassa road",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Faridabad",
+    "city": "Faridabad",
+    "state": "Haryana",
+    "address": "Plot No 67 & 68, Type B, Nehru Ground, New  Township, Tehsil - Badkhal, District- Faridabad- 121001, Haryana",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Gurugram",
+    "city": "Gurugram",
+    "state": "Haryana",
+    "address": "1st & 2nd Floor, Shop No. 164, Sector-14, Huda Market, Gurugram, Haryana",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Attibele",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "address": "PNB Housing Finance Limited, 1st Floor, YVS Tower, Anekal Main Road, Chandapura-560099,Karnataka",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Banashankari",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "address": "Roopam Arcage No. 3481/A, 3rd Floor, H Block, Banashankari 6th Stage, Bangalore-560062",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Bannerghatta",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "address": "Ground Floor, #57/53, S V Arcade, Bilekahalli Main Road, Off Bannerghatta Road, Bangalore – 560076.",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Hoskote",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "address": "PNB Housing Finance Limited,1st floor , Khayum complex ,Opposite to Govt.school,KR Road , Hoskote , Bangalore -562114,Karnataka",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Kanakapura",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "address": "2nd Floor, 6-2-41, Opposite Forest Office, M G Road, Kanakapura - 562117, Karnataka",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Kengeri",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "address": "PNB Housing Finance Limited,Ground floor ,No.30, 2nd Main road, Opposite to Lakshmi Vilas bank, Kengeri ,Bangalore-560060,Karnataka",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Magadi",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "address": "2nd Floor, Plot No.- 8, Myna Arcade, Kachohalli Cross, Next to HP Petrol Pump, Magadi Main Road, Chikkagolara, Bangalore - 562162, Karnataka",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Neelmangala",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "address": "2nd Floor, Situated at Plot No 45, Binnimangala Village, Arasinakunte Gram, Panchayath, Kasaba Hobli, Neelamangala Taluk, Bangalore Rural District-562123",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Sarjapur",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "address": "2nd Floor, No. 303/65/1a,  Kaikondrahalli, Sarjapura Main Road, Carmelram Post, Bengaluru (Bangalore) Urban - - 560035, Karnataka",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Yelahanka",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "address": "PNB Housing Finance Limited,2nd Floor,No. 704, HMT Layout,Vidyaranyapura,Bangalore North Taluk,Ward-9,Pin-560097,Karnataka",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Chikballapur",
+    "city": "Chikkaballapur",
+    "state": "Karnataka",
+    "address": "First Floor, 400/12, Shop No 5, URBANIA, Sitrus City, \nBB road, Thumakalahalli, Chikkaballapur, Karnataka \n562103",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Tuticorin",
+    "city": "Thoothukudi",
+    "state": "Karnataka",
+    "address": "Plot No 10/7/11, 1st Floor,  APK Complex,  Arockiapuram, A Shanmugapuram Main Road, Tuticorin-628002, Tamil Nadu",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Bhopal",
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "address": "Premises Being Free Hold at 3rd Floor, situated at Manya Imperial Plot no 04, ISBT Hoshangabad Road, Bhopal-462023",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Bilaspur (CG)",
+    "city": "Bilaspur",
+    "state": "Madhya Pradesh",
+    "address": "1st Floor, Krishna Complex, Sonchhatra Compound Old High Court, Railway Station road, Near RNT Square, Bilaspur, Chhattisgarh - 495004",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Dewas",
+    "city": "Dewas",
+    "state": "Madhya Pradesh",
+    "address": "Plot No 12, 1st Floor, situated at Tarani colony, Dewas, Madhya Pradesh - 45501",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Pithampur",
+    "city": "Dhar",
+    "state": "Madhya Pradesh",
+    "address": "1st Floor, Indrasan tower-2, Plot no 59, 60, 67 & 68 situated at sanskar velly, behind SBI Bank, Mhow-Neemuch Road, Sec-1, Pithampur, Madhya pradesh- 454775",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Guna",
+    "city": "Guna",
+    "state": "Madhya Pradesh",
+    "address": "2nd Floor, Shri Radhe Heights, Second Floor, Mahaveerpura, AB Road, Near TATA Car Showroom, Guna – 473001, Madhya Pradesh.",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Gwalior",
+    "city": "Gwalior",
+    "state": "Madhya Pradesh",
+    "address": "2nd Floor, Rammay Building, F-1 Sachin Tendulkar Marg, Govindpuri, Gwalior-474011, Madhya Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Narmadapuram",
+    "city": "Hoshangabad",
+    "state": "Madhya Pradesh",
+    "address": "Ground Floor, Ward No. -7, Beside Federal Bank, \nSadar Bazar, Narmadapuram,\nMadhya Pradesh – 461001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Annapurna",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "address": "Ground Floor, Plot No.-02, Greater Vaishali Colony, Gopur Square, Indore-452009, Madhya Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Indore",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "address": "PNB Housing Finance Limited, Office No. 2B, 1st Floor, Corporate House, RNT Marg, Beside DAVV University, Indore - 452008, Madhya Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Khargone",
+    "city": "Khargone",
+    "state": "Madhya Pradesh",
+    "address": "Shop no 313, Block no C, Ist Floor, Radha vallabh Market, Khargone, Madhya Pradesh-451001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Mandsaur",
+    "city": "Mandsaur",
+    "state": "Madhya Pradesh",
+    "address": "PNB Housing Finance Limited, First Floor, Plot No. 40, M.N. 39, Survey no. 37, Mira Colony, Village Kityani,Rani Laxmi Bai Choraha, Sanjeet Naka, Mandsaur - 458001, Madhya Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Neemuch",
+    "city": "Neemuch",
+    "state": "Madhya Pradesh",
+    "address": "PNB Housing Finance Limited, First Floor, Bangala No. 24, Ward No. 26, LIC Road, Neemuch- 458441, Madhya Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Ratlam",
+    "city": "Ratlam",
+    "state": "Madhya Pradesh",
+    "address": "1ST Floor, Plot no-102 & 14/103, Freegunj Road, Do bati, Ratlam, Madhya pradesh- 457001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Rewa",
+    "city": "Rewa",
+    "state": "Madhya Pradesh",
+    "address": "Pathak Complex, First Floor, Infront of Mishra Petrol Pump, Near Jyoti Higher Secondary School, Allahabad Road , Nehru Nagar,  Rewa – 486001, Madhya Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Sagar",
+    "city": "Sagar",
+    "state": "Madhya Pradesh",
+    "address": "2nd Floor, Kaveri Complex, Narsingpur Road, Makroniya, Sagar-470004, MP",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Satna",
+    "city": "Satna",
+    "state": "Madhya Pradesh",
+    "address": "2nd Floor, Parijat complex, Rewa Road, Satna, Madhya Pradesh-485001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Shivpuri",
+    "city": "Shivpuri",
+    "state": "Madhya Pradesh",
+    "address": "1st Floor, Dileep Medical Store, Kamlaganj, Shivpuri-473551, Madhya Pradesh.",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Siddhi",
+    "city": "Sidhi",
+    "state": "Madhya Pradesh",
+    "address": "PNB Housing Finance Limited, Ground Floor, Brijesh Singh House, Ward No: 11 Ganga Dharam Kata Infront of Gandhipur Uttar karaodiya Sidhi - 484771, Madhya Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Ujjain",
+    "city": "Ujjain",
+    "state": "Madhya Pradesh",
+    "address": "Office no 103, 1st floor, Smart trade, Bhoj Marg, Freegunj, Ujjain, Madhya Pradesh-456001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Akola",
+    "city": "Akola",
+    "state": "Maharashtra",
+    "address": "Chamber no 202, 2nd Floor, Yamuna Plaza commercial complex, infront of Nisarg Garden, Murtizapur road, Toshniwal Layout, Akola, Maharashtra-444001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Ambernath",
+    "city": "Ambernath",
+    "state": "Maharashtra",
+    "address": "PNB Housing Finance Limited, Shop No. 137, Glove Business Park, Kalyan Badlapur Road, Ambernath West - 421503, Maharashtra",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Bhiwandi",
+    "city": "Bhiwandi",
+    "state": "Maharashtra",
+    "address": "1st Floor, Shop No. 5, Building Type A, Surya Excellency, Norpoli, Bhiwandi - 421305, Maharashtra",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Boisar",
+    "city": "Boisar",
+    "state": "Maharashtra",
+    "address": "Office No P01/101, 1st Floor, Harmony Plaza Primises Co op Society Ltd, Near Ostwal Empire, Yes Bank & Axis Bank, Opp Domino's Pizza, Off Boisar Tarapur Road, Boisar- 401501",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Chandrapur",
+    "city": "Chandrapur",
+    "state": "Maharashtra",
+    "address": "Shop no 01 & office no 01, upper ground floor, Gaj tower, survey no. 62/2, wadgaon phata, nagpur road, Chandrapur Maharashtra-442401",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Dahanu",
+    "city": "Dahanu",
+    "state": "Maharashtra",
+    "address": "Shop No.31, Ground Floor, Janardhan Arcade, Station Road, Dahanu Road West, District Palghar, Maharashtra-401602",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Dombivli",
+    "city": "Dombivli",
+    "state": "Maharashtra",
+    "address": "B-106, 1st Floor, Shiv Shankar Krupa, Tilak Road, Near Brahman Sabha Hall, Dombivli, Dist. Thane – 421201",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Jalgaon",
+    "city": "Jalgaon",
+    "state": "Maharashtra",
+    "address": "Office No 5,6,7 & 8, 3rd Floor, East part, CTS no 2672A/1, Plot no.22, Pratap Nagar, Behind ICICI Bank, Jalgaon, Maharastra-425001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Karjat",
+    "city": "Karjat",
+    "state": "Maharashtra",
+    "address": "Office no 22, 1st Floor, Shree Siddhi Vinayak Plaza, Near Muncipal office, Karjat, Maharastra-410201",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Khamgaon",
+    "city": "Khamgaon",
+    "state": "Maharashtra",
+    "address": "Shop no 203, 3rd Floor, swami Samarth Apartment, nandura Road, NH06, Khamgaon Maharashtra - 444303",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Bolinj (Virar)",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "address": "PNB Housing Finance Limited,Office No. 201,  B-Wing, Second Floor, Sugandhi Height, Kharodi Naka, Station Road, Virar West, Palghar- 401303, Maharashtra",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Borivali",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "address": "Office no B - 603 & 604, 6th Floor, Western Edge 2, Kanakia Space, Behind Metro Wholesale, Western expres Highway, Borivali East, Mumbai-400066",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Mira Road",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "address": "PNB Housing Finance Limited, Shop No. P01 & P02, First Floor, Bldg., No.7, Sidharth Nagar CHS Ltd., Opp. Snehanjali Showroom, Rly. Station Road, Mira Road (East) - 401107, Maharashtra",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Navi Mumbai - Roshni",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "address": "Arenja Arcade Co.Op. Society, Shop No.4,5,6, Plot No.4, Sector 17, Vashi, Navi Mumbai- 400703</br></br>10 A.M. to 2 P.M. from Monday to Saturday (excluding First and Second Saturday & Holidays)",
+    "latitude": "19.070947481981602",
+    "longitude": "72.998135866884894"
+  },
+  {
+    "name": "Nagpur",
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "address": "PNB Housing Finance Limited, Chamber NO. 401 & 402, Fourth Floor, Swami Samarth Commercial Complex, 4, Buty Layout, Gokulpeth, North Bazar Road, Nagpur - 440010, Maharashtra",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Nashik Road",
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "address": "2nd Floor, Dnyaneshwar Bhawan, Above TJSB Bank, Nashik Road, Nashik Maharashtra-422101",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Chakan",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "address": "Unit no 16 & 17, 2nd Floor, Business  Square Bhilding constructed on land baring gat no 1638 (Old Gat No 3596) and Gat no 1639 (Old Gat no 3597) Situated at Chakan, Tuluka Khed District Pune",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Pune Pimpri",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "address": "Office No 103-104, 1st Floor, Gokhale plaza, opposite Ramakrishna More Auditorium, station road, Chinchwad Pune-411033",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Pune Swargate",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "address": "316 3rd Floor, Hirabaug Business Center, CTS no 1077, Final Plot no47A, shukrawar peth, Haveli Dist, Pune",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Wagholi",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "address": "PNB Housing Finance Limited,A-302 & A-303,3rd Floor, Oxy Primo, Opp. BJS College, Bakori Phata, Wagholi- 412207, Pune-Maharashtra",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Ratnagiri",
+    "city": "Ratnagiri",
+    "state": "Maharashtra",
+    "address": "Shop no-104, situated at 1st Floor, shankheshwar complex, arogya mandir, Ratna giri, Maharashtra-415612",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Roha",
+    "city": "Roha",
+    "state": "Maharashtra",
+    "address": "1st Floor, Office No-1, Shivkrupa Housing Society, Opposite Jain Temple, Roha, Raigad – 402109, Maharashtra.",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Khopat",
+    "city": "Thane",
+    "state": "Maharashtra",
+    "address": "402, 4th Floor, Pushpamangla complex, Bldg no. 1, L.B.S Marg, Nr. Babubhai Petrol Pump, Thane West, Maharashtra-400601",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Thane",
+    "city": "Thane",
+    "state": "Maharashtra",
+    "address": "PNB Housing Finance Ltd 402 4th floor Pushpamangal Complex Building No 1 LBS Marg, Near Babubhai Petrol Pump, Thane (w), Maharashtra- 400601, Mobile No- 7666057975,</br></br>10 A.M. to 2 P.M. from Monday to Saturday (excluding First and Second Saturday & Holidays)",
+    "latitude": "19.203",
+    "longitude": "72.97642"
+  },
+  {
+    "name": "Wardha",
+    "city": "Wardha",
+    "state": "Maharashtra",
+    "address": "2nd Floor, Above Deshkar studio, socialist chowk, main road, wardha, Maharashtra-442001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Washim",
+    "city": "Washim",
+    "state": "Maharashtra",
+    "address": "PNB Housing Finance Limited, Shop No. 1,2,3, First Floor, Paras Plaza 1, Above HDFC Bank, Rishod Road, Washim – 444505, Maharashtra",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Ajmer",
+    "city": "Ajmer",
+    "state": "Rajasthan",
+    "address": "2n d Floor, Plot no. 1-3, AMC no, -27/24, Opposite kapur garden, Nasirabad Main road, Adarsh Nagar, Ajmer - 305001 Rajasthan",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Alwar",
+    "city": "Alwar",
+    "state": "Rajasthan",
+    "address": "2nd Floor, Sky Scraper, Plot No-30 B, Scheme No.-2, Lajpat Nagar, Alwar-301001, Rajasthan",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Banswara",
+    "city": "Banswara",
+    "state": "Rajasthan",
+    "address": "1st Floor, Shop No.-2 & 3, Ashirwad Shopping Centre, College Road, Banswara-327001, Rajasthan",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Bharatpur",
+    "city": "Bharatpur",
+    "state": "Rajasthan",
+    "address": "1st Floor, Plot No 11, Durga Nagar, Circular Road, Near Hotel Central Garden, Bharatpur- 321001, Rajashthan",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Bhilwara",
+    "city": "Bhilwara",
+    "state": "Rajasthan",
+    "address": "Ground Floor, situated at Office No. G-7, Ground Floor, Prem Bhawan,Azad Nagar, Bhilwara-311001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Bikaner",
+    "city": "Bikaner",
+    "state": "Rajasthan",
+    "address": "1st Floor, Plot No.-A16, Kanta Kathuria Colony, JNV Police Thana Road, Bikaner, Rajasthan - 334001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Bundi",
+    "city": "Bundi",
+    "state": "Rajasthan",
+    "address": "1st Floor, area 500 Sq. Ft., P. V. Tower, Main Chatra Pura Road, Bundi - 323001Rajasthan.",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Chittorgarh",
+    "city": "Chittorgarh",
+    "state": "Rajasthan",
+    "address": "7A, Colletrate & bhilwara road, Chittorgarh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Churu",
+    "city": "Churu",
+    "state": "Rajasthan",
+    "address": "1st Floor, Plot No A-9, Sainik Basti, Pankha Road, Opp. Royal Enfield Showroom, Churu, Rajasthan-331001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Jaipur",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "address": "PLOT NO. C-18, TIRUPATTIM, VAISHALI MARG, VAISHALI NAGAR, JAIPUR -302021",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Sanganer",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "address": "Ground Floor, S-5, Sector-5, Tonk Road, Pratap Nagar, Jaipur-302022, Rajasthan",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Jhalawar",
+    "city": "Jhalawar",
+    "state": "Rajasthan",
+    "address": "Plot No.-20,1st Floor, Near ICICI Bank, Godam Ke Talai, Jhalawar-326001, Rajasthan",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Jhunjhunu",
+    "city": "Jhunjhunu",
+    "state": "Rajasthan",
+    "address": "1st Floor, 228, Bhagat Singh Nagar, RIICO Circle, Jhunjhunu, Rajasthan - 333001.",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Kota",
+    "city": "Kota",
+    "state": "Rajasthan",
+    "address": "1st Floor, Situated at Plot no 165, Shrinathpuram, Sector-A, Kota-324010, Rajasthan",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Nagaur",
+    "city": "Nagaur",
+    "state": "Rajasthan",
+    "address": "1st Floor Kamal tower, In front of old govt hospital Nagaur Rajasthan-341301",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Pali",
+    "city": "Pali",
+    "state": "Rajasthan",
+    "address": "2nd Floor, kishan kesari tower, 151, Bapu Nagar vistara, College road, Pali rajashthan-306401",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Rajsamand",
+    "city": "Rajsamand",
+    "state": "Rajasthan",
+    "address": "Ground Floor, Plot no 6, Part of Khasra no 917/2, Kishore Nagar, Rajsamand, Rajasthan",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Sikar",
+    "city": "Sikar",
+    "state": "Rajasthan",
+    "address": "Unit no 106 & 107, 1st Floor murli Plaza, ward No 25, Rani sati road, shastri Nagar, Sikar, Rajasthan",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Tonk",
+    "city": "Tonk",
+    "state": "Rajasthan",
+    "address": "Block AB, Ground Floor near forest dept. office, Opposite of electricity dept., sawaimadhopur Road, Tonk-304001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "address": "Modual no 111, 1st Floor, sidco Aiema Tower, 1st Main Road, Ambattur Industrial Estate, Chennai-60058.",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "West Tambaram",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "address": "3rd Floor, 104/1, Muthulinga reddy street, west tambaram, chennai- 600045",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Coimbatore",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "address": "799D, 1st Floor, Metupalayam Road, Near Shanmuga theater, RS Pura., Coimbatore-641002",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Dharmapuri",
+    "city": "Dharmapuri",
+    "state": "Tamil Nadu",
+    "address": "10, 1st Floor, front Side portion, Venkatarama achary street, Dharmapuri, Tamil Nadu- 636701.",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Erode",
+    "city": "Erode",
+    "state": "Tamil Nadu",
+    "address": "139/1, URT Tower Perundurai Road, Erode-638011",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Karur",
+    "city": "Karur",
+    "state": "Tamil Nadu",
+    "address": "2nd Floor, Anaiyaan Complex, Bypass Roundana South Side, Madurai Bypass Road, Karur - 639002, Tamil Nadu",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Kumbakonam",
+    "city": "Kumbakonam",
+    "state": "Tamil Nadu",
+    "address": "1st Floor, No. 26, SHOP NO-3, Kasi Vishwanathar North Street, Near Mahamaham Tank, Anna Nagar, Kumbakonam, Tamil Nadu- 612 001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Madurai",
+    "city": "Madurai",
+    "state": "Tamil Nadu",
+    "address": "Plot No 2/1, 1st Floor, swamy sivanantham salai, arappalayam cross road, Madurai - 625016",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Nagercoil",
+    "city": "Nagercoil",
+    "state": "Tamil Nadu",
+    "address": "PNB Housing Finance Limited,Sastha Building, 7541, 1st Floor, MS Road, Vadasery, Nagercoil – 629001, Tamil Nadu",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Namakkal",
+    "city": "Namakkal",
+    "state": "Tamil Nadu",
+    "address": "782 A-1, RSR Complex, salem Road, Namakkal-637001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Pollachi",
+    "city": "Pollachi",
+    "state": "Tamil Nadu",
+    "address": "2nd Floor, 42/3, BGR Complex, New Scheme Road, Opposite to Punjab National Bank, Pollachi-642002",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Salem",
+    "city": "Salem",
+    "state": "Tamil Nadu",
+    "address": "Old Survey no 97/4 & New Survey Number 97/6 B1, 5 Roads Salem-636007",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Sivakasi",
+    "city": "Sivakasi",
+    "state": "Tamil Nadu",
+    "address": "Door No.-107-B, Bose Nagar, Velayutham Road, Near A.J. Stadium, Sivakasi-626123, Tamil Nadu",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Tenkasi",
+    "city": "Tenkasi",
+    "state": "Tamil Nadu",
+    "address": "2nd Floor, 185C, P. R. S. Raji’s Complex, Kannimaramman Kovil Street, Tenkasi-627811, Tamil Nadu.",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Thillai Nagar",
+    "city": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "address": "PNB Housing Finance Limited,Plot No.-3, 2nd Floor, Ramanathan Arcade, 16, KC Road, Thennur, Trichy-620017,Tamil Nadu",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Tirunelveli",
+    "city": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "address": "43/R1. 1st Floor, Thiruvanathapuram road, Palayamkottai-627002",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Tirupati",
+    "city": "Tirupati",
+    "state": "Tamil Nadu",
+    "address": "1st Floor, Door No. 22-11-27, Renigunta Road, Tirupati, Andhra Pradesh – 517501",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Tirupur",
+    "city": "Tirupur",
+    "state": "Tamil Nadu",
+    "address": "1st Floor, #6 binny Compund Main road, Tirupur- 641601",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Tiruvallur",
+    "city": "Tiruvallur",
+    "state": "Tamil Nadu",
+    "address": "22/1E, 1st Floor, Jawaharlal Nehru Road, Tiruvallur-602001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Vellore",
+    "city": "Vellore",
+    "state": "Tamil Nadu",
+    "address": "Door No 313, Arani Road, Allapuram, S.No 96/2, 96/3, Subdivison S.No, 96/2F, 96/3A, Vellore Town, Vellore- 632002, Tamil Nadu",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Bachupally Roshni",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "address": "PNB Housing Finance Limited, 2nd Floor, Flat No. 201 (Northern Part), Kolan Krishna Reddy Complex, Nizampet to Bachupally Road, Hyderabad, Telangana – 500090",
+    "latitude": "17.537422",
+    "longitude": "78.364143"
+  },
+  {
+    "name": "Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "address": "PNB Housing Finance Limited, 2nd Floor, Flat No. 201 (Northern Part), Kolan Krishna Reddy Complex, Nizampet to Bachupally Road, Hyderabad, Telangana – 500090",
+    "latitude": "17.724263",
+    "longitude": "83.3206338"
+  },
+  {
+    "name": "Kompally",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "address": "House No-1-115/ CK/17,CK/18, First Floor, Kompally, Dist- Medchal Malkajgiri, Pin-500014, Telangana",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "LB Nagar  Roshni",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "address": "PNB Housing Finance Limited, 3-10-446, 1 Floor, N K Arcade, Sagar Road, LB Nagar, above HDFC Bank, Hyderabad, Telangana - 500074",
+    "latitude": "17.344333",
+    "longitude": "78.549278"
+  },
+  {
+    "name": "Rampally",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "address": "Plot no 33 Part, (East side), House No 10/20/33, Ground Floor, Survey no 408 Part, situated at R.L Nagar, Rampally Main Road, Keesara Madal, Dist- Medchal Malkajgiri, Pin-501302, Telangana",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Karim Nagar",
+    "city": "Karim Nagar",
+    "state": "Telangana",
+    "address": "1st Floor, 3-1-820/1 old, 3-1-820/1/A/1 New, Christian colony, Karim nagar, Pin- 505001, Telangana",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Mahabubnagar",
+    "city": "Mahabubnagar",
+    "state": "Telangana",
+    "address": "#2, 4th Floor, situated at 8-3-8, BRMS complex, Mettugadda chowrasta, Mahabubnagar -509001, Telangana",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Isnapur",
+    "city": "Medak",
+    "state": "Telangana",
+    "address": "Western portion, 1st Floor, sai Vijaya pinnacle, Plot no 6 & 5o, in survey no.251, NH-65, Isnapur Telangana-502307",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Sangareddy",
+    "city": "Sangareddy",
+    "state": "Telangana",
+    "address": "3rd Floor, Plot no 5,6 & 7, Survey no.130/AA, situated at Pothireddy Village Sangareddy Telangana-502285",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Suryapet",
+    "city": "Suryapet",
+    "state": "Telangana",
+    "address": "House no. 1-2-270/45/2, Manasa Nagar, MG Road, Suryapet Mandal & District, Telangana-508213",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Agra",
+    "city": "Agra",
+    "state": "Uttar Pradesh",
+    "address": "2nd Floor, Plot No.-9, Sector-9, Near Kargil Petrol Pump, Avas Vikas Colony, Sikandra Bodla Road, Agra-282007, Uttar Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Aligarh",
+    "city": "Aligarh",
+    "state": "Uttar Pradesh",
+    "address": "2nd Floor, J77, Krishna Complex, Janak pur colony Ramghat Road, Aligarh - 202001, Uttar Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Faizabad",
+    "city": "Ayodhya",
+    "state": "Uttar Pradesh",
+    "address": "1st Floor, Deokali Laxman Das Complex, Ayodhya - 224001, Uttar Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Azamgarh",
+    "city": "Azamgarh",
+    "state": "Uttar Pradesh",
+    "address": "Plot No. 544, Awas Vikas Colony, Gulami Ka Pura, Mukeriganj, Azamgarh, UP- 276001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Barabanki",
+    "city": "Barabanki",
+    "state": "Uttar Pradesh",
+    "address": "1st Floor, Commercial Building No.-199, Near Hero Show Room, Near Bus Stand, Barabanki-225001, Uttar Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Bareilly",
+    "city": "Bareilly",
+    "state": "Uttar Pradesh",
+    "address": "Plot No-320, Akash Floors, City station road, civil lines, Bareilly-243001(U. P.)",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Bulandshahr",
+    "city": "Bulandshahr",
+    "state": "Uttar Pradesh",
+    "address": "1st Floor, Plot No. 4/C-1/7, Avanti Nagar, Avas Vikas Colony, D.M. Road, Bulandhshar-203001,UP",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Firozabad",
+    "city": "Firozabad",
+    "state": "Uttar Pradesh",
+    "address": "1st Floor, Plot 1/F, Opposite LIC building, Suhag Nagar, Firozabad, Uttar Pardesh-283103",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Sahibabad",
+    "city": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "address": "Commercial Plot no 9,  Sector-5, Rajendra Nagar, Sahibabad, Ghaziabad-201005, Uttar Pardesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Shahibabad",
+    "city": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "address": "2nd Floor, Commercial Plot No.-9, Sector-5, Rajendra Nagar, Sahibabad, Ghaziabad-201005, Uttar Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Gorakhpur",
+    "city": "Gorakhpur",
+    "state": "Uttar Pradesh",
+    "address": "3rd Floor, Lotus Tower, Medical Road, Opposite V-Mart, Gorakhpur, Uttar Pradesh-273013",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Greater Noida",
+    "city": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "address": "2nd Floor, Office No 215, Krishna Park Plaza, Alpha -2, Greater Noida- 201310, UP",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Hapur",
+    "city": "Hapur",
+    "state": "Uttar Pradesh",
+    "address": "7 Sky Building, 2nd Floor, Girdhari Nagar, Garh Road, Opp. Manohar Heritage, Hapur-245101, Uttar Pradesh.",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Jaunpur",
+    "city": "Jaunpur",
+    "state": "Uttar Pradesh",
+    "address": "1st Floor, Complex City tower, Khasra no 5Mi & 8Mi Mohalla Chandmari Near Wajidpur Tiraha, Kanhipur pargana-Havelai, Tehsil-sadar, Distt Jaunpur",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Jhansi",
+    "city": "Jhansi",
+    "state": "Uttar Pradesh",
+    "address": "Basement Floor, Plot no 5 & 6, Ward no.42, Bangla No. 358, Bake Mohalla, Civil Line, Elite Chauraha, Subham Complex, Dist-Jhansi, UP -284002",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Kanpur Nagar",
+    "city": "Kanpur",
+    "state": "Uttar Pradesh",
+    "address": "UGF, Plot no.2, Canal Patri ,Taxi Stand, Kanpur – 208001, Uttar Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Kaushambi",
+    "city": "Kaushambi",
+    "state": "Uttar Pradesh",
+    "address": "PNB Housing Finance Limited, Unit No. Restaurant-GRA, Shipra Krishna Azure, Ground Floor, Kaushambi, Ghaziabad- 201012, Uttar Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Lucknow",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "address": "PNB Housing Finance Limited, B-2/3 vibhuti Khand,Gomti Nagar,Lucknow-226010,Uttar Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Mathura",
+    "city": "Mathura",
+    "state": "Uttar Pradesh",
+    "address": "PNB Housing Finance Limited,Tera Tower, 1st Floor, Bhuteshwar Road,Mathura-218001,Uttar Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Meerut",
+    "city": "Meerut",
+    "state": "Uttar Pradesh",
+    "address": "3rd Floor, Commercial Plot no. 175/1 & 177/1 at PP Plaza, Mangal Pandey Nagar, CCS University Road, Scheme No.1, Meerut U.P 250004",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Raibareilly",
+    "city": "Raebareli",
+    "state": "Uttar Pradesh",
+    "address": "Shree Vinayak Complex,UGF, Commercial Plot No 2,Feroze Gandhi Nagr,Vyasayik Yojna , Civil Lines,Raibareilly -229001",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Saharanpur",
+    "city": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "address": "Plot no 4 & 4-A, pertaining to Khasra no 52.M, Milk waziudinpur Dar Abadi Mahavir Nagar Delhi Road District Saharanpur Uttar Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Sitapur",
+    "city": "Sitapur",
+    "state": "Uttar Pradesh",
+    "address": "1st Floor, city center, Mohalla civil lines, Eye hospital road, Sitapur, Pargana Khairabad, Tehsil & Distt. Sitapur",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Unnao",
+    "city": "Unnao",
+    "state": "Uttar Pradesh",
+    "address": "1st Floor, Premises no 13/968 ward no (8), built over Arazi Land no.2298 & 229Mi, Moti Nagar, Unnao Uttar Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Varanasi",
+    "city": "Varanasi",
+    "state": "Uttar Pradesh",
+    "address": "PNB Housing Finance Limited, 2nd floor, D-59/103, M-1, Near W.H. Smith School, Shivpurwa, Varanasi-221010, Uttar Pradesh",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "name": "Rudrapur",
+    "city": "Udham Singh Nagar",
+    "state": "Uttrakhand",
+    "address": "1st Floor C-51, Nanital Road, Rudrapur, District U.S Nagar, Uttrakhand",
+    "latitude": "",
+    "longitude": ""
+  }
+]

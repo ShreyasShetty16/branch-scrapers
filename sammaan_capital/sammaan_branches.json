@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Sammaan Capital — Registered Office",
+    "address": "M-62 & 63, First Floor, Connaught Place, New Delhi 110001",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "pincode": "110001",
+    "phone": "011-4390 9000",
+    "type": "Registered Office"
+  },
+  {
+    "name": "Sammaan Capital — Corporate Office",
+    "address": "One International Center, Tower 1, 5th Floor, Senapati Bapat Marg, Elphinstone Road, Mumbai 400013",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "pincode": "400013",
+    "phone": "022-6189 1800",
+    "type": "Corporate Office"
+  }
+]
